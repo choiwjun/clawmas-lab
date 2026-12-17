@@ -1,0 +1,171 @@
+gateway-1  | 2026-12-17T02:05:25.918794Z  INFO openshell_server::cli: Gateway configuration loaded from base file and drop-in configs files=["/etc/openshell/gateway.toml"]
+gateway-1  | 2026-12-17T02:05:25.918828Z  WARN openshell_server::cli: TLS disabled — listening on plaintext HTTP
+gateway-1  | 2026-12-17T02:05:25.918832Z  WARN openshell_server::cli: unauthenticated user access is enabled; only use this for trusted local development or a fully trusted fronting proxy
+gateway-1  | 2026-12-17T02:05:25.918838Z  INFO openshell_server::cli: Gateway-based service routing enabled
+init-1     | 2026-12-17T02:05:25.325480Z  INFO openshell_server::certgen: PKI files created. dir=/var/lib/openshell/tls
+gateway-1  | 2026-12-17T02:05:25.918842Z  INFO openshell_server::cli: Gateway-mediated service authentication disabled
+gateway-1  | 2026-12-17T02:05:25.918847Z  INFO openshell_server::cli: Starting OpenShell server bind=0.0.0.0:8080
+gateway-1  | 2026-12-17T02:05:25.935583Z  INFO openshell_server: gateway-minted sandbox JWT enabled gateway_id=openshell-docker
+gateway-1  | 2026-12-17T02:05:25.935709Z  INFO openshell_server::persistence::sqlite: sizing SQLite connection pool max_connections=5
+gateway-1  | Error:   × configuration error: compute driver binary openshell-driver-docker not
+gateway-1  |   │ found (searched '/usr/local/libexec/openshell-driver-docker', '/usr/local/
+gateway-1  |   │ libexec/openshell/openshell-driver-docker', '/var/lib/openshell/.local/
+gateway-1  |   │ libexec/openshell/openshell-driver-docker', '/usr/libexec/openshell/
+gateway-1  |   │ openshell-driver-docker', '/usr/local/bin/openshell-driver-docker'); set
+gateway-1  |   │ driver_dir in [openshell.gateway], install it in a conventional libexec
+gateway-1  |   │ path such as ~/.local/libexec/openshell, /usr/libexec/openshell, or /usr/
+gateway-1  |   │ local/libexec{,/openshell}, or place it next to the gateway binary
+gateway-1  | 
+gateway-1  | 2026-12-17T02:05:26.334293Z  INFO openshell_server::cli: Gateway configuration loaded from base file and drop-in configs files=["/etc/openshell/gateway.toml"]
+gateway-1  | 2026-12-17T02:05:26.334317Z  WARN openshell_server::cli: TLS disabled — listening on plaintext HTTP
+gateway-1  | 2026-12-17T02:05:26.334321Z  WARN openshell_server::cli: unauthenticated user access is enabled; only use this for trusted local development or a fully trusted fronting proxy
+gateway-1  | 2026-12-17T02:05:26.334324Z  INFO openshell_server::cli: Gateway-based service routing enabled
+gateway-1  | 2026-12-17T02:05:26.334326Z  INFO openshell_server::cli: Gateway-mediated service authentication disabled
+gateway-1  | 2026-12-17T02:05:26.334328Z  INFO openshell_server::cli: Starting OpenShell server bind=0.0.0.0:8080
+gateway-1  | 2026-12-17T02:05:26.350212Z  INFO openshell_server: gateway-minted sandbox JWT enabled gateway_id=openshell-docker
+gateway-1  | 2026-12-17T02:05:26.350318Z  INFO openshell_server::persistence::sqlite: sizing SQLite connection pool max_connections=5
+gateway-1  | Error:   × configuration error: compute driver binary openshell-driver-docker not
+gateway-1  |   │ found (searched '/usr/local/libexec/openshell-driver-docker', '/usr/local/
+gateway-1  |   │ libexec/openshell/openshell-driver-docker', '/var/lib/openshell/.local/
+gateway-1  |   │ libexec/openshell/openshell-driver-docker', '/usr/libexec/openshell/
+gateway-1  |   │ openshell-driver-docker', '/usr/local/bin/openshell-driver-docker'); set
+gateway-1  |   │ driver_dir in [openshell.gateway], install it in a conventional libexec
+gateway-1  |   │ path such as ~/.local/libexec/openshell, /usr/libexec/openshell, or /usr/
+gateway-1  |   │ local/libexec{,/openshell}, or place it next to the gateway binary
+gateway-1  | 
+gateway-1  | 2026-12-17T02:05:26.702875Z  INFO openshell_server::cli: Gateway configuration loaded from base file and drop-in configs files=["/etc/openshell/gateway.toml"]
+gateway-1  | 2026-12-17T02:05:26.702926Z  WARN openshell_server::cli: TLS disabled — listening on plaintext HTTP
+gateway-1  | 2026-12-17T02:05:26.702930Z  WARN openshell_server::cli: unauthenticated user access is enabled; only use this for trusted local development or a fully trusted fronting proxy
+gateway-1  | 2026-12-17T02:05:26.702933Z  INFO openshell_server::cli: Gateway-based service routing enabled
+gateway-1  | 2026-12-17T02:05:26.702935Z  INFO openshell_server::cli: Gateway-mediated service authentication disabled
+gateway-1  | 2026-12-17T02:05:26.702936Z  INFO openshell_server::cli: Starting OpenShell server bind=0.0.0.0:8080
+gateway-1  | 2026-12-17T02:05:26.718409Z  INFO openshell_server: gateway-minted sandbox JWT enabled gateway_id=openshell-docker
+gateway-1  | 2026-12-17T02:05:26.718578Z  INFO openshell_server::persistence::sqlite: sizing SQLite connection pool max_connections=5
+gateway-1  | Error:   × configuration error: compute driver binary openshell-driver-docker not
+gateway-1  |   │ found (searched '/usr/local/libexec/openshell-driver-docker', '/usr/local/
+gateway-1  |   │ libexec/openshell/openshell-driver-docker', '/var/lib/openshell/.local/
+gateway-1  |   │ libexec/openshell/openshell-driver-docker', '/usr/libexec/openshell/
+gateway-1  |   │ openshell-driver-docker', '/usr/local/bin/openshell-driver-docker'); set
+gateway-1  |   │ driver_dir in [openshell.gateway], install it in a conventional libexec
+gateway-1  |   │ path such as ~/.local/libexec/openshell, /usr/libexec/openshell, or /usr/
+gateway-1  |   │ local/libexec{,/openshell}, or place it next to the gateway binary
+gateway-1  | 
+gateway-1  | 2026-12-17T02:05:27.266730Z  INFO openshell_server::cli: Gateway configuration loaded from base file and drop-in configs files=["/etc/openshell/gateway.toml"]
+gateway-1  | 2026-12-17T02:05:27.266766Z  WARN openshell_server::cli: TLS disabled — listening on plaintext HTTP
+gateway-1  | 2026-12-17T02:05:27.266769Z  WARN openshell_server::cli: unauthenticated user access is enabled; only use this for trusted local development or a fully trusted fronting proxy
+gateway-1  | 2026-12-17T02:05:27.266772Z  INFO openshell_server::cli: Gateway-based service routing enabled
+gateway-1  | 2026-12-17T02:05:27.266774Z  INFO openshell_server::cli: Gateway-mediated service authentication disabled
+gateway-1  | 2026-12-17T02:05:27.266776Z  INFO openshell_server::cli: Starting OpenShell server bind=0.0.0.0:8080
+gateway-1  | 2026-12-17T02:05:27.282502Z  INFO openshell_server: gateway-minted sandbox JWT enabled gateway_id=openshell-docker
+gateway-1  | 2026-12-17T02:05:27.282605Z  INFO openshell_server::persistence::sqlite: sizing SQLite connection pool max_connections=5
+gateway-1  | Error:   × configuration error: compute driver binary openshell-driver-docker not
+gateway-1  |   │ found (searched '/usr/local/libexec/openshell-driver-docker', '/usr/local/
+gateway-1  |   │ libexec/openshell/openshell-driver-docker', '/var/lib/openshell/.local/
+gateway-1  |   │ libexec/openshell/openshell-driver-docker', '/usr/libexec/openshell/
+gateway-1  |   │ openshell-driver-docker', '/usr/local/bin/openshell-driver-docker'); set
+gateway-1  |   │ driver_dir in [openshell.gateway], install it in a conventional libexec
+gateway-1  |   │ path such as ~/.local/libexec/openshell, /usr/libexec/openshell, or /usr/
+gateway-1  |   │ local/libexec{,/openshell}, or place it next to the gateway binary
+gateway-1  | 
+gateway-1  | 2026-12-17T02:05:28.232383Z  INFO openshell_server::cli: Gateway configuration loaded from base file and drop-in configs files=["/etc/openshell/gateway.toml"]
+gateway-1  | 2026-12-17T02:05:28.232422Z  WARN openshell_server::cli: TLS disabled — listening on plaintext HTTP
+gateway-1  | 2026-12-17T02:05:28.232427Z  WARN openshell_server::cli: unauthenticated user access is enabled; only use this for trusted local development or a fully trusted fronting proxy
+gateway-1  | 2026-12-17T02:05:28.232431Z  INFO openshell_server::cli: Gateway-based service routing enabled
+gateway-1  | 2026-12-17T02:05:28.232434Z  INFO openshell_server::cli: Gateway-mediated service authentication disabled
+gateway-1  | 2026-12-17T02:05:28.232438Z  INFO openshell_server::cli: Starting OpenShell server bind=0.0.0.0:8080
+gateway-1  | 2026-12-17T02:05:28.248129Z  INFO openshell_server: gateway-minted sandbox JWT enabled gateway_id=openshell-docker
+gateway-1  | 2026-12-17T02:05:28.248252Z  INFO openshell_server::persistence::sqlite: sizing SQLite connection pool max_connections=5
+gateway-1  | Error:   × configuration error: compute driver binary openshell-driver-docker not
+gateway-1  |   │ found (searched '/usr/local/libexec/openshell-driver-docker', '/usr/local/
+gateway-1  |   │ libexec/openshell/openshell-driver-docker', '/var/lib/openshell/.local/
+gateway-1  |   │ libexec/openshell/openshell-driver-docker', '/usr/libexec/openshell/
+gateway-1  |   │ openshell-driver-docker', '/usr/local/bin/openshell-driver-docker'); set
+gateway-1  |   │ driver_dir in [openshell.gateway], install it in a conventional libexec
+gateway-1  |   │ path such as ~/.local/libexec/openshell, /usr/libexec/openshell, or /usr/
+gateway-1  |   │ local/libexec{,/openshell}, or place it next to the gateway binary
+gateway-1  | 
+gateway-1  | 2026-12-17T02:05:30.001316Z  INFO openshell_server::cli: Gateway configuration loaded from base file and drop-in configs files=["/etc/openshell/gateway.toml"]
+gateway-1  | 2026-12-17T02:05:30.001351Z  WARN openshell_server::cli: TLS disabled — listening on plaintext HTTP
+gateway-1  | 2026-12-17T02:05:30.001355Z  WARN openshell_server::cli: unauthenticated user access is enabled; only use this for trusted local development or a fully trusted fronting proxy
+gateway-1  | 2026-12-17T02:05:30.001358Z  INFO openshell_server::cli: Gateway-based service routing enabled
+gateway-1  | 2026-12-17T02:05:30.001360Z  INFO openshell_server::cli: Gateway-mediated service authentication disabled
+gateway-1  | 2026-12-17T02:05:30.001362Z  INFO openshell_server::cli: Starting OpenShell server bind=0.0.0.0:8080
+gateway-1  | 2026-12-17T02:05:30.017180Z  INFO openshell_server: gateway-minted sandbox JWT enabled gateway_id=openshell-docker
+gateway-1  | 2026-12-17T02:05:30.017283Z  INFO openshell_server::persistence::sqlite: sizing SQLite connection pool max_connections=5
+gateway-1  | Error:   × configuration error: compute driver binary openshell-driver-docker not
+gateway-1  |   │ found (searched '/usr/local/libexec/openshell-driver-docker', '/usr/local/
+gateway-1  |   │ libexec/openshell/openshell-driver-docker', '/var/lib/openshell/.local/
+gateway-1  |   │ libexec/openshell/openshell-driver-docker', '/usr/libexec/openshell/
+gateway-1  |   │ openshell-driver-docker', '/usr/local/bin/openshell-driver-docker'); set
+gateway-1  |   │ driver_dir in [openshell.gateway], install it in a conventional libexec
+gateway-1  |   │ path such as ~/.local/libexec/openshell, /usr/libexec/openshell, or /usr/
+gateway-1  |   │ local/libexec{,/openshell}, or place it next to the gateway binary
+gateway-1  | 
+gateway-1  | 2026-12-17T02:05:33.427511Z  INFO openshell_server::cli: Gateway configuration loaded from base file and drop-in configs files=["/etc/openshell/gateway.toml"]
+gateway-1  | 2026-12-17T02:05:33.427538Z  WARN openshell_server::cli: TLS disabled — listening on plaintext HTTP
+gateway-1  | 2026-12-17T02:05:33.427542Z  WARN openshell_server::cli: unauthenticated user access is enabled; only use this for trusted local development or a fully trusted fronting proxy
+gateway-1  | 2026-12-17T02:05:33.427545Z  INFO openshell_server::cli: Gateway-based service routing enabled
+gateway-1  | 2026-12-17T02:05:33.427547Z  INFO openshell_server::cli: Gateway-mediated service authentication disabled
+gateway-1  | 2026-12-17T02:05:33.427549Z  INFO openshell_server::cli: Starting OpenShell server bind=0.0.0.0:8080
+gateway-1  | 2026-12-17T02:05:33.443780Z  INFO openshell_server: gateway-minted sandbox JWT enabled gateway_id=openshell-docker
+gateway-1  | 2026-12-17T02:05:33.443938Z  INFO openshell_server::persistence::sqlite: sizing SQLite connection pool max_connections=5
+gateway-1  | Error:   × configuration error: compute driver binary openshell-driver-docker not
+gateway-1  |   │ found (searched '/usr/local/libexec/openshell-driver-docker', '/usr/local/
+gateway-1  |   │ libexec/openshell/openshell-driver-docker', '/var/lib/openshell/.local/
+gateway-1  |   │ libexec/openshell/openshell-driver-docker', '/usr/libexec/openshell/
+gateway-1  |   │ openshell-driver-docker', '/usr/local/bin/openshell-driver-docker'); set
+gateway-1  |   │ driver_dir in [openshell.gateway], install it in a conventional libexec
+gateway-1  |   │ path such as ~/.local/libexec/openshell, /usr/libexec/openshell, or /usr/
+gateway-1  |   │ local/libexec{,/openshell}, or place it next to the gateway binary
+gateway-1  | 
+gateway-1  | 2026-12-17T02:05:39.998424Z  INFO openshell_server::cli: Gateway configuration loaded from base file and drop-in configs files=["/etc/openshell/gateway.toml"]
+gateway-1  | 2026-12-17T02:05:39.998458Z  WARN openshell_server::cli: TLS disabled — listening on plaintext HTTP
+gateway-1  | 2026-12-17T02:05:39.998463Z  WARN openshell_server::cli: unauthenticated user access is enabled; only use this for trusted local development or a fully trusted fronting proxy
+gateway-1  | 2026-12-17T02:05:39.998467Z  INFO openshell_server::cli: Gateway-based service routing enabled
+gateway-1  | 2026-12-17T02:05:39.998470Z  INFO openshell_server::cli: Gateway-mediated service authentication disabled
+gateway-1  | 2026-12-17T02:05:39.998473Z  INFO openshell_server::cli: Starting OpenShell server bind=0.0.0.0:8080
+gateway-1  | 2026-12-17T02:05:40.014533Z  INFO openshell_server: gateway-minted sandbox JWT enabled gateway_id=openshell-docker
+gateway-1  | 2026-12-17T02:05:40.014657Z  INFO openshell_server::persistence::sqlite: sizing SQLite connection pool max_connections=5
+gateway-1  | Error:   × configuration error: compute driver binary openshell-driver-docker not
+gateway-1  |   │ found (searched '/usr/local/libexec/openshell-driver-docker', '/usr/local/
+gateway-1  |   │ libexec/openshell/openshell-driver-docker', '/var/lib/openshell/.local/
+gateway-1  |   │ libexec/openshell/openshell-driver-docker', '/usr/libexec/openshell/
+gateway-1  |   │ openshell-driver-docker', '/usr/local/bin/openshell-driver-docker'); set
+gateway-1  |   │ driver_dir in [openshell.gateway], install it in a conventional libexec
+gateway-1  |   │ path such as ~/.local/libexec/openshell, /usr/libexec/openshell, or /usr/
+gateway-1  |   │ local/libexec{,/openshell}, or place it next to the gateway binary
+gateway-1  | 
+gateway-1  | 2026-12-17T02:05:52.968108Z  INFO openshell_server::cli: Gateway configuration loaded from base file and drop-in configs files=["/etc/openshell/gateway.toml"]
+gateway-1  | 2026-12-17T02:05:52.968140Z  WARN openshell_server::cli: TLS disabled — listening on plaintext HTTP
+gateway-1  | 2026-12-17T02:05:52.968144Z  WARN openshell_server::cli: unauthenticated user access is enabled; only use this for trusted local development or a fully trusted fronting proxy
+gateway-1  | 2026-12-17T02:05:52.968146Z  INFO openshell_server::cli: Gateway-based service routing enabled
+gateway-1  | 2026-12-17T02:05:52.968148Z  INFO openshell_server::cli: Gateway-mediated service authentication disabled
+gateway-1  | 2026-12-17T02:05:52.968150Z  INFO openshell_server::cli: Starting OpenShell server bind=0.0.0.0:8080
+gateway-1  | 2026-12-17T02:05:52.983992Z  INFO openshell_server: gateway-minted sandbox JWT enabled gateway_id=openshell-docker
+gateway-1  | 2026-12-17T02:05:52.984112Z  INFO openshell_server::persistence::sqlite: sizing SQLite connection pool max_connections=5
+gateway-1  | Error:   × configuration error: compute driver binary openshell-driver-docker not
+gateway-1  |   │ found (searched '/usr/local/libexec/openshell-driver-docker', '/usr/local/
+gateway-1  |   │ libexec/openshell/openshell-driver-docker', '/var/lib/openshell/.local/
+gateway-1  |   │ libexec/openshell/openshell-driver-docker', '/usr/libexec/openshell/
+gateway-1  |   │ openshell-driver-docker', '/usr/local/bin/openshell-driver-docker'); set
+gateway-1  |   │ driver_dir in [openshell.gateway], install it in a conventional libexec
+gateway-1  |   │ path such as ~/.local/libexec/openshell, /usr/libexec/openshell, or /usr/
+gateway-1  |   │ local/libexec{,/openshell}, or place it next to the gateway binary
+gateway-1  | 
+gateway-1  | 2026-12-17T02:06:19.010670Z  INFO openshell_server::cli: Gateway configuration loaded from base file and drop-in configs files=["/etc/openshell/gateway.toml"]
+gateway-1  | 2026-12-17T02:06:19.010705Z  WARN openshell_server::cli: TLS disabled — listening on plaintext HTTP
+gateway-1  | 2026-12-17T02:06:19.010709Z  WARN openshell_server::cli: unauthenticated user access is enabled; only use this for trusted local development or a fully trusted fronting proxy
+gateway-1  | 2026-12-17T02:06:19.010712Z  INFO openshell_server::cli: Gateway-based service routing enabled
+gateway-1  | 2026-12-17T02:06:19.010714Z  INFO openshell_server::cli: Gateway-mediated service authentication disabled
+gateway-1  | 2026-12-17T02:06:19.010716Z  INFO openshell_server::cli: Starting OpenShell server bind=0.0.0.0:8080
+gateway-1  | 2026-12-17T02:06:19.026711Z  INFO openshell_server: gateway-minted sandbox JWT enabled gateway_id=openshell-docker
+gateway-1  | 2026-12-17T02:06:19.026836Z  INFO openshell_server::persistence::sqlite: sizing SQLite connection pool max_connections=5
+gateway-1  | Error:   × configuration error: compute driver binary openshell-driver-docker not
+gateway-1  |   │ found (searched '/usr/local/libexec/openshell-driver-docker', '/usr/local/
+gateway-1  |   │ libexec/openshell/openshell-driver-docker', '/var/lib/openshell/.local/
+gateway-1  |   │ libexec/openshell/openshell-driver-docker', '/usr/libexec/openshell/
+gateway-1  |   │ openshell-driver-docker', '/usr/local/bin/openshell-driver-docker'); set
+gateway-1  |   │ driver_dir in [openshell.gateway], install it in a conventional libexec
+gateway-1  |   │ path such as ~/.local/libexec/openshell, /usr/libexec/openshell, or /usr/
+gateway-1  |   │ local/libexec{,/openshell}, or place it next to the gateway binary
+gateway-1  | 

@@ -1,0 +1,6 @@
+gate	result	detail
+1	FAIL	see gate1.log
+2	FAIL	no DENIED line for api.github.com; see gate2.log
+5	FAIL	atime did not separate read from no-read; see gate5.log
+3	FAIL	toolSummary.calls=0, OpenClaw-created sandboxes=1; see gate34-*.log
+4	FAIL	ollama/qwen3:4b exit=1 in 10s, total.txt='cat: /tmp/work/total.txt: No such file o'

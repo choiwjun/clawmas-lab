@@ -1,0 +1,25 @@
+{
+  agents: {
+    defaults: {
+      model: { primary: "ollama/qwen3:4b" },
+      sandbox: { mode: "all", backend: "openshell", scope: "session", workspaceAccess: "rw" },
+    },
+  },
+  plugins: {
+    entries: {
+      openshell: { enabled: true, config: { from: "openclaw", mode: "mirror" } },
+    },
+  },
+  models: {
+    providers: {
+      ollama: {
+        baseUrl: "http://127.0.0.1:11434",
+        apiKey: "ollama-local",
+        api: "ollama",
+        models: [
+          { id: "qwen3:4b", name: "qwen3:4b", input: ["text"], contextTokens: 16384, params: { num_ctx: 16384 } },
+        ],
+      },
+    },
+  },
+}

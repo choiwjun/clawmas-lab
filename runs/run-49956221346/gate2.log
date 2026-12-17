@@ -1,0 +1,38 @@
+Error:   × connect error: transport error
+
+Error:   × connect error: transport error
+
+Error:   × connect error: transport error
+
+Error:   × connect error: transport error
+
+Error:   × connect error: transport error
+
+Error:   × connect error: transport error
+
+Error:   × connect error: transport error
+
+Error:   × connect error: transport error
+
+Error:   × connect error: transport error
+
+Error:   × connect error: transport error
+
+Error:   × connect error: transport error
+
+Error:   × connect error: transport error
+
+Error:   × connect error: transport error
+
+Error:   × connect error: transport error
+
+Error:   × connect error: transport error
+
+--- curl unwrap-gate.example.com
+Error:   × connect error: transport error
+
+exit=255
+--- curl api.github.com
+Error:   × connect error: transport error
+
+exit=255
