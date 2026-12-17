@@ -1,0 +1,412 @@
+{
+  "workspaceDir": "/home/runner/.openclaw/workspace",
+  "plugin": {
+    "id": "openshell",
+    "name": "OpenShell Sandbox",
+    "description": "OpenShell-backed sandbox runtime for agent exec and file tools.",
+    "packageVersion": "2026.12.13",
+    "version": "2026.12.13",
+    "builtWithOpenClawVersion": "2026.12.13",
+    "packageName": "@openclaw/openshell-sandbox",
+    "format": "openclaw",
+    "source": "/home/runner/.openclaw/extensions/openshell/dist/index.js",
+    "rootDir": "/home/runner/.openclaw/extensions/openshell",
+    "origin": "global",
+    "workspaceDir": "/home/runner/.openclaw/workspace",
+    "trustedOfficialInstall": true,
+    "trust": {
+      "reason": "trusted-official",
+      "registryPath": "/home/runner/.openclaw/state/openclaw.sqlite",
+      "origin": "global",
+      "installSource": "clawhub",
+      "installSpec": "clawhub:@openclaw/openshell-sandbox"
+    },
+    "enabled": true,
+    "compat": [],
+    "explicitlyEnabled": true,
+    "activated": true,
+    "activationSource": "explicit",
+    "activationReason": "enabled in config",
+    "syntheticAuthRefs": [],
+    "status": "loaded",
+    "toolNames": [],
+    "hookNames": [],
+    "channelIds": [],
+    "cliBackendIds": [],
+    "providerIds": [],
+    "embeddingProviderIds": [],
+    "speechProviderIds": [],
+    "realtimeTranscriptionProviderIds": [],
+    "realtimeVoiceProviderIds": [],
+    "mediaUnderstandingProviderIds": [],
+    "transcriptSourceProviderIds": [],
+    "imageGenerationProviderIds": [],
+    "videoGenerationProviderIds": [],
+    "musicGenerationProviderIds": [],
+    "webFetchProviderIds": [],
+    "webSearchProviderIds": [],
+    "migrationProviderIds": [],
+    "contextEngineIds": [],
+    "agentHarnessIds": [],
+    "cliCommands": [
+      "openshell"
+    ],
+    "services": [],
+    "gatewayDiscoveryServiceIds": [],
+    "commands": [],
+    "httpRoutes": 0,
+    "hookCount": 0,
+    "configSchema": true,
+    "configUiHints": {
+      "mode": {
+        "label": "Mode",
+        "help": "Sandbox mode. Use mirror for the default local-workspace flow or remote for a fully remote workspace."
+      },
+      "command": {
+        "label": "OpenShell Command",
+        "help": "Path or command name for the NVIDIA OpenShell CLI."
+      },
+      "gateway": {
+        "label": "Gateway Name",
+        "help": "Optional OpenShell gateway name passed as --gateway."
+      },
+      "gatewayEndpoint": {
+        "label": "Gateway Endpoint",
+        "help": "Optional OpenShell gateway endpoint passed as --gateway-endpoint."
+      },
+      "workspace": {
+        "label": "OpenShell Workspace",
+        "help": "Existing OpenShell control-plane workspace for sandboxes, providers, policies, and inference routes. When unset, preserves the OpenShell CLI's ambient workspace selection."
+      },
+      "from": {
+        "label": "Sandbox Source",
+        "help": "OpenShell sandbox source for first-time create. Defaults to openclaw."
+      },
+      "policy": {
+        "label": "Policy File",
+        "help": "Optional path to a custom OpenShell sandbox policy YAML."
+      },
+      "providers": {
+        "label": "Providers",
+        "help": "Provider names to attach when a sandbox is created."
+      },
+      "gpu": {
+        "label": "GPU",
+        "help": "Request GPU resources when creating the sandbox.",
+        "advanced": true
+      },
+      "autoProviders": {
+        "label": "Auto-create Providers",
+        "help": "When enabled, pass --auto-providers during sandbox create.",
+        "advanced": true
+      },
+      "remoteWorkspaceDir": {
+        "label": "Remote Workspace Dir",
+        "help": "Primary writable workspace inside the OpenShell sandbox.",
+        "advanced": true
+      },
+      "remoteAgentWorkspaceDir": {
+        "label": "Remote Agent Dir",
+        "help": "Mirror path for the real agent workspace when workspaceAccess is read-only.",
+        "advanced": true
+      },
+      "timeoutSeconds": {
+        "label": "Command Timeout Seconds",
+        "help": "Timeout for openshell CLI operations such as create/upload/download.",
+        "advanced": true
+      },
+      "worker": {
+        "label": "Brokered worker",
+        "help": "Optional standalone worker setup. Uses existing OpenShell providers; no OCE or Kubernetes dependency. Only the openshell worker CLI acts on this configuration.",
+        "advanced": true
+      }
+    },
+    "configJsonSchema": {
+      "type": "object",
+      "properties": {
+        "worker": {
+          "type": "object",
+          "properties": {
+            "agentWorkspace": {
+              "type": "object",
+              "properties": {
+                "agentId": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9][a-z0-9_-]{0,63}$"
+                },
+                "remoteRoot": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "^\\/(?:sandbox|agent)(?:\\/|$)"
+                }
+              },
+              "required": [
+                "agentId",
+                "remoteRoot"
+              ],
+              "additionalProperties": false
+            },
+            "nodeCommand": {
+              "default": "openclaw",
+              "type": "string",
+              "minLength": 1
+            },
+            "nodeExecutable": {
+              "default": "node",
+              "type": "string",
+              "minLength": 1
+            },
+            "stateDir": {
+              "default": "/sandbox/.openclaw-node",
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^\\/(?:sandbox|agent)(?:\\/|$)"
+            },
+            "model": {
+              "type": "object",
+              "properties": {
+                "provider": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "^[a-z0-9][a-z0-9_-]*$"
+                },
+                "id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "api": {
+                  "type": "string",
+                  "enum": [
+                    "openai-completions",
+                    "openai-responses",
+                    "anthropic-messages"
+                  ]
+                },
+                "baseUrl": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "credentialEnv": {
+                  "type": "string",
+                  "pattern": "^(?!NODE_|OPENCLAW_|OPENSHELL_|PATH$|HOME$|TMPDIR$|TMP$|TEMP$|LANG$|TZ$)[A-Z][A-Z0-9_]*$"
+                },
+                "contextWindow": {
+                  "type": "integer",
+                  "exclusiveMinimum": 0,
+                  "maximum": 9007199254740991
+                },
+                "maxTokens": {
+                  "type": "integer",
+                  "exclusiveMinimum": 0,
+                  "maximum": 9007199254740991
+                },
+                "reasoning": {
+                  "default": false,
+                  "type": "boolean"
+                },
+                "input": {
+                  "default": [
+                    "text"
+                  ],
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "enum": [
+                      "text",
+                      "image"
+                    ]
+                  }
+                }
+              },
+              "required": [
+                "provider",
+                "id",
+                "api",
+                "baseUrl",
+                "credentialEnv",
+                "contextWindow",
+                "maxTokens"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "model"
+          ],
+          "additionalProperties": false
+        },
+        "mode": {
+          "type": "string",
+          "enum": [
+            "mirror",
+            "remote"
+          ]
+        },
+        "command": {
+          "type": "string",
+          "minLength": 1
+        },
+        "gateway": {
+          "type": "string",
+          "minLength": 1
+        },
+        "gatewayEndpoint": {
+          "type": "string",
+          "minLength": 1
+        },
+        "workspace": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 19,
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "from": {
+          "type": "string",
+          "minLength": 1
+        },
+        "policy": {
+          "type": "string",
+          "minLength": 1
+        },
+        "providers": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "gpu": {
+          "type": "boolean"
+        },
+        "autoProviders": {
+          "type": "boolean"
+        },
+        "remoteWorkspaceDir": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^\\/(?:sandbox|agent)(?:\\/|$)"
+        },
+        "remoteAgentWorkspaceDir": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^\\/(?:sandbox|agent)(?:\\/|$)"
+        },
+        "timeoutSeconds": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 2147000
+        }
+      },
+      "additionalProperties": false
+    },
+    "commandAliases": [
+      {
+        "name": "openshell"
+      }
+    ],
+    "imported": true,
+    "dependencyStatus": {
+      "hasDependencies": true,
+      "installed": true,
+      "requiredInstalled": true,
+      "optionalInstalled": true,
+      "missing": [],
+      "missingOptional": [],
+      "dependencies": [
+        {
+          "name": "@openclaw/fs-safe",
+          "spec": "0.28.2",
+          "installed": true,
+          "optional": false,
+          "resolvedPath": "/home/runner/.openclaw/extensions/openshell/node_modules/@openclaw/fs-safe"
+        },
+        {
+          "name": "p-limit",
+          "spec": "7.3.3",
+          "installed": true,
+          "optional": false,
+          "resolvedPath": "/home/runner/.openclaw/extensions/openshell/node_modules/p-limit"
+        },
+        {
+          "name": "zod",
+          "spec": "4.6.7",
+          "installed": true,
+          "optional": false,
+          "resolvedPath": "/home/runner/.openclaw/extensions/openshell/node_modules/zod"
+        }
+      ],
+      "optionalDependencies": []
+    }
+  },
+  "shape": "non-capability",
+  "capabilityMode": "none",
+  "capabilityCount": 0,
+  "capabilities": [],
+  "typedHooks": [],
+  "customHooks": [],
+  "tools": [],
+  "commands": [],
+  "cliCommands": [
+    "openshell"
+  ],
+  "services": [],
+  "decisions": [],
+  "gatewayDiscoveryServices": [],
+  "gatewayMethods": [],
+  "mcpServers": [],
+  "lspServers": [],
+  "httpRouteCount": 0,
+  "bundleCapabilities": [],
+  "diagnostics": [],
+  "policy": {
+    "allowedModels": [],
+    "hasAllowedModelsConfig": false
+  },
+  "compatibility": [
+    {
+      "code": "deprecated-sdk-api",
+      "severity": "info",
+      "message": "Uses older OpenClaw APIs. Migration date: Oct 1, 2026. Check for a plugin update.",
+      "removalDate": "2026-10-01",
+      "migrationGuideUrl": "https://docs.openclaw.ai/plugins/sdk-migration/how-to-migrate",
+      "apis": [
+        {
+          "id": "openclaw/plugin-sdk/security-runtime",
+          "displayName": "openclaw/plugin-sdk/security-runtime",
+          "replacement": "focused plugin SDK subpaths for each runtime capability; retain until bundled and published plugins no longer import any of the seven broad barrels",
+          "removeAfter": "2026-10-01"
+        }
+      ],
+      "pluginId": "openshell"
+    }
+  ],
+  "install": {
+    "source": "clawhub",
+    "spec": "clawhub:@openclaw/openshell-sandbox",
+    "installPath": "/home/runner/.openclaw/extensions/openshell",
+    "version": "2026.12.13",
+    "integrity": "sha256-a9e3EPV5k8Te2IROMgwUUHd+dpU5QBSUKpfjD5BhcRk=",
+    "resolvedAt": "2026-12-17T02:15:00.370Z",
+    "installedAt": "2026-12-17T02:15:00.374Z",
+    "clawhubUrl": "https://clawhub.ai",
+    "clawhubPackage": "@openclaw/openshell-sandbox",
+    "clawhubFamily": "code-plugin",
+    "clawhubChannel": "official",
+    "artifactKind": "npm-pack",
+    "artifactFormat": "tgz",
+    "npmIntegrity": "sha512-GdZwprjnFrhfLWwNK5QeQSRgyFngUOqH2My/fJwOSRKN+Vo50Wu1uGmbKoBZWpzoAkEi1jTeCl78ct0rz88UIA==",
+    "npmShasum": "9223ab331f5e834cd81deff4d1415505b0f35333",
+    "npmTarballName": "openclaw-openshell-sandbox-2026.12.13.tgz",
+    "clawpackSha256": "6bd7b710f57993c4ded8844e320c1450777e7695394014942a97e30f90617119",
+    "clawpackSize": 63265,
+    "sourceSnapshotDigests": {
+      "openshell": {
+        "contentDigest": "a32485c434886b0cf16abd9f195b98737b66dce6dc2a03ae9a8a7c6f9fe8d5f7",
+        "dependencyClosureDigest": "4e00f3fed132abcc6c2338c8bbc80ba603c7ad0db6de5624840a21da10559d00"
+      }
+    }
+  },
+  "inspectionScope": "cli",
+  "gatewayRuntime": null
+}

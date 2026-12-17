@@ -1,0 +1,13 @@
+{
+  "ok": false,
+  "status": "error",
+  "final": "",
+  "payloads": [],
+  "model": null,
+  "provider": null,
+  "sessionId": "993adcb5-7bd7-464b-a1ba-703fc6155e03",
+  "error": {
+    "message": "Sandbox backend \"openshell\" is not registered.\nLoad the plugin that provides it, or set agents.defaults.sandbox.backend=docker.",
+    "kind": "exception"
+  }
+}

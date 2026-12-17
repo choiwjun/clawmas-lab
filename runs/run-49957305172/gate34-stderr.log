@@ -1,0 +1,6 @@
+[diagnostic] lane task error: lane=main durationMs=548 error="Sandbox backend \"openshell\" is not registered.\nLoad the plugin that provides it, or set agents.defaults.sandbox.backend=docker." errorName=SandboxProvisioningError taskKind=turn sessionKey=agent:main:explicit:993adcb5-7bd7-464b-a1ba-703fc6155e03 runId=993adcb5-7bd7-464b-a1ba-703fc6155e03 modelFallbackCandidate=true
+[model-fallback/decision] model fallback chain stopped: reason=sandbox_provisioning candidate=ollama/qwen3:4b errorName=SandboxProvisioningError
+2026-12-17T02:15:28.993+00:00 [state/agent-db] agent database clean-close receipt: written; agent=main
+Sandbox backend "openshell" is not registered.
+Load the plugin that provides it, or set agents.defaults.sandbox.backend=docker.
+[openclaw] log file append failed; records dropped; check that the path is a writable regular file; file=openclaw-2026-12-17.log

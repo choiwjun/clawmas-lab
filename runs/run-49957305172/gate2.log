@@ -1,0 +1,25 @@
+Error:   × No active gateway.
+  │ Set one with: openshell gateway select <name>
+  │ Or register one with: openshell gateway add <endpoint>
+
+ssh: Could not resolve hostname : Name or service not known
+ssh: Could not resolve hostname : Name or service not known
+ssh: Could not resolve hostname : Name or service not known
+ssh: Could not resolve hostname : Name or service not known
+ssh: Could not resolve hostname : Name or service not known
+ssh: Could not resolve hostname : Name or service not known
+ssh: Could not resolve hostname : Name or service not known
+ssh: Could not resolve hostname : Name or service not known
+ssh: Could not resolve hostname : Name or service not known
+ssh: Could not resolve hostname : Name or service not known
+ssh: Could not resolve hostname : Name or service not known
+ssh: Could not resolve hostname : Name or service not known
+ssh: Could not resolve hostname : Name or service not known
+ssh: Could not resolve hostname : Name or service not known
+ssh: Could not resolve hostname : Name or service not known
+--- curl unwrap-gate.example.com
+ssh: Could not resolve hostname : Name or service not known
+exit=255
+--- curl api.github.com
+ssh: Could not resolve hostname : Name or service not known
+exit=255

@@ -1,0 +1,4 @@
+Error:   × No active gateway.
+  │ Set one with: openshell gateway select <name>
+  │ Or register one with: openshell gateway add <endpoint>
+

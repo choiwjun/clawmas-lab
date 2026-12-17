@@ -1,0 +1,5 @@
+openshell-x86_64-unknown-linux-musl.tar.gz: OK
+openshell 0.1.12
+openshell-gateway-x86_64-unknown-linux-gnu.tar.gz: OK
+gwbin/openshell-gateway
+install: cannot stat '': No such file or directory
