@@ -1,0 +1,6 @@
+gate	result	detail
+1	PASS	sandbox 'gate' created and ran its command
+2	FAIL	no DENIED line for api.github.com; see gate2.log
+5	PASS	atime unchanged by ls, changed by read (1577836800 -> 1797476949)
+3	FAIL	toolSummary.calls=0, OpenClaw-created sandboxes=0; see gate34-*.log
+4	FAIL	ollama/qwen3:1.7b exit=1 in 93s, total.txt='cat: /tmp/work/total.txt: No such file o'

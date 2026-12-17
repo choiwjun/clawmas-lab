@@ -1,0 +1,4 @@
+speed qwen3:4b prompt_tok/s=20.1 gen_tok/s=8.2
+model=qwen3:4b exit=1 seconds=618 total=
+speed qwen3:1.7b prompt_tok/s=53.0 gen_tok/s=18.8
+model=qwen3:1.7b exit=1 seconds=93 total=

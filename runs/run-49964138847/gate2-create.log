@@ -1,0 +1,12 @@
+
+Created sandbox: net
+
+  [0.0s] Requesting compute...
+[0.0s] Sandbox allocated
+[0.0s] Pulling image openclaw
+[0.0s] Pulling image openclaw
+Error:   × sandbox entered error phase while provisioning: ImagePullFailed: pull
+  │ Docker image failed: Docker responded with status code 404: pull access
+  │ denied for openclaw, repository does not exist or may require 'docker
+  │ login': denied: requested access to the resource is denied
+

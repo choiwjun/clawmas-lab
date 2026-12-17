@@ -1,0 +1,3 @@
+[agent/embedded] embedded run timeout: runId=e0f3d1b7-f463-47cd-a3bb-d6744c8baef0 sessionId=gate34-qwen3_4b timeoutMs=600000
+[trajectory] retention for agent main: complete; deleted 0 runs (0 logical bytes)
+2026-12-17T03:21:31.342+00:00 [state/agent-db] agent database clean-close receipt: written; agent=main

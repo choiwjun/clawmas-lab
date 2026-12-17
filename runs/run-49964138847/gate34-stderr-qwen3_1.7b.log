@@ -1,0 +1,5 @@
+[agent/embedded] empty response detected: runId=18831c82-c89d-4407-99b0-71150f8e83da sessionId=gate34-qwen3_1.7b provider=ollama/qwen3:1.7b stopReason=stop — retrying 1/1 with visible-answer continuation
+[trajectory] retention for agent main: complete; deleted 0 runs (0 logical bytes)
+[agent/embedded] empty response retries exhausted: runId=18831c82-c89d-4407-99b0-71150f8e83da sessionId=gate34-qwen3_1.7b provider=ollama/qwen3:1.7b attempts=1/1 — surfacing incomplete-turn error
+[agent/embedded] incomplete turn detected: runId=18831c82-c89d-4407-99b0-71150f8e83da sessionId=gate34-qwen3_1.7b provider=ollama/qwen3:1.7b stopReason=stop hasLastAssistant=yes hasCurrentAttemptAssistant=yes payloads=0 tools=0 replaySafe=yes compactions=0 reasoningRetries=0/2 emptyRetries=1/1 missingAssistantRetries=0/1 — surfacing error to user
+2026-12-17T03:23:16.258+00:00 [state/agent-db] agent database clean-close receipt: written; agent=main

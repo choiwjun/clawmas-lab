@@ -1,0 +1,232 @@
+{
+  "payloads": [
+    {
+      "text": "Request timed out before a response was generated: the run reached its 10m limit. Please try again, or raise the limit with `--timeout <seconds>` for `openclaw agent`, or `agents.defaults.timeoutSeconds` in your config.",
+      "isError": true,
+      "mediaUrl": null
+    }
+  ],
+  "meta": {
+    "modelFallbackStopReason": "agent_run_terminal_timeout",
+    "durationMs": 601947,
+    "agentMeta": {
+      "sessionId": "gate34-qwen3_4b",
+      "sessionFile": "agent:main:explicit:gate34-qwen3_4b",
+      "provider": "ollama",
+      "model": "qwen3:4b",
+      "contextTokens": 16384,
+      "contextTokensSource": "resolved",
+      "agentHarnessId": "openclaw",
+      "credentialSource": {
+        "kind": "direct",
+        "evidence": "synthetic",
+        "authorization": "declared"
+      },
+      "contextBudgetStatus": {
+        "schemaVersion": 1,
+        "source": "pre-prompt-estimate",
+        "updatedAt": 1797477090536,
+        "provider": "ollama",
+        "model": "qwen3:4b",
+        "route": "fits",
+        "shouldCompact": false,
+        "estimatedPromptTokens": 4301,
+        "contextTokenBudget": 16384,
+        "promptBudgetBeforeReserve": 12288,
+        "reserveTokens": 4096,
+        "effectiveReserveTokens": 4096,
+        "remainingPromptBudgetTokens": 7987,
+        "overflowTokens": 0,
+        "toolResultReducibleChars": 0,
+        "messageCount": 0,
+        "unwindowedMessageCount": 0,
+        "sessionId": "gate34-qwen3_4b"
+      },
+      "codeModeEngaged": false,
+      "assistantTurns": 1,
+      "terminalReceipt": {
+        "runId": "e0f3d1b7-f463-47cd-a3bb-d6744c8baef0",
+        "sessionId": "gate34-qwen3_4b",
+        "turnId": "e0f3d1b7-f463-47cd-a3bb-d6744c8baef0",
+        "requested": {
+          "provider": "ollama",
+          "model": "qwen3:4b"
+        },
+        "effective": {
+          "provider": "ollama",
+          "model": "qwen3:4b",
+          "responseModel": "qwen3:4b"
+        },
+        "successfulToolNames": [],
+        "rerouted": false,
+        "terminalDisposition": "not-visible"
+      }
+    },
+    "aborted": false,
+    "systemPromptReport": {
+      "source": "run",
+      "generatedAt": 1797477090061,
+      "sessionId": "gate34-qwen3_4b",
+      "sessionKey": "agent:main:explicit:gate34-qwen3_4b",
+      "provider": "ollama",
+      "model": "qwen3:4b",
+      "workspaceDir": "/tmp/work",
+      "bootstrapMaxChars": 20000,
+      "bootstrapTotalMaxChars": 60000,
+      "bootstrapTruncation": {
+        "warningMode": "always",
+        "warningShown": false,
+        "truncatedFiles": 0,
+        "nearLimitFiles": 0,
+        "totalNearLimit": false
+      },
+      "sandbox": {
+        "mode": "all",
+        "sandboxed": true
+      },
+      "systemPrompt": {
+        "chars": 9124,
+        "hash": "d4f43c2d0e7ce609a5dde8205859fb81acdc6610f501d28e638ba545b76eee7e",
+        "projectContextChars": 353,
+        "nonProjectContextChars": 8771
+      },
+      "injectedWorkspaceFiles": [
+        {
+          "name": "AGENTS.md",
+          "path": "/tmp/work/AGENTS.md",
+          "origin": {
+            "kind": "agent-workspace",
+            "rootPath": "/tmp/work"
+          },
+          "missing": true,
+          "rawChars": 0,
+          "injectedChars": 42,
+          "truncated": false
+        },
+        {
+          "name": "SOUL.md",
+          "path": "/tmp/work/SOUL.md",
+          "origin": {
+            "kind": "agent-workspace",
+            "rootPath": "/tmp/work"
+          },
+          "missing": true,
+          "rawChars": 0,
+          "injectedChars": 40,
+          "truncated": false
+        },
+        {
+          "name": "IDENTITY.md",
+          "path": "/tmp/work/IDENTITY.md",
+          "origin": {
+            "kind": "agent-workspace",
+            "rootPath": "/tmp/work"
+          },
+          "missing": true,
+          "rawChars": 0,
+          "injectedChars": 44,
+          "truncated": false
+        },
+        {
+          "name": "BOOTSTRAP.md",
+          "path": "/tmp/work/BOOTSTRAP.md",
+          "origin": {
+            "kind": "agent-workspace",
+            "rootPath": "/tmp/work"
+          },
+          "missing": true,
+          "rawChars": 0,
+          "injectedChars": 0,
+          "truncated": false
+        }
+      ],
+      "skills": {
+        "promptChars": 1197,
+        "hash": "33feded05e4d9b51646a87c82d1b71f945f67dece6ce82a90ba8cae5aaa8ae10",
+        "entries": [
+          {
+            "name": "browser-automation",
+            "blockChars": 339
+          },
+          {
+            "name": "canvas",
+            "blockChars": 258
+          },
+          {
+            "name": "receipt-total",
+            "blockChars": 223
+          }
+        ]
+      },
+      "tools": {
+        "listChars": 0,
+        "schemaChars": 2587,
+        "entries": [
+          {
+            "name": "ls",
+            "summaryChars": 192,
+            "summaryHash": "90bdd7a772f66ad236d45f18e28ee873b8c795fe219804f2c19074a867423e20",
+            "schemaChars": 254,
+            "schemaHash": "ebe8d6a85b7011ec7e0d43a759b3b53b1ce96e682f54a64312b10e89260e9af9",
+            "propertiesCount": 3,
+            "source": "openclaw",
+            "sourceName": "core"
+          },
+          {
+            "name": "read",
+            "summaryChars": 204,
+            "summaryHash": "9af395636d50f5922d62e70b91f9e16bcc5227d2976cb07f64f61a76d51a875a",
+            "schemaChars": 481,
+            "schemaHash": "b1b9b637dfe1dfade40f50c37cf840a298f1992b534cb9425b7470233a6b0cbb",
+            "propertiesCount": 5,
+            "source": "openclaw",
+            "sourceName": "core"
+          },
+          {
+            "name": "write",
+            "summaryChars": 49,
+            "summaryHash": "f9ce3d8ac929a51498c03331b97c59bfaa2bb4d25580a5ddf0102e6a8e173aec",
+            "schemaChars": 191,
+            "schemaHash": "b61d2da23febf5fbda55e391526f36d283e9e9fb7f1a1dbadcf5c618a0632287",
+            "propertiesCount": 2,
+            "source": "openclaw",
+            "sourceName": "core"
+          },
+          {
+            "name": "exec",
+            "summaryChars": 216,
+            "summaryHash": "ca9e2fa59bf5149be36e974bab51dbb64d78d9cdf9b80677d3eae40783dd7cb8",
+            "schemaChars": 1661,
+            "schemaHash": "2a3aca74d34e2742af41a8f46ecaa0f2bd1cb39becf4cdd01ba743c68aecb422",
+            "propertiesCount": 11,
+            "source": "openclaw",
+            "sourceName": "core"
+          }
+        ]
+      },
+      "currentTurn": {
+        "promptChars": 229,
+        "runtimeContextChars": 59,
+        "modelOnlyPromptChars": 0
+      }
+    },
+    "finalPromptText": "Use the receipt-total skill. Read skills/receipt-total/SKILL.md, then run its\nscript with the exec tool on receipts.csv for the month 2026-12. Write only the\nresulting number to a new file total.txt, then reply with that number.\n",
+    "finalAssistantVisibleText": "",
+    "terminalReply": {
+      "disposition": "empty"
+    },
+    "finalAssistantMessageRawText": "",
+    "replayInvalid": true,
+    "livenessState": "paused",
+    "timeoutPhase": "provider",
+    "providerStarted": true,
+    "error": {
+      "kind": "incomplete_turn",
+      "message": "Request timed out before a response was generated: the run reached its 10m limit. Please try again, or raise the limit with `--timeout <seconds>` for `openclaw agent`, or `agents.defaults.timeoutSeconds` in your config.",
+      "fallbackSafe": false
+    },
+    "executionTrace": {
+      "fallbackUsed": false
+    }
+  }
+}

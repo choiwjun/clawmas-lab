@@ -1,0 +1,31 @@
+NAME  CREATED              PHASE
+gate  2026-12-17 03:03:01  Completed
+net   2026-12-17 03:03:04  Error
+Error:   × code: 'The system is not in a state required for the operation's
+  │ execution', message: "sandbox is not ready"
+
+--- curl https://unwrap-gate.example.com/
+Error:   × code: 'The system is not in a state required for the operation's
+  │ execution', message: "sandbox is not ready"
+
+exit=255
+--- curl https://api.github.com/
+Error:   × code: 'The system is not in a state required for the operation's
+  │ execution', message: "sandbox is not ready"
+
+exit=255
+--- bash CONNECT api.github.com:443 via env proxy
+Error:   × code: 'The system is not in a state required for the operation's
+  │ execution', message: "sandbox is not ready"
+
+exit=255
+--- bash CONNECT api.github.com:443 via 10.200.0.1:3128
+Error:   × code: 'The system is not in a state required for the operation's
+  │ execution', message: "sandbox is not ready"
+
+exit=255
+--- bash CONNECT api.github.com:443 via 127.0.0.1:3128
+Error:   × code: 'The system is not in a state required for the operation's
+  │ execution', message: "sandbox is not ready"
+
+exit=255

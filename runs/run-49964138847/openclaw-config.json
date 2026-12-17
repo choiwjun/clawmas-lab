@@ -1,0 +1,91 @@
+{
+  "plugins": {
+    "entries": {
+      "openshell": {
+        "enabled": true,
+        "config": {
+          "from": "openclaw",
+          "mode": "mirror"
+        }
+      },
+      "anthropic": {
+        "config": {
+          "sessionCatalog": {
+            "enabled": false
+          }
+        }
+      },
+      "codex": {
+        "config": {
+          "sessionCatalog": {
+            "enabled": false
+          }
+        }
+      }
+    }
+  },
+  "meta": {
+    "migrations": {
+      "modelPolicyAllowlist": true,
+      "skillWorkshopPlugin": true,
+      "skillLibraryToolSplit": true
+    },
+    "lastTouchedVersion": "2026.12.13"
+  },
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "ollama/qwen3:4b"
+      },
+      "workspace": "/tmp/work",
+      "sandbox": {
+        "mode": "all",
+        "backend": "openshell",
+        "scope": "session",
+        "workspaceAccess": "rw"
+      }
+    }
+  },
+  "skills": {
+    "allowBundled": []
+  },
+  "tools": {
+    "profile": "coding",
+    "allow": [
+      "group:fs",
+      "group:runtime"
+    ],
+    "toolSearch": false,
+    "deny": [
+      "apply_patch",
+      "edit",
+      "process",
+      "secrets",
+      "openclaw_ls",
+      "skills_read"
+    ]
+  },
+  "models": {
+    "providers": {
+      "ollama": {
+        "baseUrl": "http://127.0.0.1:11434",
+        "apiKey": "ollama-local",
+        "api": "ollama",
+        "models": [
+          {
+            "id": "qwen3:4b",
+            "name": "qwen3:4b",
+            "input": [
+              "text"
+            ],
+            "contextTokens": 16384,
+            "params": {
+              "num_ctx": 16384,
+              "num_predict": 2048
+            }
+          }
+        ]
+      }
+    }
+  }
+}
