@@ -1,0 +1,6 @@
+--- curl unwrap-gate.example.com
+/bin/bash: line 1: curl: command not found
+exit=127
+--- curl api.github.com
+/bin/bash: line 1: curl: command not found
+exit=127
