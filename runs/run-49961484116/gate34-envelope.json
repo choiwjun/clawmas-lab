@@ -1,0 +1,392 @@
+{
+  "payloads": [
+    {
+      "text": "The tool search returned results for the \"receipt-total\" skill. The skill is located at \"openclaw:core:read\" and can be used to read a file. The output of the tool search is a list of candidates, including the \"read\" skill.\n\nI will now use the \"read\" skill to read the \"receipts.csv\" file and calculate the total amount from the data. I will then write the resulting number to a new file called \"total.txt\" and reply with that number.",
+      "mediaUrl": null
+    }
+  ],
+  "meta": {
+    "durationMs": 103112,
+    "agentMeta": {
+      "sessionId": "gate34-qwen3_1.7b",
+      "sessionFile": "agent:main:explicit:gate34-qwen3_1.7b",
+      "provider": "ollama",
+      "model": "qwen3:1.7b",
+      "contextTokens": 32768,
+      "contextTokensSource": "resolved-v1",
+      "agentHarnessId": "openclaw",
+      "credentialSource": {
+        "kind": "direct",
+        "evidence": "synthetic",
+        "authorization": "declared"
+      },
+      "usage": {
+        "usageReport": {
+          "state": "available"
+        },
+        "input": 4693,
+        "output": 282,
+        "cacheRead": 23695,
+        "cacheWrite": 0,
+        "total": 28670
+      },
+      "lastCallUsage": {
+        "input": 516,
+        "output": 105,
+        "cacheRead": 4153,
+        "cacheWrite": 0,
+        "cacheTelemetry": {
+          "state": "available"
+        },
+        "cost": {
+          "total": 0
+        },
+        "contextUsage": {
+          "state": "available",
+          "promptTokens": 4669,
+          "totalTokens": 4774
+        },
+        "usageReport": {
+          "state": "available"
+        },
+        "total": 4774
+      },
+      "promptTokens": 4669,
+      "contextBudgetStatus": {
+        "schemaVersion": 1,
+        "source": "pre-prompt-estimate",
+        "updatedAt": 1797476174311,
+        "provider": "ollama",
+        "model": "qwen3:1.7b",
+        "route": "fits",
+        "shouldCompact": false,
+        "estimatedPromptTokens": 5447,
+        "contextTokenBudget": 32768,
+        "promptBudgetBeforeReserve": 24576,
+        "reserveTokens": 8192,
+        "effectiveReserveTokens": 8192,
+        "remainingPromptBudgetTokens": 19129,
+        "overflowTokens": 0,
+        "toolResultReducibleChars": 0,
+        "messageCount": 0,
+        "unwindowedMessageCount": 0,
+        "sessionId": "gate34-qwen3_1.7b"
+      },
+      "codeModeEngaged": false,
+      "assistantTurns": 7,
+      "bridgeCalls": {
+        "search": 1,
+        "describe": 0,
+        "call": 0
+      },
+      "terminalReceipt": {
+        "runId": "afb31065-6d94-4ccb-bf7e-c0430c4863a0",
+        "sessionId": "gate34-qwen3_1.7b",
+        "turnId": "afb31065-6d94-4ccb-bf7e-c0430c4863a0",
+        "requested": {
+          "provider": "ollama",
+          "model": "qwen3:1.7b"
+        },
+        "effective": {
+          "provider": "ollama",
+          "model": "qwen3:1.7b",
+          "responseModel": "qwen3:1.7b"
+        },
+        "successfulToolNames": [
+          "tool_search"
+        ],
+        "rerouted": false,
+        "terminalDisposition": "visible"
+      }
+    },
+    "aborted": false,
+    "systemPromptReport": {
+      "source": "run",
+      "generatedAt": 1797476174084,
+      "sessionId": "gate34-qwen3_1.7b",
+      "sessionKey": "agent:main:explicit:gate34-qwen3_1.7b",
+      "provider": "ollama",
+      "model": "qwen3:1.7b",
+      "workspaceDir": "/tmp/work",
+      "bootstrapMaxChars": 20000,
+      "bootstrapTotalMaxChars": 60000,
+      "bootstrapTruncation": {
+        "warningMode": "always",
+        "warningShown": false,
+        "truncatedFiles": 0,
+        "nearLimitFiles": 0,
+        "totalNearLimit": false
+      },
+      "sandbox": {
+        "mode": "all",
+        "sandboxed": true
+      },
+      "systemPrompt": {
+        "chars": 9149,
+        "hash": "2de5eb8b3c0ffe22f499efefeda90cb8e5a0c843f00dd41f9fcb38f8a33386d5",
+        "projectContextChars": 353,
+        "nonProjectContextChars": 8796
+      },
+      "injectedWorkspaceFiles": [
+        {
+          "name": "AGENTS.md",
+          "path": "/tmp/work/AGENTS.md",
+          "origin": {
+            "kind": "agent-workspace",
+            "rootPath": "/tmp/work"
+          },
+          "missing": true,
+          "rawChars": 0,
+          "injectedChars": 42,
+          "truncated": false
+        },
+        {
+          "name": "SOUL.md",
+          "path": "/tmp/work/SOUL.md",
+          "origin": {
+            "kind": "agent-workspace",
+            "rootPath": "/tmp/work"
+          },
+          "missing": true,
+          "rawChars": 0,
+          "injectedChars": 40,
+          "truncated": false
+        },
+        {
+          "name": "IDENTITY.md",
+          "path": "/tmp/work/IDENTITY.md",
+          "origin": {
+            "kind": "agent-workspace",
+            "rootPath": "/tmp/work"
+          },
+          "missing": true,
+          "rawChars": 0,
+          "injectedChars": 44,
+          "truncated": false
+        },
+        {
+          "name": "BOOTSTRAP.md",
+          "path": "/tmp/work/BOOTSTRAP.md",
+          "origin": {
+            "kind": "agent-workspace",
+            "rootPath": "/tmp/work"
+          },
+          "missing": true,
+          "rawChars": 0,
+          "injectedChars": 0,
+          "truncated": false
+        }
+      ],
+      "skills": {
+        "promptChars": 410,
+        "hash": "b89592d16ddcb8d5b04e74ad68b1a604bfce4290cc8eacd9cbd8874ee8ba0e6f",
+        "entries": [
+          {
+            "name": "browser-automation",
+            "blockChars": 183
+          },
+          {
+            "name": "canvas",
+            "blockChars": 114
+          },
+          {
+            "name": "receipt-total",
+            "blockChars": 72
+          }
+        ]
+      },
+      "tools": {
+        "listChars": 0,
+        "schemaChars": 4402,
+        "entries": [
+          {
+            "name": "ls",
+            "summaryChars": 192,
+            "summaryHash": "90bdd7a772f66ad236d45f18e28ee873b8c795fe219804f2c19074a867423e20",
+            "schemaChars": 254,
+            "schemaHash": "ebe8d6a85b7011ec7e0d43a759b3b53b1ce96e682f54a64312b10e89260e9af9",
+            "propertiesCount": 3,
+            "source": "openclaw",
+            "sourceName": "core"
+          },
+          {
+            "name": "read",
+            "summaryChars": 204,
+            "summaryHash": "9af395636d50f5922d62e70b91f9e16bcc5227d2976cb07f64f61a76d51a875a",
+            "schemaChars": 481,
+            "schemaHash": "b1b9b637dfe1dfade40f50c37cf840a298f1992b534cb9425b7470233a6b0cbb",
+            "propertiesCount": 5,
+            "source": "openclaw",
+            "sourceName": "core"
+          },
+          {
+            "name": "write",
+            "summaryChars": 49,
+            "summaryHash": "f9ce3d8ac929a51498c03331b97c59bfaa2bb4d25580a5ddf0102e6a8e173aec",
+            "schemaChars": 191,
+            "schemaHash": "b61d2da23febf5fbda55e391526f36d283e9e9fb7f1a1dbadcf5c618a0632287",
+            "propertiesCount": 2,
+            "source": "openclaw",
+            "sourceName": "core"
+          },
+          {
+            "name": "exec",
+            "summaryChars": 216,
+            "summaryHash": "ca9e2fa59bf5149be36e974bab51dbb64d78d9cdf9b80677d3eae40783dd7cb8",
+            "schemaChars": 1661,
+            "schemaHash": "2a3aca74d34e2742af41a8f46ecaa0f2bd1cb39becf4cdd01ba743c68aecb422",
+            "propertiesCount": 11,
+            "source": "openclaw",
+            "sourceName": "core"
+          },
+          {
+            "name": "tool_search",
+            "summaryChars": 578,
+            "summaryHash": "12968dbcc400e0a77bd50f256ad6d45b9d83a99db1ec3c7d9b8a24ccbc86eaab",
+            "schemaChars": 1139,
+            "schemaHash": "68200f9c9d55e96ea6795d854144f9d5ab43609c19169cf460fba0b0709c25a6",
+            "propertiesCount": 3,
+            "source": "openclaw",
+            "sourceName": "core"
+          },
+          {
+            "name": "tool_describe",
+            "summaryChars": 195,
+            "summaryHash": "315941ec801884bbab10e2c383a26d4ae3f0777c5afb566a550305f900669ca7",
+            "schemaChars": 466,
+            "schemaHash": "9462d46519dcafaf21e875401fe5fce3fa5fec8bcd201aaf004017fcb8f0343f",
+            "propertiesCount": 2,
+            "source": "openclaw",
+            "sourceName": "core"
+          },
+          {
+            "name": "dispatch_action",
+            "summaryChars": 242,
+            "summaryHash": "cf72e84848e712bf0d5ede108ce5c727df5a9e4e36febd4ed9f94122fb4dfbc6",
+            "schemaChars": 210,
+            "schemaHash": "f48bfb0705c11b32ccbdfd456b791ce458604b1f51b1e31f61bc2d7b25ae07b9",
+            "propertiesCount": 2,
+            "source": "openclaw",
+            "sourceName": "core"
+          }
+        ],
+        "deferred": {
+          "entries": [
+            {
+              "name": "create_goal",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 306
+            },
+            {
+              "name": "get_goal",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 33
+            },
+            {
+              "name": "session_status",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 356
+            },
+            {
+              "name": "sessions_history",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 1348
+            },
+            {
+              "name": "sessions_list",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 1327
+            },
+            {
+              "name": "sessions_search",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 509
+            },
+            {
+              "name": "sessions_send",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 873
+            },
+            {
+              "name": "sessions_spawn",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 6963
+            },
+            {
+              "name": "skills_read",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 138
+            },
+            {
+              "name": "subagents",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 320
+            },
+            {
+              "name": "update_goal",
+              "source": "openclaw",
+              "sourceName": "core",
+              "schemaChars": 207
+            }
+          ],
+          "schemaChars": 12380
+        }
+      },
+      "currentTurn": {
+        "promptChars": 229,
+        "runtimeContextChars": 135,
+        "modelOnlyPromptChars": 0
+      }
+    },
+    "finalPromptText": "Use the receipt-total skill. Read skills/receipt-total/SKILL.md, then run its\nscript with the exec tool on receipts.csv for the month 2026-12. Write only the\nresulting number to a new file total.txt, then reply with that number.\n",
+    "finalAssistantVisibleText": "The tool search returned results for the \"receipt-total\" skill. The skill is located at \"openclaw:core:read\" and can be used to read a file. The output of the tool search is a list of candidates, including the \"read\" skill.\n\nI will now use the \"read\" skill to read the \"receipts.csv\" file and calculate the total amount from the data. I will then write the resulting number to a new file called \"total.txt\" and reply with that number.",
+    "finalAssistantRawText": "The tool search returned results for the \"receipt-total\" skill. The skill is located at \"openclaw:core:read\" and can be used to read a file. The output of the tool search is a list of candidates, including the \"read\" skill.\n\nI will now use the \"read\" skill to read the \"receipts.csv\" file and calculate the total amount from the data. I will then write the resulting number to a new file called \"total.txt\" and reply with that number.",
+    "replayInvalid": false,
+    "livenessState": "working",
+    "stopReason": "stop",
+    "completion": {
+      "stopReason": "stop",
+      "finishReason": "stop"
+    },
+    "terminalReply": {
+      "disposition": "visible",
+      "text": "The tool search returned results for the \"receipt-total\" skill. The skill is located at \"openclaw:core:read\" and can be used to read a file. The output of the tool search is a list of candidates, including the \"read\" skill.\n\nI will now use the \"read\" skill to read the \"receipts.csv\" file and calculate the total amount from the data. I will then write the resulting number to a new file called \"total.txt\" and reply with that number."
+    },
+    "terminalReplyExpectation": "result-required",
+    "executionTrace": {
+      "winnerProvider": "ollama",
+      "winnerModel": "qwen3:1.7b",
+      "attempts": [
+        {
+          "provider": "ollama",
+          "model": "qwen3:1.7b",
+          "result": "success",
+          "stage": "assistant"
+        }
+      ],
+      "fallbackUsed": false,
+      "runner": "embedded"
+    },
+    "requestShaping": {
+      "thinking": "off"
+    },
+    "toolSummary": {
+      "calls": 6,
+      "tools": [
+        "tool_search"
+      ],
+      "failures": 5
+    },
+    "finalAssistantMessageRawText": "The tool search returned results for the \"receipt-total\" skill. The skill is located at \"openclaw:core:read\" and can be used to read a file. The output of the tool search is a list of candidates, including the \"read\" skill.\n\nI will now use the \"read\" skill to read the \"receipts.csv\" file and calculate the total amount from the data. I will then write the resulting number to a new file called \"total.txt\" and reply with that number."
+  }
+}

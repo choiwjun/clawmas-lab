@@ -1,0 +1,8 @@
+--- CONNECT unwrap-gate.example.com:443
+/bin/bash: connect: Connection refused
+/bin/bash: line 1: /dev/tcp/127.0.0.1/3128: Connection refused
+exit=9
+--- CONNECT api.github.com:443
+/bin/bash: connect: Connection refused
+/bin/bash: line 1: /dev/tcp/127.0.0.1/3128: Connection refused
+exit=9

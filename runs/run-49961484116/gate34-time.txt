@@ -1,0 +1,2 @@
+model=qwen3:4b exit=1 seconds=611 total=
+model=qwen3:1.7b exit=0 seconds=112 total=
