@@ -56,7 +56,11 @@ gate1() {
   curl -fsSLO "https://github.com/ai-openshell/openshell/releases/download/v$OS_VER/openshell-gateway-checksums-sha256.txt"
   grep -E ' \*?openshell-gateway-x86_64-unknown-linux-gnu\.tar\.gz$' openshell-gateway-checksums-sha256.txt \
     | head -1 | sed 's/\*//' | sha256sum -c - || echo "gateway checksum line not matched"
+  curl -fsSLO "https://github.com/ai-openshell/openshell/releases/download/v$OS_VER/openshell-driver-docker-x86_64-unknown-linux-gnu.tar.gz"
+  grep -E ' \*?openshell-driver-docker-x86_64-unknown-linux-gnu\.tar\.gz$' openshell-gateway-checksums-sha256.txt \
+    | head -1 | sed 's/\*//' | sha256sum -c - || echo "driver checksum line not matched"
   mkdir -p gwbin && tar xzf openshell-gateway-x86_64-unknown-linux-gnu.tar.gz -C gwbin
+  tar xzf openshell-driver-docker-x86_64-unknown-linux-gnu.tar.gz -C gwbin
   find gwbin -type f
   drv=$(find gwbin -type f -name openshell-driver-docker | head -1)
   sudo install -D -m755 "$drv" /var/lib/openshell/.local/libexec/openshell/openshell-driver-docker
@@ -68,11 +72,10 @@ gate1() {
     docker compose logs --no-color gateway | tail -40
     docker compose stop gateway
     gw=$(find gwbin -type f -name openshell-gateway | head -1)
-    install -m755 "$gw" "$(dirname "$drv")/openshell-gateway.bin" 2>/dev/null || true
     sudo env OPENSHELL_GATEWAY_CONFIG=/tmp/osgw/gateway.toml \
       OPENSHELL_DB_URL="sqlite:/var/lib/openshell/gateway.db?mode=rwc" \
       XDG_DATA_HOME=/var/lib/openshell HOME=/var/lib/openshell \
-      nohup "$(dirname "$drv")/openshell-gateway.bin" > /tmp/gw-native.log 2>&1 &
+      nohup "$PWD/$gw" > /tmp/gw-native.log 2>&1 &
     for i in $(seq 1 30); do curl -sf http://127.0.0.1:8081/healthz && break; sleep 2; done
     tail -40 /tmp/gw-native.log
   fi
@@ -152,10 +155,12 @@ setup_agent() {
 ( setup_agent ) > "$OUT/gate34-setup.log" 2>&1
 echo "setup exit=$?" >> "$OUT/gate34-setup.log"
 
-# `plugins install` records the plugin (allow list, install record) in the
-# ambient config, and a pinned --config file drops that record ("backend
-# openshell is not registered"). So merge the gate settings into the ambient
-# config and run without --config.
+# `plugins install` records the plugin in the ambient config, so merge the gate
+# settings there. `openclaw agent exec` loads plugins without full registration,
+# and the openshell plugin registers its sandbox backend only in full mode
+# ("backend openshell is not registered"), so the turn runs with
+# `openclaw agent --local`, which preloads the plugin registry.
+rm -rf /tmp/work && mkdir -p /tmp/work && cp -r "$ROOT/gate/sample/." /tmp/work/
 OC_CFG="${OPENCLAW_CONFIG_PATH:-$HOME/.openclaw/openclaw.json}"
 MODEL="$MODEL" OC_CFG="$OC_CFG" OC_ROOT="$(npm root -g)/openclaw" node - <<'JS' > "$OUT/gate34-config-merge.log" 2>&1
 const fs = require("fs");
@@ -174,6 +179,7 @@ const merge = (a, b) => { for (const k of Object.keys(b)) {
 merge(cfg, {
   agents: { defaults: {
     model: { primary: `ollama/${m}` },
+    workspace: "/tmp/work",
     sandbox: { mode: "all", backend: "openshell", scope: "session", workspaceAccess: "rw" },
   } },
   plugins: { entries: { openshell: { enabled: true, config: { from: "openclaw", mode: "mirror" } } } },
@@ -191,25 +197,43 @@ JS
 cp "$OC_CFG" "$OUT/openclaw-config.json" 2>/dev/null || true
 openclaw plugins inspect openshell --runtime --json > "$OUT/gate3-plugin-inspect.json" 2>&1 || true
 
-rm -rf /tmp/work && mkdir -p /tmp/work && cp -r "$ROOT/gate/sample/." /tmp/work/
 openshell sandbox list > "$OUT/gate3-sandboxes-before.txt" 2>&1
+( while sleep 5; do openshell sandbox list 2>&1; done ) > "$OUT/gate3-sandboxes-during.txt" &
+sampler=$!
 t0=$(date +%s)
-timeout 700 openclaw agent exec --cwd /tmp/work \
-  --model "ollama/$MODEL" --local-model-lean --timeout 600 --json \
-  --message-file "$ROOT/gate/task.md" > "$OUT/gate34-envelope.json" 2> "$OUT/gate34-stderr.log"
+( cd /tmp/work && timeout 700 openclaw agent --local --agent main --session-id gate34 \
+  --model "ollama/$MODEL" --timeout 600 --json \
+  --message-file "$ROOT/gate/task.md" ) > "$OUT/gate34-envelope.json" 2> "$OUT/gate34-stderr.log"
 rc=$?
 t1=$(date +%s)
+kill "$sampler" 2>/dev/null || true
 echo "exit=$rc seconds=$((t1 - t0))" > "$OUT/gate34-time.txt"
 cat /tmp/work/total.txt > "$OUT/gate4-total.txt" 2>&1 || true
 openshell sandbox list > "$OUT/gate3-sandboxes-after.txt" 2>&1
-for s in $(awk 'NR>1 {print $1}' "$OUT/gate3-sandboxes-after.txt" | grep -vx gate); do
+# Sandboxes OpenClaw created = names in the after-list that are not "gate"
+# and were not in the before-list (only when the list command worked).
+names() { cat "$@" | awk '$1 ~ /^[A-Za-z0-9][A-Za-z0-9_.-]*$/ && $1 != "NAME" {print $1}' | grep -vx gate | sort -u; }
+newlist=$(comm -13 <(names "$OUT/gate3-sandboxes-before.txt") \
+  <(names "$OUT/gate3-sandboxes-during.txt" "$OUT/gate3-sandboxes-after.txt"))
+for s in $newlist; do
   openshell logs "$s" --since 30m --source sandbox -n 500 > "$OUT/gate3-logs-$s.log" 2>&1 || true
 done
+newsb=$(printf '%s\n' $newlist | grep -c . || true)
 
-calls=$(python3 -c 'import json,sys
-try: print(json.load(open(sys.argv[1])).get("toolSummary",{}).get("calls",0))
+calls=$(python3 -I -c 'import json,sys
+def find(o):
+    if isinstance(o, dict):
+        t = o.get("toolSummary")
+        if isinstance(t, dict) and isinstance(t.get("calls"), int): return t["calls"]
+        for v in o.values():
+            r = find(v)
+            if r is not None: return r
+    elif isinstance(o, list):
+        for v in o:
+            r = find(v)
+            if r is not None: return r
+try: print(find(json.load(open(sys.argv[1]))) or 0)
 except Exception: print(0)' "$OUT/gate34-envelope.json")
-newsb=$(awk 'NR>1 {print $1}' "$OUT/gate3-sandboxes-after.txt" | grep -vxc gate || true)
 if [ "${calls:-0}" -ge 1 ] && [ "${newsb:-0}" -ge 1 ]; then
   mark 3 PASS "toolSummary.calls=$calls, OpenClaw-created sandboxes=$newsb"
 else
