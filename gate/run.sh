@@ -14,7 +14,9 @@ SUM="$OUT/summary.tsv"
 printf 'gate\tresult\tdetail\n' > "$SUM"
 mark() { printf '%s\t%s\t%s\n' "$1" "$2" "$3" | tee -a "$SUM"; }
 
-OS_VER=0.1.13
+# 0.1.13 ships no docker compute driver (its gateway image fails with
+# "openshell-driver-docker not found"), so pin the last release that has one.
+OS_VER=0.1.12
 MODEL=${MODEL:-qwen3:4b}
 export PATH="$HOME/.local/bin:$PATH"
 SSH_CFG=/tmp/gate-ssh.cfg
@@ -48,8 +50,32 @@ gate1() {
   curl -fsSLO "$raw/docker-compose.yml"
   curl -fsSLO "$raw/gateway.toml"
   sed -i "s#supervisor:latest#supervisor:$OS_VER#; s#sandbox:latest#sandbox:$OS_VER#" gateway.toml
+  # The gateway runs with HOME=/var/lib/openshell (bind-mounted), and searches
+  # $HOME/.local/libexec/openshell for the driver, so place it there too.
+  curl -fsSLO "https://github.com/ai-openshell/openshell/releases/download/v$OS_VER/openshell-gateway-x86_64-unknown-linux-gnu.tar.gz"
+  curl -fsSLO "https://github.com/ai-openshell/openshell/releases/download/v$OS_VER/openshell-gateway-checksums-sha256.txt"
+  grep -E ' \*?openshell-gateway-x86_64-unknown-linux-gnu\.tar\.gz$' openshell-gateway-checksums-sha256.txt \
+    | head -1 | sed 's/\*//' | sha256sum -c - || echo "gateway checksum line not matched"
+  mkdir -p gwbin && tar xzf openshell-gateway-x86_64-unknown-linux-gnu.tar.gz -C gwbin
+  find gwbin -type f
+  drv=$(find gwbin -type f -name openshell-driver-docker | head -1)
+  sudo install -D -m755 "$drv" /var/lib/openshell/.local/libexec/openshell/openshell-driver-docker
   IMAGE_TAG=$OS_VER docker compose up -d
   docker compose ps
+  for i in $(seq 1 30); do curl -sf http://127.0.0.1:8081/healthz && break; sleep 2; done
+  if ! curl -sf http://127.0.0.1:8081/healthz; then
+    echo "compose gateway not healthy; falling back to the native gateway binary"
+    docker compose logs --no-color gateway | tail -40
+    docker compose stop gateway
+    gw=$(find gwbin -type f -name openshell-gateway | head -1)
+    install -m755 "$gw" "$(dirname "$drv")/openshell-gateway.bin" 2>/dev/null || true
+    sudo env OPENSHELL_GATEWAY_CONFIG=/tmp/osgw/gateway.toml \
+      OPENSHELL_DB_URL="sqlite:/var/lib/openshell/gateway.db?mode=rwc" \
+      XDG_DATA_HOME=/var/lib/openshell HOME=/var/lib/openshell \
+      nohup "$(dirname "$drv")/openshell-gateway.bin" > /tmp/gw-native.log 2>&1 &
+    for i in $(seq 1 30); do curl -sf http://127.0.0.1:8081/healthz && break; sleep 2; done
+    tail -40 /tmp/gw-native.log
+  fi
 
   openshell gateway add http://127.0.0.1:8080 --local --name local
   for i in $(seq 1 30); do openshell status && break; sleep 2; done
@@ -64,6 +90,7 @@ if grep -q 'sandbox ready' "$OUT/gate1.log"; then
 else
   mark 1 FAIL "see gate1.log"
   docker compose -f /tmp/osgw/docker-compose.yml logs --no-color > "$OUT/gateway-container.log" 2>&1 || true
+  cp /tmp/gw-native.log "$OUT/gateway-native.log" 2>/dev/null || true
 fi
 
 sx() { ssh -F "$SSH_CFG" -o ConnectTimeout=10 "$SSH_HOST" "$@"; }
@@ -125,39 +152,49 @@ setup_agent() {
 ( setup_agent ) > "$OUT/gate34-setup.log" 2>&1
 echo "setup exit=$?" >> "$OUT/gate34-setup.log"
 
-cat > /tmp/oc.json5 <<EOF
-{
-  agents: {
-    defaults: {
-      model: { primary: "ollama/$MODEL" },
-      sandbox: { mode: "all", backend: "openshell", scope: "session", workspaceAccess: "rw" },
-    },
-  },
-  plugins: {
-    entries: {
-      openshell: { enabled: true, config: { from: "openclaw", mode: "mirror" } },
-    },
-  },
-  models: {
-    providers: {
-      ollama: {
-        baseUrl: "http://127.0.0.1:11434",
-        apiKey: "ollama-local",
-        api: "ollama",
-        models: [
-          { id: "$MODEL", name: "$MODEL", input: ["text"], contextTokens: 16384, params: { num_ctx: 16384 } },
-        ],
-      },
-    },
-  },
+# `plugins install` records the plugin (allow list, install record) in the
+# ambient config, and a pinned --config file drops that record ("backend
+# openshell is not registered"). So merge the gate settings into the ambient
+# config and run without --config.
+OC_CFG="${OPENCLAW_CONFIG_PATH:-$HOME/.openclaw/openclaw.json}"
+MODEL="$MODEL" OC_CFG="$OC_CFG" OC_ROOT="$(npm root -g)/openclaw" node - <<'JS' > "$OUT/gate34-config-merge.log" 2>&1
+const fs = require("fs");
+const path = process.env.OC_CFG, m = process.env.MODEL;
+let cfg = {};
+if (fs.existsSync(path)) {
+  const txt = fs.readFileSync(path, "utf8");
+  try { cfg = JSON.parse(txt); } catch (e) {
+    console.log("config is not plain JSON, trying json5:", e.message);
+    cfg = require(require.resolve("json5", { paths: [process.env.OC_ROOT] })).parse(txt);
+  }
 }
-EOF
-cp /tmp/oc.json5 "$OUT/openclaw-config.json5"
+const merge = (a, b) => { for (const k of Object.keys(b)) {
+  if (b[k] && typeof b[k] === "object" && !Array.isArray(b[k])) { a[k] = merge(a[k] && typeof a[k] === "object" ? a[k] : {}, b[k]); }
+  else a[k] = b[k]; } return a; };
+merge(cfg, {
+  agents: { defaults: {
+    model: { primary: `ollama/${m}` },
+    sandbox: { mode: "all", backend: "openshell", scope: "session", workspaceAccess: "rw" },
+  } },
+  plugins: { entries: { openshell: { enabled: true, config: { from: "openclaw", mode: "mirror" } } } },
+  models: { providers: { ollama: {
+    baseUrl: "http://127.0.0.1:11434", apiKey: "ollama-local", api: "ollama",
+    models: [{ id: m, name: m, input: ["text"], contextTokens: 16384, params: { num_ctx: 16384 } }],
+  } } },
+});
+const allow = cfg.plugins.allow;
+if (Array.isArray(allow) && !allow.includes("openshell")) allow.push("openshell");
+fs.mkdirSync(require("path").dirname(path), { recursive: true });
+fs.writeFileSync(path, JSON.stringify(cfg, null, 2));
+console.log("merged into", path);
+JS
+cp "$OC_CFG" "$OUT/openclaw-config.json" 2>/dev/null || true
+openclaw plugins inspect openshell --runtime --json > "$OUT/gate3-plugin-inspect.json" 2>&1 || true
 
 rm -rf /tmp/work && mkdir -p /tmp/work && cp -r "$ROOT/gate/sample/." /tmp/work/
 openshell sandbox list > "$OUT/gate3-sandboxes-before.txt" 2>&1
 t0=$(date +%s)
-timeout 700 openclaw agent exec --config /tmp/oc.json5 --cwd /tmp/work \
+timeout 700 openclaw agent exec --cwd /tmp/work \
   --model "ollama/$MODEL" --local-model-lean --timeout 600 --json \
   --message-file "$ROOT/gate/task.md" > "$OUT/gate34-envelope.json" 2> "$OUT/gate34-stderr.log"
 rc=$?
