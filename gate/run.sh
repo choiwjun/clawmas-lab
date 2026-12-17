@@ -17,7 +17,10 @@ mark() { printf '%s\t%s\t%s\n' "$1" "$2" "$3" | tee -a "$SUM"; }
 # 0.1.13 ships no docker compute driver (its gateway image fails with
 # "openshell-driver-docker not found"), so pin the last release that has one.
 OS_VER=0.1.12
-MODEL=${MODEL:-qwen3:4b}
+MODEL=${MODEL:-qwen3:4b-instruct}
+# The workflow's default input is qwen3:4b, the thinking-only build; use the
+# instruct build of the same model instead.
+[ "$MODEL" = qwen3:4b ] && MODEL=qwen3:4b-instruct
 export PATH="$HOME/.local/bin:$PATH"
 SSH_CFG=/tmp/gate-ssh.cfg
 
@@ -99,13 +102,19 @@ fi
 sx() { ssh -F "$SSH_CFG" -o ConnectTimeout=10 "$SSH_HOST" "$@"; }
 
 # ---------------------------------------------------------------- gate 2
-# The base image has no curl and the 'gate' sandbox's main process has exited,
-# so use a second sandbox from the OpenClaw image (the one the plugin uses too),
-# kept alive with sleep, like the official first-network-policy tutorial.
+# The base image has no curl, the 'gate' sandbox's main process has exited, and
+# the CLI takes only full image references (a bare "openclaw" 404s). Build a
+# local image = base image + curl (the driver pulls only if not present), run
+# it kept alive with sleep, like the official first-network-policy tutorial.
+# The OpenClaw plugin creates its sandboxes from the same image.
+GATE_IMG=gate-tools:1
+printf 'FROM nvcr.io/nvidia/base/ubuntu:24.04\nRUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends curl ca-certificates gawk && rm -rf /var/lib/apt/lists/*\n' \
+  | docker build -t "$GATE_IMG" - > "$OUT/gate-image-build.log" 2>&1
+echo "image build exit=$?" >> "$OUT/gate-image-build.log"
 NET_CFG=/tmp/gate-net-ssh.cfg
 nx() { ssh -F "$NET_CFG" -o ConnectTimeout=10 "$NET_HOST" "$@"; }
 gate2() {
-  ( timeout 1500 openshell sandbox create --name net --from openclaw --no-auto-providers --no-tty \
+  ( timeout 1500 openshell sandbox create --name net --from "$GATE_IMG" --no-auto-providers --no-tty \
       -- sleep 1200 > "$OUT/gate2-create.log" 2>&1 & )
   for i in $(seq 1 72); do
     if openshell sandbox ssh-config net > "$NET_CFG" 2>/dev/null; then
@@ -186,7 +195,7 @@ echo "setup exit=$?" >> "$OUT/gate34-setup.log"
 # `openclaw agent --local`, which preloads the plugin registry.
 rm -rf /tmp/work && mkdir -p /tmp/work && cp -r "$ROOT/gate/sample/." /tmp/work/
 OC_CFG="${OPENCLAW_CONFIG_PATH:-$HOME/.openclaw/openclaw.json}"
-MODEL="$MODEL" OC_CFG="$OC_CFG" OC_ROOT="$(npm root -g)/openclaw" node - <<'JS' > "$OUT/gate34-config-merge.log" 2>&1
+GATE_IMG="$GATE_IMG" MODEL="$MODEL" OC_CFG="$OC_CFG" OC_ROOT="$(npm root -g)/openclaw" node - <<'JS' > "$OUT/gate34-config-merge.log" 2>&1
 const fs = require("fs");
 const path = process.env.OC_CFG, m = process.env.MODEL;
 let cfg = {};
@@ -206,7 +215,7 @@ merge(cfg, {
     workspace: "/tmp/work",
     sandbox: { mode: "all", backend: "openshell", scope: "session", workspaceAccess: "rw" },
   } },
-  plugins: { entries: { openshell: { enabled: true, config: { from: "openclaw", mode: "mirror" } } } },
+  plugins: { entries: { openshell: { enabled: true, config: { from: process.env.GATE_IMG, mode: "mirror" } } } },
   // Keep the prompt small for a CPU-only model: only the workspace skill, and
   // only read/write/exec/ls exposed directly (about 3.3k prompt tokens).
   skills: { allowBundled: [] },
@@ -229,9 +238,11 @@ openclaw plugins inspect openshell --runtime --json > "$OUT/gate3-plugin-inspect
 openshell sandbox list > "$OUT/gate3-sandboxes-before.txt" 2>&1
 ( while sleep 5; do openshell sandbox list 2>&1; done ) > "$OUT/gate3-sandboxes-during.txt" &
 sampler=$!
-# One turn per model: the requested model first, a smaller one only if the
-# first does not finish with the right total.
-FALLBACK=${FALLBACK_MODEL:-qwen3:1.7b}
+# One turn per model: the requested model first, a second one only if the
+# first does not finish with the right total. qwen3:4b is the thinking-only
+# build (same blobs as 4b-thinking) and ignores think:false, so it ran out the
+# 10 minutes on one turn; the instruct build does not think.
+FALLBACK=${FALLBACK_MODEL:-qwen2.5:3b}
 for m in "$MODEL" "$FALLBACK"; do
   [ "$m" = "$MODEL" ] || ollama pull "$m" >> "$OUT/gate34-setup.log" 2>&1
   tag=${m//[:\/]/_}
@@ -252,7 +263,7 @@ for m in "$MODEL" "$FALLBACK"; do
   [ "$m" = "$FALLBACK" ] && break
 done
 kill "$sampler" 2>/dev/null || true
-journalctl -u ollama --no-pager -n 200 > "$OUT/ollama-server.log" 2>&1 || true
+journalctl -u ollama --no-pager -n 3000 > "$OUT/ollama-server.log" 2>&1 || true
 cat /tmp/work/total.txt > "$OUT/gate4-total.txt" 2>&1 || true
 openshell sandbox list > "$OUT/gate3-sandboxes-after.txt" 2>&1
 # Sandboxes OpenClaw created = names in the after-list that are not "gate"
