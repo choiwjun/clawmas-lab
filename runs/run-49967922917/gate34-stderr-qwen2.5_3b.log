@@ -1,0 +1,4 @@
+[tools] write failed: Error: openclaw-openshell-fs: 1: python3: not found | 127
+[agents/agent-command] [agent] run 09ef690d-067d-4a9f-9458-138109dd4623 ended with stopReason=stop
+[trajectory] retention for agent main: complete; deleted 0 runs (0 logical bytes)
+2026-12-17T03:40:47.138+00:00 [state/agent-db] agent database clean-close receipt: written; agent=main

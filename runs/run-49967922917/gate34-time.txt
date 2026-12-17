@@ -1,0 +1,4 @@
+speed qwen3:4b-instruct prompt_tok/s=28.4 gen_tok/s=6.6
+model=qwen3:4b-instruct exit=0 seconds=263 total=
+speed qwen2.5:3b prompt_tok/s=41.5 gen_tok/s=8.5
+model=qwen2.5:3b exit=0 seconds=187 total=43.50

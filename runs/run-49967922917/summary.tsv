@@ -1,0 +1,6 @@
+gate	result	detail
+1	PASS	sandbox 'gate' created and ran its command
+2	PASS	5 DENIED lines exported to gate2-denied.log
+5	PASS	atime unchanged by ls, changed by read (1577836800 -> 1797478232)
+3	PASS	toolSummary.calls=6, OpenClaw-created sandboxes=2
+4	PASS	ollama/qwen2.5:3b finished in 187s, total.txt=43.50
