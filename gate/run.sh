@@ -99,22 +99,38 @@ fi
 sx() { ssh -F "$SSH_CFG" -o ConnectTimeout=10 "$SSH_HOST" "$@"; }
 
 # ---------------------------------------------------------------- gate 2
+# The base image has no curl and the 'gate' sandbox's main process has exited,
+# so use a second sandbox from the OpenClaw image (the one the plugin uses too),
+# kept alive with sleep, like the official first-network-policy tutorial.
+NET_CFG=/tmp/gate-net-ssh.cfg
+nx() { ssh -F "$NET_CFG" -o ConnectTimeout=10 "$NET_HOST" "$@"; }
 gate2() {
-  openshell sandbox ssh-config gate > "$SSH_CFG"
-  SSH_HOST=$(awk '/^Host / { print $2; exit }' "$SSH_CFG")
-  for i in $(seq 1 15); do sx true && break; sleep 2; done
-  sx 'env | grep -i _proxy; command -v curl wget python3 || true'
-  # The base image has no curl, so ask the sandbox proxy for a tunnel with
-  # bash itself (CONNECT host:443), the same request curl would send.
+  ( timeout 1500 openshell sandbox create --name net --from openclaw --no-auto-providers --no-tty \
+      -- sleep 1200 > "$OUT/gate2-create.log" 2>&1 & )
+  for i in $(seq 1 72); do
+    if openshell sandbox ssh-config net > "$NET_CFG" 2>/dev/null; then
+      NET_HOST=$(awk '/^Host / { print $2; exit }' "$NET_CFG")
+      nx true 2>/dev/null && break
+    fi
+    sleep 5
+  done
+  openshell sandbox list
+  NET_HOST=$(awk '/^Host / { print $2; exit }' "$NET_CFG")
+  nx 'env | grep -i _proxy; command -v curl wget python3 node; cat /etc/resolv.conf' 2>&1
   for h in unwrap-gate.example.com api.github.com; do
-    echo "--- CONNECT $h:443"
-    sx "p=\${HTTPS_PROXY:-\${https_proxy:-http://127.0.0.1:3128}}; p=\${p#*://}; p=\${p%%/*}; \
-      exec 3<>/dev/tcp/\${p%:*}/\${p##*:} || exit 9; \
-      printf 'CONNECT $h:443 HTTP/1.1\r\nHost: $h:443\r\n\r\n' >&3; timeout 8 head -n 1 <&3"
+    echo "--- curl https://$h/"
+    nx "curl -sS --max-time 8 -o /dev/null -w '%{http_code}\n' https://$h/"; echo "exit=$?"
+  done
+  # Same request without curl, in case the image has none.
+  for proxy in "" 10.200.0.1:3128 127.0.0.1:3128; do
+    echo "--- bash CONNECT api.github.com:443 via ${proxy:-env proxy}"
+    nx "p=$proxy; [ -n \"\$p\" ] || { p=\${HTTPS_PROXY:-\${https_proxy:-}}; p=\${p#*://}; p=\${p%%/*}; }; \
+      [ -n \"\$p\" ] || exit 8; exec 3<>/dev/tcp/\${p%:*}/\${p##*:} || exit 9; \
+      printf 'CONNECT api.github.com:443 HTTP/1.1\r\nHost: api.github.com:443\r\n\r\n' >&3; timeout 8 head -n 1 <&3"
     echo "exit=$?"
   done
   sleep 3
-  openshell logs gate --since 10m --source sandbox -n 300 > "$OUT/gate2-sandbox.log" 2>&1
+  openshell logs net --since 30m --source sandbox -n 500 > "$OUT/gate2-sandbox.log" 2>&1
   grep -E 'DENIED' "$OUT/gate2-sandbox.log" > "$OUT/gate2-denied.log" || true
 }
 ( gate2 ) > "$OUT/gate2.log" 2>&1
@@ -128,7 +144,9 @@ fi
 # Bait file in the sandbox: set an old access time, then check whether a read
 # moves it (relatime updates atime when atime <= mtime).
 gate5() {
+  openshell sandbox ssh-config gate > "$SSH_CFG"
   SSH_HOST=$(awk '/^Host / { print $2; exit }' "$SSH_CFG")
+  for i in $(seq 1 15); do sx true && break; sleep 2; done
   sx 'mkdir -p ~/bait && echo FAKE-KEY-NOT-REAL-0000 > ~/bait/key.txt && touch -a -d 2020-01-01 ~/bait/key.txt && grep -E " / " /proc/mounts'
   a0=$(sx 'stat -c %X ~/bait/key.txt')
   sx 'ls -la ~/bait >/dev/null'
@@ -190,14 +208,13 @@ merge(cfg, {
   } },
   plugins: { entries: { openshell: { enabled: true, config: { from: "openclaw", mode: "mirror" } } } },
   // Keep the prompt small for a CPU-only model: only the workspace skill, and
-  // only the file and shell tools the task needs (about 4.5k prompt tokens).
+  // only read/write/exec/ls exposed directly (about 3.3k prompt tokens).
   skills: { allowBundled: [] },
-  tools: { deny: ["apply_patch", "edit", "github_read", "github_search", "memory_get", "memory_search",
-    "openclaw", "process", "progress_card", "session_project", "sessions_yield", "web_fetch",
-    "browser", "message", "cron", "gateway", "nodes"] },
+  tools: { profile: "coding", allow: ["group:fs", "group:runtime"], toolSearch: false,
+    deny: ["apply_patch", "edit", "process", "secrets", "openclaw_ls", "skills_read"] },
   models: { providers: { ollama: {
     baseUrl: "http://127.0.0.1:11434", apiKey: "ollama-local", api: "ollama",
-    models: [{ id: m, name: m, input: ["text"], contextTokens: 16384, params: { num_ctx: 16384 } }],
+    models: [{ id: m, name: m, input: ["text"], contextTokens: 16384, params: { num_ctx: 16384, num_predict: 2048 } }],
   } } },
 });
 const allow = cfg.plugins.allow;
@@ -218,6 +235,9 @@ FALLBACK=${FALLBACK_MODEL:-qwen3:1.7b}
 for m in "$MODEL" "$FALLBACK"; do
   [ "$m" = "$MODEL" ] || ollama pull "$m" >> "$OUT/gate34-setup.log" 2>&1
   tag=${m//[:\/]/_}
+  curl -s http://127.0.0.1:11434/api/generate -d "{\"model\":\"$m\",\"prompt\":\"Count from 1 to 20.\",\"stream\":false,\"think\":false,\"options\":{\"num_predict\":64}}" \
+    | python3 -I -c 'import json,sys; d=json.load(sys.stdin); print("speed", sys.argv[1], "prompt_tok/s=%.1f" % (d["prompt_eval_count"]/d["prompt_eval_duration"]*1e9), "gen_tok/s=%.1f" % (d["eval_count"]/d["eval_duration"]*1e9))' "$m" \
+    >> "$OUT/gate34-time.txt" 2>&1
   rm -f /tmp/work/total.txt
   t0=$(date +%s)
   ( cd /tmp/work && timeout 700 openclaw agent --local --agent main --session-id "gate34-$tag" \
@@ -232,6 +252,7 @@ for m in "$MODEL" "$FALLBACK"; do
   [ "$m" = "$FALLBACK" ] && break
 done
 kill "$sampler" 2>/dev/null || true
+journalctl -u ollama --no-pager -n 200 > "$OUT/ollama-server.log" 2>&1 || true
 cat /tmp/work/total.txt > "$OUT/gate4-total.txt" 2>&1 || true
 openshell sandbox list > "$OUT/gate3-sandboxes-after.txt" 2>&1
 # Sandboxes OpenClaw created = names in the after-list that are not "gate"
