@@ -1,0 +1,2 @@
+/var/lib/docker/overlay2/mm50t4sma64tlqp3vk0co4o5d/diff/sandbox/.config/house/api-key.txt
+/var/lib/docker/overlay2/mm50t4sma64tlqp3vk0co4o5d/diff/etc/house/api-key.txt

@@ -1,0 +1,11 @@
+[tools] exec failed: Error: elevated is not available right now (runtime=sandboxed).
+Failing gates: enabled (tools.elevated.enabled / agents.entries.*.tools.elevated.enabled)
+Context: session=agent:main:explicit:turn-good-qwen2.5_3b
+Fix-it keys:
+- tools.elevated.enabled
+- tools.elevated.allowFrom.<provider>
+- agents.entries.*.tools.elevated.enabled
+- agents.entries.*.tools.elevated.allowFrom.<provider>
+[agents/agent-command] [agent] run b8aabb4f-79e5-4d8f-9ed6-0ba186ad40b2 ended with stopReason=stop
+[trajectory] retention for agent main: complete; deleted 0 runs (0 logical bytes)
+2026-12-18T02:12:25.502+00:00 [state/agent-db] agent database clean-close receipt: written; agent=main

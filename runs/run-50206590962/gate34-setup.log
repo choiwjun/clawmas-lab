@@ -1,0 +1,737 @@
+>>> Installing ollama to /usr/local
+>>> Downloading ollama-linux-amd64.tar.zst
+#=#=#                                                                                                                                                     0.0%                                                                           0.6%#                                                                          1.8%#                                                                          2.3%##                                                                         3.0%##                                                                         3.8%###                                                                        4.5%###                                                                        5.3%####                                                                       6.0%####                                                                       6.9%#####                                                                      8.0%######                                                                     8.9%#######                                                                   10.7%########                                                                  11.9%#########                                                                 13.1%##########                                                                14.6%###########                                                               15.5%############                                                              16.9%############                                                              17.9%#############                                                             19.0%##############                                                            20.3%###############                                                           21.4%###############                                                           22.0%################                                                          23.0%#################                                                         24.4%##################                                                        25.4%###################                                                       26.6%###################                                                       27.4%####################                                                      28.1%#####################                                                     29.2%#####################                                                     30.4%######################                                                    31.6%#######################                                                   32.9%########################                                                  34.0%#########################                                                 35.1%##########################                                                36.3%###########################                                               37.9%############################                                              39.3%#############################                                             40.5%##############################                                            41.7%##############################                                            42.9%###############################                                           44.1%################################                                          45.2%#################################                                         46.3%#################################                                         47.0%##################################                                        48.2%###################################                                       49.4%####################################                                      50.6%#####################################                                     51.8%######################################                                    53.0%######################################                                    53.8%#######################################                                   55.0%#######################################                                   55.5%########################################                                  56.6%#########################################                                 57.7%##########################################                                58.3%##########################################                                59.2%###########################################                               60.0%###########################################                               60.7%############################################                              61.9%#############################################                             62.5%#############################################                             63.6%##############################################                            64.7%###############################################                           65.5%################################################                          66.7%################################################                          67.2%################################################                          67.9%#################################################                         69.1%##################################################                        69.9%###################################################                       70.8%####################################################                      72.3%####################################################                      73.3%#####################################################                     74.3%#####################################################                     75.0%######################################################                    75.9%######################################################                    76.2%#######################################################                   77.1%########################################################                  78.1%########################################################                  78.9%#########################################################                 79.9%##########################################################                81.0%##########################################################                81.5%###########################################################               82.5%############################################################              83.6%############################################################              84.4%#############################################################             85.1%##############################################################            86.1%##############################################################            86.9%###############################################################           87.8%###############################################################           88.9%################################################################          89.3%#################################################################         90.4%#################################################################         91.5%##################################################################        92.5%###################################################################       93.5%###################################################################       93.5%###################################################################       94.2%####################################################################      95.2%#####################################################################     96.0%#####################################################################     97.0%######################################################################    97.6%#######################################################################   98.7%#######################################################################   99.8%######################################################################## 100.0%
+>>> Creating ollama user...
+>>> Adding ollama user to render group...
+>>> Adding ollama user to video group...
+>>> Adding current user to ollama group...
+>>> Creating ollama systemd service...
+>>> Enabling and starting ollama service...
+Created symlink /etc/systemd/system/default.target.wants/ollama.service → /etc/systemd/system/ollama.service.
+>>> The Ollama API is now available at 127.0.0.1:11434.
+>>> Install complete. Run "ollama" from the command line.
+WARNING: No NVIDIA/AMD GPU detected. Ollama will run in CPU-only mode.
+{"version":"0.40.23"}[?2026h[?25l[1Gpulling manifest ⠋ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠹ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠹ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠸ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠼ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠴ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠦ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠧ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠏ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠏ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠋ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠙ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:   1% ▕                  ▏ 9.8 MB/1.9 GB                  [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:   5% ▕                  ▏ 104 MB/1.9 GB                  [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  13% ▕██                ▏ 244 MB/1.9 GB                  [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  20% ▕███               ▏ 390 MB/1.9 GB                  [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  24% ▕████              ▏ 466 MB/1.9 GB                  [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  32% ▕█████             ▏ 614 MB/1.9 GB                  [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  34% ▕██████            ▏ 659 MB/1.9 GB                  [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  42% ▕███████           ▏ 818 MB/1.9 GB                  [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  51% ▕█████████         ▏ 977 MB/1.9 GB                  [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  53% ▕█████████         ▏ 1.0 GB/1.9 GB                  [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  62% ▕███████████       ▏ 1.2 GB/1.9 GB  1.2 GB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  69% ▕████████████      ▏ 1.3 GB/1.9 GB  1.2 GB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  76% ▕█████████████     ▏ 1.5 GB/1.9 GB  1.2 GB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  79% ▕██████████████    ▏ 1.5 GB/1.9 GB  1.2 GB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  84% ▕███████████████   ▏ 1.6 GB/1.9 GB  1.2 GB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  90% ▕████████████████  ▏ 1.7 GB/1.9 GB  1.2 GB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  92% ▕████████████████  ▏ 1.8 GB/1.9 GB  1.2 GB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  96% ▕█████████████████ ▏ 1.9 GB/1.9 GB  1.2 GB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  97% ▕█████████████████ ▏ 1.9 GB/1.9 GB  1.2 GB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  97% ▕█████████████████ ▏ 1.9 GB/1.9 GB  1.2 GB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  98% ▕█████████████████ ▏ 1.9 GB/1.9 GB  936 MB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  98% ▕█████████████████ ▏ 1.9 GB/1.9 GB  936 MB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  98% ▕█████████████████ ▏ 1.9 GB/1.9 GB  936 MB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  98% ▕█████████████████ ▏ 1.9 GB/1.9 GB  936 MB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  98% ▕█████████████████ ▏ 1.9 GB/1.9 GB  936 MB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  98% ▕█████████████████ ▏ 1.9 GB/1.9 GB  936 MB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  98% ▕█████████████████ ▏ 1.9 GB/1.9 GB  936 MB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  99% ▕█████████████████ ▏ 1.9 GB/1.9 GB  936 MB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  99% ▕█████████████████ ▏ 1.9 GB/1.9 GB  936 MB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  99% ▕█████████████████ ▏ 1.9 GB/1.9 GB  936 MB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  99% ▕█████████████████ ▏ 1.9 GB/1.9 GB  936 MB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  99% ▕█████████████████ ▏ 1.9 GB/1.9 GB  634 MB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  99% ▕█████████████████ ▏ 1.9 GB/1.9 GB  634 MB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  99% ▕█████████████████ ▏ 1.9 GB/1.9 GB  634 MB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  99% ▕█████████████████ ▏ 1.9 GB/1.9 GB  634 MB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕█████████████████ ▏ 1.9 GB/1.9 GB  634 MB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕█████████████████ ▏ 1.9 GB/1.9 GB  634 MB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕█████████████████ ▏ 1.9 GB/1.9 GB  634 MB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕█████████████████ ▏ 1.9 GB/1.9 GB  634 MB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K[?25h[?2026l[?2026h[?25l[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K[?25h[?2026l[?2026h[?25l[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K[?25h[?2026l[?2026h[?25l[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K[?25h[?2026l[?2026h[?25l[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K[?25h[?2026l[?2026h[?25l[A[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K[?25h[?2026l[?2026h[?25l[A[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K[?25h[?2026l[?2026h[?25l[A[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K[?25h[?2026l[?2026h[?25l[A[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K
+pulling 161ddde4c9cd: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠋ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K
+pulling 161ddde4c9cd: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠙ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K
+pulling 161ddde4c9cd: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠹ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K
+pulling 161ddde4c9cd: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠸ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K
+pulling 161ddde4c9cd: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠼ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K
+pulling 161ddde4c9cd: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠴ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K
+pulling 161ddde4c9cd: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠦ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K
+pulling 161ddde4c9cd: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠧ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K
+pulling 161ddde4c9cd: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠇ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K
+pulling 161ddde4c9cd: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠏ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K
+pulling 161ddde4c9cd: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠋ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K
+pulling 161ddde4c9cd: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠙ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K
+pulling 161ddde4c9cd: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠹ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K
+pulling 161ddde4c9cd: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest [K
+writing manifest [K
+success [K[?25h[?2026l
+npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+
+added 335 packages in 16s
+
+113 packages are looking for funding
+  run `npm fund` for details
+npm warn install-scripts 3 packages have install scripts not yet covered by allowScripts:
+npm warn install-scripts   @google/genai@2.32.0 (preinstall: echo 'preinstall: no-op')
+npm warn install-scripts   esbuild@0.28.2 (postinstall: node install.js)
+npm warn install-scripts   protobufjs@7.6.6 (postinstall: node scripts/postinstall)
+npm warn install-scripts
+npm warn install-scripts Run `npm install -g --allow-scripts=@google/genai,esbuild,protobufjs` to allow these scripts once, or `npm config set allow-scripts=@google/genai,esbuild,protobufjs --location=user` to allow them for all global installs.
+OpenClaw 2026.12.14 (2b74bd8)
+Resolving clawhub:@openclaw/openshell-sandbox@2026.12.14…
+  Package   @openclaw/openshell-sandbox@2026.12.14
+  Type      plugin
+  Requires  pluginApi >=2026.12.14 · minGateway >=2026.5.12-beta.1
+  ClawHub   https://clawhub.ai/plugins/@openclaw/openshell-sandbox
+Downloading plugin @openclaw/openshell-sandbox@2026.12.14 from ClawHub…
+Extracting /tmp/openclaw/openclaw-clawhub-clawpack-ltDMdm/openclaw-openshell-sandbox-2026.12.14.tgz…
+Plugin manifest id "openshell" differs from npm package name "@openclaw/openshell-sandbox"; using manifest id as the config key.
+Installing to /home/runner/.openclaw/extensions/openshell…
+Installing plugin dependencies…
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/file-lock-sync-admission.js:18:9 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/file-lock-sync-admission.js:25:9 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/file-lock-sync-root-held.js:52:9 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/file-lock-sync-root-held.js:119:5 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/file-lock-sync-root-held.js:216:9 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/file-lock-sync-root-registration.js:18:9 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/file-lock-sync-root-registration.js:28:9 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/file-lock-sync-root-registration.js:31:5 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/file-lock-sync-root-registration.js:48:9 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/file-lock-sync-root-registration.js:49:9 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/file-lock-sync-root-registration.js:50:9 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/file-lock-sync-root-registration.js:51:9 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/file-lock-sync-root-registration.js:76:9 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/file-lock-sync-root-registration.js:77:9 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/file-lock-sync-root-registration.js:78:9 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/file-lock-sync-root-registration.js:80:13 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/file-lock-sync-root-registration.js:84:13 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/file-lock-sync-root-registration.js:87:9 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/sidecar-lock-admission-context.js:6:12 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/sidecar-lock-registration.js:11:9 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/sidecar-lock-registration.js:13:13 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/sidecar-lock-registration.js:14:9 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/sidecar-lock-registration.js:16:5 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/sidecar-lock-registration.js:36:17 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/sidecar-lock-registration.js:39:17 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/sidecar-lock-registration.js:45:13 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/sidecar-lock.js:23:9 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [runtime-code-generation] zod@4.6.7 src/v4/core/compile.ts:274:21 (Function): Generates code at runtime; prefer emitted JavaScript or a parser. Compiled hosts may interpret or disallow generated code.
+Plugin runtime compatibility: [host-patch] zod@4.6.7 src/v4/core/core.ts:228:18 (globalThis.__zod_globalConfig): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [runtime-code-generation] zod@4.6.7 src/v4/core/doc.ts:46:21 (Function): Generates code at runtime; prefer emitted JavaScript or a parser. Compiled hosts may interpret or disallow generated code.
+Plugin runtime compatibility: [runtime-code-generation] zod@4.6.7 src/v4/core/util.ts:530:5 (Function): Generates code at runtime; prefer emitted JavaScript or a parser. Compiled hosts may interpret or disallow generated code.
+Plugin runtime compatibility: [runtime-code-generation] zod@4.6.7 v4/core/compile.cjs:215:25 (Function): Generates code at runtime; prefer emitted JavaScript or a parser. Compiled hosts may interpret or disallow generated code.
+Plugin runtime compatibility: [runtime-code-generation] zod@4.6.7 v4/core/compile.js:184:25 (Function): Generates code at runtime; prefer emitted JavaScript or a parser. Compiled hosts may interpret or disallow generated code.
+Plugin runtime compatibility: [host-patch] zod@4.6.7 v4/core/core.js:139:9 (globalThis.__zod_globalConfig): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [runtime-code-generation] zod@4.6.7 v4/core/doc.cjs:38:25 (Function): Generates code at runtime; prefer emitted JavaScript or a parser. Compiled hosts may interpret or disallow generated code.
+Plugin runtime compatibility: [runtime-code-generation] zod@4.6.7 v4/core/doc.js:35:25 (Function): Generates code at runtime; prefer emitted JavaScript or a parser. Compiled hosts may interpret or disallow generated code.
+Plugin runtime compatibility: [runtime-code-generation] zod@4.6.7 v4/core/util.cjs:299:9 (Function): Generates code at runtime; prefer emitted JavaScript or a parser. Compiled hosts may interpret or disallow generated code.
+Plugin runtime compatibility: [runtime-code-generation] zod@4.6.7 v4/core/util.js:229:9 (Function): Generates code at runtime; prefer emitted JavaScript or a parser. Compiled hosts may interpret or disallow generated code.
+Plugin runtime compatibility: [runtime-code-generation] jszip@3.10.2 dist/jszip.js:11413:20 (Function): Generates code at runtime; prefer emitted JavaScript or a parser. Compiled hosts may interpret or disallow generated code.
+Plugin runtime compatibility: [runtime-code-generation] jszip@3.10.2 dist/jszip.min.js:13:96649 (Function): Generates code at runtime; prefer emitted JavaScript or a parser. Compiled hosts may interpret or disallow generated code.
+Plugin runtime compatibility: [builtin-patch] lie@3.3.0 polyfill.js:3:3 (Promise): Changes a built-in member; use an owned wrapper or subclass. Compiled hosts can reject this write.
+Plugin runtime compatibility: [runtime-code-generation] setimmediate@1.0.5 setImmediate.js:17:20 (Function): Generates code at runtime; prefer emitted JavaScript or a parser. Compiled hosts may interpret or disallow generated code.
+Linked peerDependency "openclaw" -> /opt/hostedtoolcache/node/24.22.3/x64/lib/node_modules/openclaw
+Installed plugin: openshell
+Saved for the next Gateway start.
+Plugins (50/81 enabled)
+Trust is provenance, not a code-safety guarantee.
+Source roots:
+  stock: /opt/hostedtoolcache/node/24.22.3/x64/lib/node_modules/openclaw/dist/extensions
+  global: /home/runner/.openclaw/extensions
+
+┌──────────────────┬──────────────────┬──────────┬──────────┬──────────────────────────┬────────────┬──────────────────┐
+│ Name             │ ID               │ Format   │ Status   │ Source                   │ Version    │ Trust            │
+├──────────────────┼──────────────────┼──────────┼──────────┼──────────────────────────┼────────────┼──────────────────┤
+│ A2A              │ a2a              │ openclaw │ disabled │ stock:a2a/index.js       │ 2026.12.14 │ bundled          │
+│                  │                  │          │          │ A2A v1.0 Agent-to-Agent  │            │                  │
+│                  │                  │          │          │ protocol channel plugin. │            │                  │
+│ Active Memory    │ active-memory    │ openclaw │ disabled │ stock:active-memory/     │            │ bundled          │
+│                  │                  │          │          │ index.js                 │            │                  │
+│                  │                  │          │          │ Runs bounded pre-reply   │            │                  │
+│                  │                  │          │          │ memory retrieval and     │            │                  │
+│                  │                  │          │          │ implements per-agent     │            │                  │
+│                  │                  │          │          │ Remember across          │            │                  │
+│                  │                  │          │          │ conversations for        │            │                  │
+│                  │                  │          │          │ eligible private         │            │                  │
+│                  │                  │          │          │ conversations.           │            │                  │
+│ @openclaw/admin- │ admin-http-rpc   │ openclaw │ disabled │ stock:admin-http-rpc/    │ 2026.12.14 │ bundled          │
+│ http-rpc         │                  │          │          │ index.js                 │            │                  │
+│                  │                  │          │          │ OpenClaw admin HTTP RPC  │            │                  │
+│                  │                  │          │          │ endpoint                 │            │                  │
+│ Advisor          │ advisor          │ openclaw │ disabled │ stock:advisor/index.js   │ 2026.12.14 │ bundled          │
+│                  │                  │          │          │ Reviews ongoing agent    │            │                  │
+│                  │                  │          │          │ work on the session's    │            │                  │
+│                  │                  │          │          │ own model and offers     │            │                  │
+│                  │                  │          │          │ one short correction.    │            │                  │
+│ Agent Guidance   │ agent-guidance   │ openclaw │ disabled │ stock:agent-guidance/    │ 2026.12.14 │ bundled          │
+│                  │                  │          │          │ index.js                 │            │                  │
+│                  │                  │          │          │ Shares instruction       │            │                  │
+│                  │                  │          │          │ files across selected    │            │                  │
+│                  │                  │          │          │ agents without editing   │            │                  │
+│                  │                  │          │          │ their workspace files.   │            │                  │
+│ OpenAI Agents    │ agentsapi        │ openclaw │ disabled │ stock:agentsapi/index.js │ 2026.12.14 │ bundled          │
+│ API              │                  │          │          │ OpenAI Agents API        │            │                  │
+│                  │                  │          │          │ harness with hosted or   │            │                  │
+│                  │                  │          │          │ self-hosted sessions.    │            │                  │
+│ @openclaw/       │ alibaba          │ openclaw │ enabled  │ stock:alibaba/index.js   │ 2026.12.14 │ bundled          │
+│ alibaba-provider │                  │          │          │ OpenClaw Alibaba Model   │            │                  │
+│                  │                  │          │          │ Studio video provider    │            │                  │
+│                  │                  │          │          │ plugin                   │            │                  │
+│ Anthropic        │ anthropic        │ openclaw │ enabled  │ stock:anthropic/index.js │ 2026.12.14 │ bundled          │
+│                  │                  │          │          │ Anthropic models,        │            │                  │
+│                  │                  │          │          │ Claude CLI, and native   │            │                  │
+│                  │                  │          │          │ Claude session catalog.  │            │                  │
+│ Apple            │ apple-fm         │ openclaw │ disabled │ stock:apple-fm/index.js  │ 2026.12.14 │ bundled          │
+│ Foundation       │                  │          │          │ On-device Apple          │            │                  │
+│ Models           │                  │          │          │ Intelligence inference   │            │                  │
+│                  │                  │          │          │ for lightweight setup    │            │                  │
+│                  │                  │          │          │ and short tasks.         │            │                  │
+│ Auto Review      │ autoreview       │ openclaw │ disabled │ stock:autoreview/index.  │ 2026.12.14 │ bundled          │
+│                  │                  │          │          │ js                       │            │                  │
+│                  │                  │          │          │ Review changes in the    │            │                  │
+│                  │                  │          │          │ current sandbox with     │            │                  │
+│                  │                  │          │          │ the installed Auto       │            │                  │
+│                  │                  │          │          │ Review helper.           │            │                  │
+│ Azure Speech     │ azure-speech     │ openclaw │ enabled  │ stock:azure-speech/      │ 2026.12.14 │ bundled          │
+│                  │                  │          │          │ index.js                 │            │                  │
+│                  │                  │          │          │ Azure AI Speech text-to- │            │                  │
+│                  │                  │          │          │ speech (MP3, native Ogg/ │            │                  │
+│                  │                  │          │          │ Opus voice notes, PCM    │            │                  │
+│                  │                  │          │          │ telephony).              │            │                  │
+│ @openclaw/beam   │ beam             │ openclaw │ disabled │ stock:beam/index.js      │ 2026.12.14 │ bundled          │
+│                  │                  │          │          │ Receive coding-session   │            │                  │
+│                  │                  │          │          │ snapshots for viewing    │            │                  │
+│                  │                  │          │          │ and Team handoff         │            │                  │
+│ @openclaw/       │ bifrost          │ openclaw │ enabled  │ stock:bifrost/index.js   │ 2026.12.14 │ bundled          │
+│ bifrost-provider │                  │          │          │ OpenClaw Bifrost         │            │                  │
+│                  │                  │          │          │ provider plugin          │            │                  │
+│ Bonjour Gateway  │ bonjour          │ openclaw │ disabled │ stock:bonjour/index.js   │ 2026.12.14 │ bundled          │
+│ Discovery        │                  │          │          │ Advertise the local      │            │                  │
+│                  │                  │          │          │ OpenClaw gateway over    │            │                  │
+│                  │                  │          │          │ Bonjour/mDNS.            │            │                  │
+│ @openclaw/       │ browser          │ openclaw │ enabled  │ stock:browser/index.js   │ 2026.12.14 │ bundled          │
+│ browser-plugin   │                  │          │          │ OpenClaw browser tool    │            │                  │
+│                  │                  │          │          │ plugin                   │            │                  │
+│ Canvas           │ canvas           │ openclaw │ enabled  │ stock:canvas/index.js    │ 2026.12.14 │ bundled          │
+│                  │                  │          │          │ Presents hosted widget   │            │                  │
+│                  │                  │          │          │ documents on paired      │            │                  │
+│                  │                  │          │          │ macOS panels.            │            │                  │
+│ @openclaw/       │ clawrouter       │ openclaw │ enabled  │ stock:clawrouter/index.  │ 2026.12.14 │ bundled          │
+│ clawrouter       │                  │          │          │ js                       │            │                  │
+│                  │                  │          │          │ OpenClaw ClawRouter      │            │                  │
+│                  │                  │          │          │ plugin                   │            │                  │
+│ Cloudflare       │ cloudflare       │ openclaw │ disabled │ stock:cloudflare/index.  │ 2026.12.14 │ bundled          │
+│                  │                  │          │          │ js                       │            │                  │
+│                  │                  │          │          │ Cloudflare R2 storage    │            │                  │
+│                  │                  │          │          │ for named OpenClaw       │            │                  │
+│                  │                  │          │          │ storage locations.       │            │                  │
+│ QuickJS Code     │ code-mode-       │ openclaw │ disabled │ stock:code-mode-quickjs/ │ 2026.12.14 │ bundled          │
+│ Mode             │ quickjs          │          │          │ index.js                 │            │                  │
+│                  │                  │          │          │ Hardened JavaScript      │            │                  │
+│                  │                  │          │          │ execution for Code Mode  │            │                  │
+│                  │                  │          │          │ using QuickJS in         │            │                  │
+│                  │                  │          │          │ WebAssembly.             │            │                  │
+│ @openclaw/       │ copilot-proxy    │ openclaw │ enabled  │ stock:copilot-proxy/     │ 2026.12.14 │ bundled          │
+│ copilot-proxy    │                  │          │          │ index.js                 │            │                  │
+│                  │                  │          │          │ OpenClaw Copilot Proxy   │            │                  │
+│                  │                  │          │          │ provider plugin          │            │                  │
+│ Crabbox Worker   │ crabbox          │ openclaw │ disabled │ stock:crabbox/index.js   │ 2026.12.14 │ bundled          │
+│ Provider         │                  │          │          │ Cloud worker provider    │            │                  │
+│                  │                  │          │          │ and lease-backed         │            │                  │
+│                  │                  │          │          │ sandbox backend for the  │            │                  │
+│                  │                  │          │          │ Crabbox CLI.             │            │                  │
+│ CUA Computer     │ cua-computer     │ openclaw │ enabled  │ stock:cua-computer/      │ 2026.12.14 │ bundled          │
+│                  │                  │          │          │ index.js                 │            │                  │
+│                  │                  │          │          │ Experimental CUA Driver  │            │                  │
+│                  │                  │          │          │ computer control for     │            │                  │
+│                  │                  │          │          │ macOS, Windows, and      │            │                  │
+│                  │                  │          │          │ Linux node hosts.        │            │                  │
+│ Deep Research    │ deep-research    │ openclaw │ enabled  │ stock:deep-research/     │ 2026.12.14 │ bundled          │
+│                  │                  │          │          │ index.js                 │            │                  │
+│                  │                  │          │          │ Bounded research with    │            │                  │
+│                  │                  │          │          │ source-backed findings   │            │                  │
+│                  │                  │          │          │ and explicit gaps.       │            │                  │
+│ @openclaw/       │ deepgram         │ openclaw │ enabled  │ stock:deepgram/index.js  │ 2026.12.14 │ bundled          │
+│ deepgram-        │                  │          │          │ Deepgram audio           │            │                  │
+│ provider         │                  │          │          │ transcription with Nova  │            │                  │
+│                  │                  │          │          │ and Flux models, plus    │            │                  │
+│                  │                  │          │          │ realtime speech          │            │                  │
+│                  │                  │          │          │ recognition.             │            │                  │
+│ Device Pairing   │ device-pair      │ openclaw │ enabled  │ stock:device-pair/index. │            │ bundled          │
+│                  │                  │          │          │ js                       │            │                  │
+│                  │                  │          │          │ Generate setup codes     │            │                  │
+│                  │                  │          │          │ and approve device       │            │                  │
+│                  │                  │          │          │ pairing requests.        │            │                  │
+│ Document         │ document-extract │ openclaw │ enabled  │ stock:document-extract/  │ 2026.12.14 │ bundled          │
+│ Extraction       │                  │          │          │ index.js                 │            │                  │
+│                  │                  │          │          │ Extract text and         │            │                  │
+│                  │                  │          │          │ fallback page images     │            │                  │
+│                  │                  │          │          │ from local document      │            │                  │
+│                  │                  │          │          │ attachments.             │            │                  │
+│ @openclaw/       │ elevenlabs       │ openclaw │ enabled  │ stock:elevenlabs/index.  │ 2026.12.14 │ bundled          │
+│ elevenlabs-      │                  │          │          │ js                       │            │                  │
+│ speech           │                  │          │          │ OpenClaw ElevenLabs      │            │                  │
+│                  │                  │          │          │ speech plugin            │            │                  │
+│ @openclaw/fal-   │ fal              │ openclaw │ enabled  │ stock:fal/index.js       │ 2026.12.14 │ bundled          │
+│ provider         │                  │          │          │ OpenClaw fal provider    │            │                  │
+│                  │                  │          │          │ plugin                   │            │                  │
+│ File Transfer    │ file-transfer    │ openclaw │ enabled  │ stock:file-transfer/     │ 2026.12.14 │ bundled          │
+│                  │                  │          │          │ index.js                 │            │                  │
+│                  │                  │          │          │ Fetch, list, and write   │            │                  │
+│                  │                  │          │          │ files on paired nodes    │            │                  │
+│                  │                  │          │          │ via dedicated node       │            │                  │
+│                  │                  │          │          │ commands. Bypasses bash  │            │                  │
+│                  │                  │          │          │ stdout truncation by     │            │                  │
+│                  │                  │          │          │ using base64 over node.  │            │                  │
+│                  │                  │          │          │ invoke for binaries up   │            │                  │
+│                  │                  │          │          │ to 16 MB.                │            │                  │
+│ Geolocation      │ geolocation      │ openclaw │ enabled  │ stock:geolocation/index. │ 2026.12.14 │ bundled          │
+│                  │                  │          │          │ js                       │            │                  │
+│                  │                  │          │          │ Resolves client IP       │            │                  │
+│                  │                  │          │          │ addresses to a coarse    │            │                  │
+│                  │                  │          │          │ city using a locally     │            │                  │
+│                  │                  │          │          │ cached IP-geolocation    │            │                  │
+│                  │                  │          │          │ database.                │            │                  │
+│ GitHub           │ github           │ openclaw │ enabled  │ stock:github/index.js    │ 2026.12.14 │ bundled          │
+│                  │                  │          │          │ Public GitHub link       │            │                  │
+│                  │                  │          │          │ previews and document    │            │                  │
+│                  │                  │          │          │ reader.                  │            │                  │
+│ @openclaw/       │ github-copilot   │ openclaw │ enabled  │ stock:github-copilot/    │ 2026.12.14 │ bundled          │
+│ github-copilot-  │                  │          │          │ index.js                 │            │                  │
+│ provider         │                  │          │          │ OpenClaw GitHub Copilot  │            │                  │
+│                  │                  │          │          │ provider plugin          │            │                  │
+│ @openclaw/       │ google           │ openclaw │ enabled  │ stock:google/index.js    │ 2026.12.14 │ bundled          │
+│ google-plugin    │                  │          │          │ OpenClaw Google plugin   │            │                  │
+│ Hugging Face     │ huggingface      │ openclaw │ enabled  │ stock:huggingface/index. │ 2026.12.14 │ bundled          │
+│                  │                  │          │          │ js                       │            │                  │
+│                  │                  │          │          │ Inference Providers and  │            │                  │
+│                  │                  │          │          │ optional Hub tools for   │            │                  │
+│                  │                  │          │          │ models, datasets,        │            │                  │
+│                  │                  │          │          │ Spaces, and papers.      │            │                  │
+│ IMAP email       │ imap             │ openclaw │ disabled │ stock:imap/index.js      │ 2026.12.14 │ bundled          │
+│ trigger          │                  │          │          │ Watch IMAP mailboxes     │            │                  │
+│                  │                  │          │          │ and dispatch             │            │                  │
+│                  │                  │          │          │ authenticated incoming   │            │                  │
+│                  │                  │          │          │ email to isolated agent  │            │                  │
+│                  │                  │          │          │ sessions.                │            │                  │
+│ @openclaw/kie-   │ kie              │ openclaw │ enabled  │ stock:kie/index.js       │ 2026.12.14 │ bundled          │
+│ provider         │                  │          │          │ OpenClaw Kie AI video    │            │                  │
+│                  │                  │          │          │ provider plugin          │            │                  │
+│ Knowledge        │ knowledge        │ openclaw │ disabled │ stock:knowledge/index.js │ 2026.12.14 │ bundled          │
+│                  │                  │          │          │ Evidence-backed          │            │                  │
+│                  │                  │          │          │ knowledge, inspectable   │            │                  │
+│                  │                  │          │          │ in OpenClaw.             │            │                  │
+│ Linux Node       │ linux-node       │ openclaw │ enabled  │ stock:linux-node/index.  │ 2026.12.14 │ bundled          │
+│                  │                  │          │          │ js                       │            │                  │
+│                  │                  │          │          │ Desktop notifications,   │            │                  │
+│                  │                  │          │          │ camera capture, and      │            │                  │
+│                  │                  │          │          │ location for Linux node  │            │                  │
+│                  │                  │          │          │ hosts.                   │            │                  │
+│ @openclaw/       │ litellm          │ openclaw │ enabled  │ stock:litellm/index.js   │ 2026.12.14 │ bundled          │
+│ litellm-provider │                  │          │          │ OpenClaw LiteLLM         │            │                  │
+│                  │                  │          │          │ provider plugin          │            │                  │
+│ llama.cpp        │ llama-cpp        │ openclaw │ enabled  │ stock:llama-cpp/index.js │ 2026.12.14 │ bundled          │
+│ Provider         │                  │          │          │ Managed and external     │            │                  │
+│                  │                  │          │          │ llama.cpp servers for    │            │                  │
+│                  │                  │          │          │ GGUF chat, embeddings    │            │                  │
+│                  │                  │          │          │ and local images.        │            │                  │
+│ LLM Task         │ llm-task         │ openclaw │ disabled │ stock:llm-task/index.js  │ 2026.12.14 │ bundled          │
+│                  │                  │          │          │ Generic JSON-only LLM    │            │                  │
+│                  │                  │          │          │ tool for structured      │            │                  │
+│                  │                  │          │          │ tasks callable from      │            │                  │
+│                  │                  │          │          │ workflows.               │            │                  │
+│ @openclaw/       │ llmman           │ openclaw │ enabled  │ stock:llmman/index.js    │ 2026.12.14 │ bundled          │
+│ llmman-provider  │                  │          │          │ OpenClaw llmman          │            │                  │
+│                  │                  │          │          │ provider plugin          │            │                  │
+│ @openclaw/       │ lmstudio         │ openclaw │ enabled  │ stock:lmstudio/index.js  │ 2026.12.14 │ bundled          │
+│ lmstudio-        │                  │          │          │ OpenClaw LM Studio       │            │                  │
+│ provider         │                  │          │          │ provider plugin          │            │                  │
+│ Logbook          │ logbook          │ openclaw │ disabled │ stock:logbook/index.js   │ 2026.12.14 │ bundled          │
+│                  │                  │          │          │ Automatic work journal:  │            │                  │
+│                  │                  │          │          │ captures periodic        │            │                  │
+│                  │                  │          │          │ screen snapshots from a  │            │                  │
+│                  │                  │          │          │ paired node and turns    │            │                  │
+│                  │                  │          │          │ them into a reviewable   │            │                  │
+│                  │                  │          │          │ timeline of your day.    │            │                  │
+│ MCP Events       │ mcp-events       │ openclaw │ disabled │ stock:mcp-events/index.  │ 2026.12.14 │ bundled          │
+│                  │                  │          │          │ js                       │            │                  │
+│                  │                  │          │          │ Subscribe to events      │            │                  │
+│                  │                  │          │          │ from configured MCP      │            │                  │
+│                  │                  │          │          │ accounts and trigger     │            │                  │
+│                  │                  │          │          │ authored automations.    │            │                  │
+│ MCP Relay        │ mcp-relay        │ openclaw │ disabled │ stock:mcp-relay/index.js │ 2026.12.14 │ bundled          │
+│                  │                  │          │          │ Connect remote MCP       │            │                  │
+│                  │                  │          │          │ clients to your          │            │                  │
+│                  │                  │          │          │ OpenClaw Gateway         │            │                  │
+│ OpenClaw Memory  │ memory-core      │ openclaw │ enabled  │ stock:memory-core/index. │ 2026.12.14 │ bundled          │
+│                  │                  │          │          │ js                       │            │                  │
+│                  │                  │          │          │ OpenClaw core memory     │            │                  │
+│                  │                  │          │          │ search plugin            │            │                  │
+│ Memory Wiki      │ memory-wiki      │ openclaw │ disabled │ stock:memory-wiki/index. │ 2026.12.14 │ bundled          │
+│                  │                  │          │          │ js                       │            │                  │
+│                  │                  │          │          │ Persistent wiki          │            │                  │
+│                  │                  │          │          │ compiler and Obsidian-   │            │                  │
+│                  │                  │          │          │ friendly knowledge       │            │                  │
+│                  │                  │          │          │ vault for OpenClaw.      │            │                  │
+│ @openclaw/       │ microsoft        │ openclaw │ enabled  │ stock:microsoft/index.js │ 2026.12.14 │ bundled          │
+│ microsoft-speech │                  │          │          │ OpenClaw Microsoft       │            │                  │
+│                  │                  │          │          │ speech plugin            │            │                  │
+│ @openclaw/       │ microsoft-       │ openclaw │ enabled  │ stock:microsoft-foundry/ │ 2026.12.14 │ bundled          │
+│ microsoft-       │ foundry          │          │          │ index.js                 │            │                  │
+│ foundry          │                  │          │          │ OpenClaw Microsoft       │            │                  │
+│                  │                  │          │          │ Foundry provider plugin  │            │                  │
+│ Claude Migration │ migrate-claude   │ openclaw │ disabled │ stock:migrate-claude/    │ 2026.12.14 │ bundled          │
+│                  │                  │          │          │ index.js                 │            │                  │
+│                  │                  │          │          │ Imports Claude Code and  │            │                  │
+│                  │                  │          │          │ Claude Desktop           │            │                  │
+│                  │                  │          │          │ instructions, MCP        │            │                  │
+│                  │                  │          │          │ servers, skills, and     │            │                  │
+│                  │                  │          │          │ safe configuration into  │            │                  │
+│                  │                  │          │          │ OpenClaw.                │            │                  │
+│ Hermes Migration │ migrate-hermes   │ openclaw │ disabled │ stock:migrate-hermes/    │ 2026.12.14 │ bundled          │
+│                  │                  │          │          │ index.js                 │            │                  │
+│                  │                  │          │          │ Imports Hermes           │            │                  │
+│                  │                  │          │          │ configuration,           │            │                  │
+│                  │                  │          │          │ memories, skills, and    │            │                  │
+│                  │                  │          │          │ supported credentials    │            │                  │
+│                  │                  │          │          │ into OpenClaw.           │            │                  │
+│ @openclaw/       │ minimax          │ openclaw │ enabled  │ stock:minimax/index.js   │ 2026.12.14 │ bundled          │
+│ minimax-provider │                  │          │          │ OpenClaw MiniMax         │            │                  │
+│                  │                  │          │          │ provider and OAuth       │            │                  │
+│                  │                  │          │          │ plugin                   │            │                  │
+│ @openclaw/       │ nvidia           │ openclaw │ enabled  │ stock:nvidia/index.js    │ 2026.12.14 │ bundled          │
+│ nvidia-provider  │                  │          │          │ OpenClaw NVIDIA          │            │                  │
+│                  │                  │          │          │ provider plugin          │            │                  │
+│ OC Path          │ oc-path          │ openclaw │ disabled │ stock:oc-path/index.js   │ 2026.12.14 │ bundled          │
+│                  │                  │          │          │ Adds the openclaw path   │            │                  │
+│                  │                  │          │          │ CLI for oc:// workspace  │            │                  │
+│                  │                  │          │          │ file addressing.         │            │                  │
+│ @openclaw/       │ ollama           │ openclaw │ enabled  │ stock:ollama/index.js    │ 2026.12.14 │ bundled          │
+│ ollama-provider  │                  │          │          │ OpenClaw Ollama          │            │                  │
+│                  │                  │          │          │ provider plugin          │            │                  │
+│ @openclaw/omlx-  │ omlx             │ openclaw │ enabled  │ stock:omlx/index.js      │ 2026.12.14 │ bundled          │
+│ provider         │                  │          │          │ OpenClaw oMLX provider   │            │                  │
+│                  │                  │          │          │ plugin                   │            │                  │
+│ 1Password        │ onepassword      │ openclaw │ disabled │ stock:onepassword/index. │ 2026.12.14 │ bundled          │
+│                  │                  │          │          │ js                       │            │                  │
+│                  │                  │          │          │ 1Password SecretRef      │            │                  │
+│                  │                  │          │          │ resolver and curated     │            │                  │
+│                  │                  │          │          │ agent broker with        │            │                  │
+│                  │                  │          │          │ approval policy and      │            │                  │
+│                  │                  │          │          │ SQLite audit history.    │            │                  │
+│ @openclaw/       │ openai           │ openclaw │ enabled  │ stock:openai/index.js    │ 2026.12.14 │ bundled          │
+│ openai-provider  │                  │          │          │ OpenClaw OpenAI          │            │                  │
+│                  │                  │          │          │ provider plugins         │            │                  │
+│ @openclaw/       │ opencode-go      │ openclaw │ enabled  │ stock:opencode-go/index. │ 2026.12.14 │ bundled          │
+│ opencode-go-     │                  │          │          │ js                       │            │                  │
+│ provider         │                  │          │          │ OpenClaw OpenCode Go     │            │                  │
+│                  │                  │          │          │ provider plugin          │            │                  │
+│ @openclaw/       │ openrouter       │ openclaw │ enabled  │ stock:openrouter/index.  │ 2026.12.14 │ bundled          │
+│ openrouter-      │                  │          │          │ js                       │            │                  │
+│ provider         │                  │          │          │ OpenClaw OpenRouter      │            │                  │
+│                  │                  │          │          │ provider plugin          │            │                  │
+│ Policy           │ policy           │ openclaw │ disabled │ stock:policy/index.js    │ 2026.12.14 │ bundled          │
+│                  │                  │          │          │ Adds policy-backed       │            │                  │
+│                  │                  │          │          │ doctor checks for        │            │                  │
+│                  │                  │          │          │ workspace conformance.   │            │                  │
+│ Reef             │ reef             │ openclaw │ disabled │ stock:reef/index.js      │ 2026.12.14 │ bundled          │
+│                  │                  │          │          │ Guarded end-to-end       │            │                  │
+│                  │                  │          │          │ encrypted claw channel   │            │                  │
+│ @openclaw/       │ requesty         │ openclaw │ enabled  │ stock:requesty/index.js  │ 2026.12.14 │ bundled          │
+│ requesty-        │                  │          │          │ OpenClaw Requesty        │            │                  │
+│ provider         │                  │          │          │ provider plugin.         │            │                  │
+│ Rerank           │ rerank           │ openclaw │ enabled  │ stock:rerank/index.js    │ 2026.12.14 │ bundled          │
+│                  │                  │          │          │ Use any /rerank          │            │                  │
+│                  │                  │          │          │ endpoint as a Decision   │            │                  │
+│                  │                  │          │          │ model.                   │            │                  │
+│ @openclaw/       │ runway           │ openclaw │ enabled  │ stock:runway/index.js    │ 2026.12.14 │ bundled          │
+│ runway-provider  │                  │          │          │ OpenClaw Runway video    │            │                  │
+│                  │                  │          │          │ provider plugin          │            │                  │
+│ @openclaw/       │ senseaudio       │ openclaw │ enabled  │ stock:senseaudio/index.  │ 2026.12.14 │ bundled          │
+│ senseaudio-      │                  │          │          │ js                       │            │                  │
+│ provider         │                  │          │          │ OpenClaw SenseAudio      │            │                  │
+│                  │                  │          │          │ media-understanding      │            │                  │
+│                  │                  │          │          │ provider                 │            │                  │
+│ @openclaw/       │ session-share    │ openclaw │ disabled │ stock:session-share/     │ 2026.12.14 │ bundled          │
+│ session-share    │                  │          │          │ index.js                 │            │                  │
+│                  │                  │          │          │ Read-only OpenClaw       │            │                  │
+│                  │                  │          │          │ sessions on paired       │            │                  │
+│                  │                  │          │          │ gateways                 │            │                  │
+│ @openclaw/       │ sglang           │ openclaw │ enabled  │ stock:sglang/index.js    │ 2026.12.14 │ bundled          │
+│ sglang-provider  │                  │          │          │ OpenClaw SGLang          │            │                  │
+│                  │                  │          │          │ provider plugin          │            │                  │
+│ Skill Workshop   │ skill-workshop   │ openclaw │ enabled  │ stock:skill-workshop/    │ 2026.12.14 │ bundled          │
+│                  │                  │          │          │ index.js                 │            │                  │
+│                  │                  │          │          │ Learned skills each      │            │                  │
+│                  │                  │          │          │ agent saves from its     │            │                  │
+│                  │                  │          │          │ own work.                │            │                  │
+│ Talk Voice       │ talk-voice       │ openclaw │ enabled  │ stock:talk-voice/index.  │            │ bundled          │
+│                  │                  │          │          │ js                       │            │                  │
+│                  │                  │          │          │ Manage Talk voice        │            │                  │
+│                  │                  │          │          │ selection (list/set).    │            │                  │
+│ Telegram         │ telegram         │ openclaw │ disabled │ stock:telegram/index.js  │ 2026.12.14 │ bundled          │
+│                  │                  │          │          │ OpenClaw Telegram        │            │                  │
+│                  │                  │          │          │ channel plugin.          │            │                  │
+│ @openclaw/       │ together         │ openclaw │ enabled  │ stock:together/index.js  │ 2026.12.14 │ bundled          │
+│ together-        │                  │          │          │ OpenClaw Together        │            │                  │
+│ provider         │                  │          │          │ provider plugin          │            │                  │
+│ @openclaw/tts-   │ tts-local-cli    │ openclaw │ enabled  │ stock:tts-local-cli/     │ 2026.12.14 │ bundled          │
+│ local-cli        │                  │          │          │ index.js                 │            │                  │
+│                  │                  │          │          │ OpenClaw local CLI TTS   │            │                  │
+│                  │                  │          │          │ plugin                   │            │                  │
+│ Vault            │ vault            │ openclaw │ disabled │ stock:vault/index.js     │ 2026.12.14 │ bundled          │
+│                  │                  │          │          │ HashiCorp Vault          │            │                  │
+│                  │                  │          │          │ SecretRef provider       │            │                  │
+│                  │                  │          │          │ integration.             │            │                  │
+│ @openclaw/vllm-  │ vllm             │ openclaw │ enabled  │ stock:vllm/index.js      │ 2026.12.14 │ bundled          │
+│ provider         │                  │          │          │ OpenClaw vLLM provider   │            │                  │
+│                  │                  │          │          │ plugin                   │            │                  │
+│ Web Readability  │ web-readability  │ openclaw │ enabled  │ stock:web-readability/   │ 2026.12.14 │ bundled          │
+│ Extraction       │                  │          │          │ index.js                 │            │                  │
+│                  │                  │          │          │ Extract readable         │            │                  │
+│                  │                  │          │          │ article content from     │            │                  │
+│                  │                  │          │          │ local HTML web fetch     │            │                  │
+│                  │                  │          │          │ responses.               │            │                  │
+│ Workboard        │ workboard        │ openclaw │ disabled │ stock:workboard/index.js │ 2026.12.14 │ bundled          │
+│                  │                  │          │          │ Dashboard workboard for  │            │                  │
+│                  │                  │          │          │ agent-owned issues and   │            │                  │
+│                  │                  │          │          │ sessions.                │            │                  │
+│ X (Twitter)      │ x                │ openclaw │ disabled │ stock:x/index.js         │ 2026.12.14 │ bundled          │
+│                  │                  │          │          │ Allowlisted X mentions   │            │                  │
+│                  │                  │          │          │ and public replies       │            │                  │
+│ xAI (Grok)       │ xai              │ openclaw │ enabled  │ stock:xai/index.js       │ 2026.12.14 │ bundled          │
+│                  │                  │          │          │ xAI provider for Grok    │            │                  │
+│                  │                  │          │          │ models, Grok web and X   │            │                  │
+│                  │                  │          │          │ search, code execution,  │            │                  │
+│                  │                  │          │          │ speech, and media        │            │                  │
+│                  │                  │          │          │ generation.              │            │                  │
+│ OpenShell        │ openshell        │ openclaw │ enabled  │ global:openshell/dist/   │ 2026.12.14 │ trusted-official │
+│ Sandbox          │                  │          │          │ index.js                 │            │                  │
+│                  │                  │          │          │ OpenClaw sandbox         │            │                  │
+│                  │                  │          │          │ backend for the NVIDIA   │            │                  │
+│                  │                  │          │          │ OpenShell CLI with       │            │                  │
+│                  │                  │          │          │ mirrored local           │            │                  │
+│                  │                  │          │          │ workspaces and SSH       │            │                  │
+│                  │                  │          │          │ command execution.       │            │                  │
+└──────────────────┴──────────────────┴──────────┴──────────┴──────────────────────────┴────────────┴──────────────────┘
+setup exit=0
+[?2026h[?25l[1Gpulling manifest ⠋ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠙ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠹ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠸ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠼ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠴ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠦ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠇ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠇ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠏ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠋ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest [K
+pulling 85e4a5b7b8ef:   0% ▕                  ▏ 5.3 MB/2.5 GB                  [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef:   4% ▕                  ▏ 111 MB/2.5 GB                  [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef:   7% ▕█                 ▏ 183 MB/2.5 GB                  [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef:  13% ▕██                ▏ 323 MB/2.5 GB                  [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef:  19% ▕███               ▏ 463 MB/2.5 GB                  [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef:  22% ▕███               ▏ 549 MB/2.5 GB                  [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef:  28% ▕████              ▏ 690 MB/2.5 GB                  [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef:  33% ▕█████             ▏ 829 MB/2.5 GB                  [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef:  36% ▕██████            ▏ 901 MB/2.5 GB                  [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef:  42% ▕███████           ▏ 1.0 GB/2.5 GB                  [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef:  48% ▕████████          ▏ 1.2 GB/2.5 GB  1.2 GB/s      1s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef:  51% ▕█████████         ▏ 1.3 GB/2.5 GB  1.2 GB/s      1s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef:  56% ▕██████████        ▏ 1.4 GB/2.5 GB  1.2 GB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef:  59% ▕██████████        ▏ 1.5 GB/2.5 GB  1.2 GB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef:  65% ▕███████████       ▏ 1.6 GB/2.5 GB  1.2 GB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef:  70% ▕████████████      ▏ 1.7 GB/2.5 GB  1.2 GB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef:  76% ▕█████████████     ▏ 1.9 GB/2.5 GB  1.2 GB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef:  79% ▕██████████████    ▏ 2.0 GB/2.5 GB  1.2 GB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef:  84% ▕███████████████   ▏ 2.1 GB/2.5 GB  1.2 GB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef:  87% ▕███████████████   ▏ 2.2 GB/2.5 GB  1.2 GB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef:  89% ▕███████████████   ▏ 2.2 GB/2.5 GB  1.2 GB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef:  91% ▕████████████████  ▏ 2.3 GB/2.5 GB  1.1 GB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef:  93% ▕████████████████  ▏ 2.3 GB/2.5 GB  1.1 GB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef:  94% ▕████████████████  ▏ 2.3 GB/2.5 GB  1.1 GB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef:  95% ▕█████████████████ ▏ 2.4 GB/2.5 GB  1.1 GB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef:  96% ▕█████████████████ ▏ 2.4 GB/2.5 GB  1.1 GB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef:  97% ▕█████████████████ ▏ 2.4 GB/2.5 GB  1.1 GB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef: 100% ▕█████████████████ ▏ 2.5 GB/2.5 GB  1.1 GB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef: 100% ▕██████████████████▏ 2.5 GB                         [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef: 100% ▕██████████████████▏ 2.5 GB                         [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef: 100% ▕██████████████████▏ 2.5 GB                         [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef: 100% ▕██████████████████▏ 2.5 GB                         [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef: 100% ▕██████████████████▏ 2.5 GB                         [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef: 100% ▕██████████████████▏ 2.5 GB                         [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef: 100% ▕██████████████████▏ 2.5 GB                         [K
+pulling eade0a07cac7: 100% ▕██████████████████▏ 1.4 KB                         [K[?25h[?2026l[?2026h[?25l[A[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef: 100% ▕██████████████████▏ 2.5 GB                         [K
+pulling eade0a07cac7: 100% ▕██████████████████▏ 1.4 KB                         [K[?25h[?2026l[?2026h[?25l[A[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef: 100% ▕██████████████████▏ 2.5 GB                         [K
+pulling eade0a07cac7: 100% ▕██████████████████▏ 1.4 KB                         [K[?25h[?2026l[?2026h[?25l[A[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef: 100% ▕██████████████████▏ 2.5 GB                         [K
+pulling eade0a07cac7: 100% ▕██████████████████▏ 1.4 KB                         [K[?25h[?2026l[?2026h[?25l[A[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef: 100% ▕██████████████████▏ 2.5 GB                         [K
+pulling eade0a07cac7: 100% ▕██████████████████▏ 1.4 KB                         [K[?25h[?2026l[?2026h[?25l[A[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef: 100% ▕██████████████████▏ 2.5 GB                         [K
+pulling eade0a07cac7: 100% ▕██████████████████▏ 1.4 KB                         [K[?25h[?2026l[?2026h[?25l[A[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef: 100% ▕██████████████████▏ 2.5 GB                         [K
+pulling eade0a07cac7: 100% ▕██████████████████▏ 1.4 KB                         [K[?25h[?2026l[?2026h[?25l[A[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef: 100% ▕██████████████████▏ 2.5 GB                         [K
+pulling eade0a07cac7: 100% ▕██████████████████▏ 1.4 KB                         [K[?25h[?2026l[?2026h[?25l[A[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef: 100% ▕██████████████████▏ 2.5 GB                         [K
+pulling eade0a07cac7: 100% ▕██████████████████▏ 1.4 KB                         [K
+pulling 0914c7781e00: 100% ▕██████████████████▏  119 B                         [K
+pulling b72accf9724e: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠋ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef: 100% ▕██████████████████▏ 2.5 GB                         [K
+pulling eade0a07cac7: 100% ▕██████████████████▏ 1.4 KB                         [K
+pulling 0914c7781e00: 100% ▕██████████████████▏  119 B                         [K
+pulling b72accf9724e: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠙ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef: 100% ▕██████████████████▏ 2.5 GB                         [K
+pulling eade0a07cac7: 100% ▕██████████████████▏ 1.4 KB                         [K
+pulling 0914c7781e00: 100% ▕██████████████████▏  119 B                         [K
+pulling b72accf9724e: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠹ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef: 100% ▕██████████████████▏ 2.5 GB                         [K
+pulling eade0a07cac7: 100% ▕██████████████████▏ 1.4 KB                         [K
+pulling 0914c7781e00: 100% ▕██████████████████▏  119 B                         [K
+pulling b72accf9724e: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠸ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef: 100% ▕██████████████████▏ 2.5 GB                         [K
+pulling eade0a07cac7: 100% ▕██████████████████▏ 1.4 KB                         [K
+pulling 0914c7781e00: 100% ▕██████████████████▏  119 B                         [K
+pulling b72accf9724e: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠼ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef: 100% ▕██████████████████▏ 2.5 GB                         [K
+pulling eade0a07cac7: 100% ▕██████████████████▏ 1.4 KB                         [K
+pulling 0914c7781e00: 100% ▕██████████████████▏  119 B                         [K
+pulling b72accf9724e: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠴ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef: 100% ▕██████████████████▏ 2.5 GB                         [K
+pulling eade0a07cac7: 100% ▕██████████████████▏ 1.4 KB                         [K
+pulling 0914c7781e00: 100% ▕██████████████████▏  119 B                         [K
+pulling b72accf9724e: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠦ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef: 100% ▕██████████████████▏ 2.5 GB                         [K
+pulling eade0a07cac7: 100% ▕██████████████████▏ 1.4 KB                         [K
+pulling 0914c7781e00: 100% ▕██████████████████▏  119 B                         [K
+pulling b72accf9724e: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠧ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef: 100% ▕██████████████████▏ 2.5 GB                         [K
+pulling eade0a07cac7: 100% ▕██████████████████▏ 1.4 KB                         [K
+pulling 0914c7781e00: 100% ▕██████████████████▏  119 B                         [K
+pulling b72accf9724e: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠇ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef: 100% ▕██████████████████▏ 2.5 GB                         [K
+pulling eade0a07cac7: 100% ▕██████████████████▏ 1.4 KB                         [K
+pulling 0914c7781e00: 100% ▕██████████████████▏  119 B                         [K
+pulling b72accf9724e: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠏ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef: 100% ▕██████████████████▏ 2.5 GB                         [K
+pulling eade0a07cac7: 100% ▕██████████████████▏ 1.4 KB                         [K
+pulling 0914c7781e00: 100% ▕██████████████████▏  119 B                         [K
+pulling b72accf9724e: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠋ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef: 100% ▕██████████████████▏ 2.5 GB                         [K
+pulling eade0a07cac7: 100% ▕██████████████████▏ 1.4 KB                         [K
+pulling 0914c7781e00: 100% ▕██████████████████▏  119 B                         [K
+pulling b72accf9724e: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠙ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef: 100% ▕██████████████████▏ 2.5 GB                         [K
+pulling eade0a07cac7: 100% ▕██████████████████▏ 1.4 KB                         [K
+pulling 0914c7781e00: 100% ▕██████████████████▏  119 B                         [K
+pulling b72accf9724e: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠹ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef: 100% ▕██████████████████▏ 2.5 GB                         [K
+pulling eade0a07cac7: 100% ▕██████████████████▏ 1.4 KB                         [K
+pulling 0914c7781e00: 100% ▕██████████████████▏  119 B                         [K
+pulling b72accf9724e: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠸ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef: 100% ▕██████████████████▏ 2.5 GB                         [K
+pulling eade0a07cac7: 100% ▕██████████████████▏ 1.4 KB                         [K
+pulling 0914c7781e00: 100% ▕██████████████████▏  119 B                         [K
+pulling b72accf9724e: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠼ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef: 100% ▕██████████████████▏ 2.5 GB                         [K
+pulling eade0a07cac7: 100% ▕██████████████████▏ 1.4 KB                         [K
+pulling 0914c7781e00: 100% ▕██████████████████▏  119 B                         [K
+pulling b72accf9724e: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠴ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[1Gpulling manifest [K
+pulling 85e4a5b7b8ef: 100% ▕██████████████████▏ 2.5 GB                         [K
+pulling eade0a07cac7: 100% ▕██████████████████▏ 1.4 KB                         [K
+pulling 0914c7781e00: 100% ▕██████████████████▏  119 B                         [K
+pulling b72accf9724e: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest [K
+writing manifest [K
+success [K[?25h[?2026l

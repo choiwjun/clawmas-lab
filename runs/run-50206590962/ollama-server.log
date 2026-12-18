@@ -1,0 +1,1443 @@
+Dec 18 02:08:42 ip-10-0-143-114 systemd[1]: Started ollama.service - Ollama Service.
+Dec 18 02:08:42 ip-10-0-143-114 ollama[6032]: Couldn't find '/usr/share/ollama/.ollama/id_ed25519'. Generating new private key.
+Dec 18 02:08:42 ip-10-0-143-114 ollama[6032]: Your new public key is:
+Dec 18 02:08:42 ip-10-0-143-114 ollama[6032]: ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIP4zAnate8lfj/VsGkDmvD86E0iNlh8UtbhmxQaxMh4K
+Dec 18 02:08:42 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:08:42.388Z level=INFO source=routes.go:2517 msg="server config" env="map[CUDA_VISIBLE_DEVICES: GGML_VK_VISIBLE_DEVICES: GPU_DEVICE_ORDINAL: HIP_VISIBLE_DEVICES: HSA_OVERRIDE_GFX_VERSION: HTTPS_PROXY: HTTP_PROXY: LLAMA_ARG_FIT: LLAMA_ARG_FIT_TARGET: NO_PROXY: OLLAMA_CONTEXT_LENGTH:0 OLLAMA_CREATE_REMOTE:false OLLAMA_DEBUG:INFO OLLAMA_DEBUG_LOG_REQUESTS:false OLLAMA_EDITOR: OLLAMA_FLASH_ATTENTION:false OLLAMA_GO_TEMPLATE:true OLLAMA_GPU_OVERHEAD:0 OLLAMA_HOST:http://127.0.0.1:11434 OLLAMA_IGPU_ENABLE: OLLAMA_KEEP_ALIVE:5m0s OLLAMA_KV_CACHE_DIR: OLLAMA_KV_CACHE_DISK_SIZE: OLLAMA_KV_CACHE_DISK_TTL: OLLAMA_KV_CACHE_POLICY: OLLAMA_KV_CACHE_TYPE: OLLAMA_LLM_LIBRARY: OLLAMA_LOAD_TIMEOUT:5m0s OLLAMA_MAX_LOADED_MODELS:0 OLLAMA_MAX_QUEUE:512 OLLAMA_MAX_TRANSFER_STREAMS:4 OLLAMA_MODELS:/usr/share/ollama/.ollama/models OLLAMA_NOHISTORY:false OLLAMA_NOPRUNE:false OLLAMA_NO_CLOUD:false OLLAMA_NUM_PARALLEL:0 OLLAMA_ORIGINS:[http://localhost https://localhost http://localhost:* https://localhost:* http://127.0.0.1 https://127.0.0.1 http://127.0.0.1:* https://127.0.0.1:* http://0.0.0.0 https://0.0.0.0 http://0.0.0.0:* https://0.0.0.0:* app://* file://* tauri://* vscode-webview://* vscode-file://*] OLLAMA_REMOTES:[ollama.com] OLLAMA_SCHED_SPREAD:false OLLAMA_VULKAN:true ROCR_VISIBLE_DEVICES: http_proxy: https_proxy: no_proxy:]"
+Dec 18 02:08:42 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:08:42.388Z level=INFO source=routes.go:2519 msg="Ollama cloud disabled: false"
+Dec 18 02:08:42 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:08:42.388Z level=INFO source=images.go:1033 msg="total blobs: 0"
+Dec 18 02:08:42 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:08:42.388Z level=INFO source=images.go:1042 msg="total unused blobs removed: 0"
+Dec 18 02:08:42 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:08:42.388Z level=INFO source=routes.go:2577 msg="Listening on 127.0.0.1:11434 (version 0.40.23)"
+Dec 18 02:08:42 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:08:42.390Z level=INFO source=runner.go:60 msg="discovering available GPUs..."
+Dec 18 02:08:42 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:08:42.508Z level=INFO source=types.go:50 msg="inference compute" id=cpu library=cpu compute="" name=cpu description=cpu libdirs=ollama driver="" pci_id="" type="" total="15.3 GiB" available="14.2 GiB"
+Dec 18 02:08:42 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:08:42.508Z level=INFO source=routes.go:2633 msg="vram-based default context" total_vram="0 B" default_num_ctx=4096
+Dec 18 02:08:42 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:08:42.512Z level=INFO source=model_recommendations.go:177 msg="model recommendations cache sleep scheduled" wait=3h22m35.800148352s consecutive_failures=0
+Dec 18 02:08:47 ip-10-0-143-114 ollama[6032]: [GIN] 2026/12/18 - 02:08:47 | 200 | 63.036µs |       127.0.0.1 | GET      "/api/version"
+Dec 18 02:08:47 ip-10-0-143-114 ollama[6032]: [GIN] 2026/12/18 - 02:08:47 | 200 | 27.553µs |       127.0.0.1 | HEAD     "/"
+Dec 18 02:08:48 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:08:48.398Z level=INFO source=download.go:182 msg="downloading 5ee4f07cdb9b in 16 120 MB part(s)"
+Dec 18 02:08:52 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:08:52.715Z level=INFO source=download.go:182 msg="downloading 66b9ea09bd5b in 1 68 B part(s)"
+Dec 18 02:08:53 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:08:53.122Z level=INFO source=download.go:182 msg="downloading eb4402837c78 in 1 1.5 KB part(s)"
+Dec 18 02:08:53 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:08:53.554Z level=INFO source=download.go:182 msg="downloading b5c0e5cf74cf in 1 7.4 KB part(s)"
+Dec 18 02:08:55 ip-10-0-143-114 ollama[6032]: [GIN] 2026/12/18 - 02:08:55 | 200 |     7.6s |       127.0.0.1 | POST     "/api/pull"
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:09:54.718Z level=INFO source=sched.go:1204 msg="disabling mmap for llama-server load by default" model=/usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6 reason=cpu
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:09:54.718Z level=INFO source=server.go:108 msg="using llama-server for model" model=/usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:09:54.718Z level=INFO source=llama_server.go:494 msg="starting llama-server" cmd="/usr/local/lib/ollama/llama-server --model /usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6 --port 42931 --host 127.0.0.1 --no-webui --offline -c 16384 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 1024 -ub 1024 --context-shift --keep 4"
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:09:54.719Z level=INFO source=sched.go:676 msg="system memory" total="15.3 GiB" free="13.0 GiB" free_swap="3.0 GiB"
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:09:54.719Z level=INFO source=llama_server.go:1151 msg="loading model via llama-server" model=/usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:09:54.719Z level=INFO source=llama_server.go:1404 msg="waiting for llama-server to start responding"
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:09:54.719Z level=INFO source=llama_server.go:1459 msg="waiting for llama-server to become available" status="llm server not responding"
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: srv  llama_server: initializing ...
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: load_backend: loaded CPU backend from /usr/local/lib/ollama/libggml-cpu-sapphirerapids.so
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: cmn  common_param: common_params_print_info: build 1 (467be7e23) with GNU 13.3.1 for Linux x86_64
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: cmn  common_param: common_params_print_info: verbosity = 4 (adjust with the `-lv N` CLI arg)
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: cmn  common_param: device_info:
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: cmn  common_param:   - CPU     : Intel(R) Xeon(R) 6975P-C (15701 MiB, 15701 MiB free)
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: cmn  common_param: system_info: n_threads = 2 (n_threads_batch = 2) / 4 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VBMI = 1 | AVX512_VNNI = 1 | AVX512_BF16 = 1 | AMX_INT8 = 1 | LLAMAFILE = 1 | REPACK = 1 |
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: srv  init_listene: The UI is disabled
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: srv  init_listene: Use --ui/--no-ui (or deprecated --webui/--no-webui) to enable/disable
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: srv          init: using 5 threads for HTTP server
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: srv    load_model: loading model '/usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6'
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: srv    load_model: local path '/usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6'
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: cmn  common_fit_a: fitting params to device memory ...
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: cmn  common_fit_a: (for bugs during this step try to reproduce them with -fit off, or provide --verbose logs if the bug only occurs with -fit on)
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: common_params_fit_impl: getting device memory data for initial parameters:
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: common_memory_breakdown_print: | memory breakdown [MiB] | total   free    self   model   context   compute    unaccounted |
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: common_memory_breakdown_print: |   - Host               |                 1021 =   244 +     576 +     201                |
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: common_memory_breakdown_print: |   - AMX                |                 1869 =  1869 +       0 +       0                |
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: common_params_fit_impl: projected to use 1021 MiB of host memory vs. 15701 MiB of total host memory
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: common_params_fit_impl: will leave 14680 >= 1024 MiB of system memory, no changes needed
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: common_fit_params: successfully fit params to free device memory
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: common_fit_params: fitting params to free memory took 0.14 seconds
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: llama_model_loader: loaded meta data with 35 key-value pairs and 434 tensors from /usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6 (version GGUF V3 (latest))
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   0:                       general.architecture str              = qwen2
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   1:                               general.type str              = model
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   2:                               general.name str              = Qwen2.5 3B Instruct
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   3:                           general.finetune str              = Instruct
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   4:                           general.basename str              = Qwen2.5
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   5:                         general.size_label str              = 3B
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   6:                            general.license str              = other
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   7:                       general.license.name str              = qwen-research
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   8:                       general.license.link str              = https://huggingface.co/Qwen/Qwen2.5-3...
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   9:                   general.base_model.count u32              = 1
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  10:                  general.base_model.0.name str              = Qwen2.5 3B
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  11:          general.base_model.0.organization str              = Qwen
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  12:              general.base_model.0.repo_url str              = https://huggingface.co/Qwen/Qwen2.5-3B
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  13:                               general.tags arr[str,2]       = ["chat", "text-generation"]
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  14:                          general.languages arr[str,1]       = ["en"]
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  15:                          qwen2.block_count u32              = 36
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  16:                       qwen2.context_length u32              = 32768
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  17:                     qwen2.embedding_length u32              = 2048
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  18:                  qwen2.feed_forward_length u32              = 11008
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  19:                 qwen2.attention.head_count u32              = 16
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  20:              qwen2.attention.head_count_kv u32              = 2
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  21:                       qwen2.rope.freq_base f32              = 1000000.000000
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  22:     qwen2.attention.layer_norm_rms_epsilon f32              = 0.000001
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  23:                          general.file_type u32              = 15
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  24:                       tokenizer.ggml.model str              = gpt2
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  25:                         tokenizer.ggml.pre str              = qwen2
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  26:                      tokenizer.ggml.tokens arr[str,151936]  = ["!", "\"", "#", "$", "%", "&", "'", ...
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  27:                  tokenizer.ggml.token_type arr[i32,151936]  = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, ...
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  28:                      tokenizer.ggml.merges arr[str,151387]  = ["Ġ Ġ", "ĠĠ ĠĠ", "i n", "Ġ t",...
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  29:                tokenizer.ggml.eos_token_id u32              = 151645
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  30:            tokenizer.ggml.padding_token_id u32              = 151643
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  31:                tokenizer.ggml.bos_token_id u32              = 151643
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  32:               tokenizer.ggml.add_bos_token bool             = false
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  33:                    tokenizer.chat_template str              = {%- if tools %}\n    {{- '<|im_start|>...
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  34:               general.quantization_version u32              = 2
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: llama_model_loader: - type  f32:  181 tensors
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: llama_model_loader: - type q4_K:  216 tensors
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: llama_model_loader: - type q6_K:   37 tensors
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: file format = GGUF V3 (latest)
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: file type   = Q4_K - Medium
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: file size   = 1.79 GiB (4.99 BPW)
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: load: 0 unused tokens
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: load: printing all EOG tokens:
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: load:   - 128247 ('</s>')
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: load:   - 151643 ('<|endoftext|>')
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: load:   - 151645 ('<|im_end|>')
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: load:   - 151662 ('<|fim_pad|>')
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: load:   - 151663 ('<|repo_name|>')
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: load:   - 151664 ('<|file_sep|>')
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: load: special tokens cache size = 23
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: load: token to piece cache size = 0.9310 MB
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: arch                  = qwen2
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: vocab_only            = 0
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: no_alloc              = 0
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: n_ctx_train           = 32768
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: n_embd_inp            = 2048
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: n_embd                = 2048
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: n_embd_out            = 2048
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: n_layer               = 36
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: n_layer_all           = 36
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: n_head                = 16
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: n_head_kv             = 2
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: n_rot                 = 128
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: n_swa                 = 0
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: is_swa_any            = 0
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: non_causal_type       = 0
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: n_embd_head_k         = 128
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: n_embd_head_v         = 128
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: n_gqa                 = 8
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: n_embd_k_gqa          = 256
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: n_embd_v_gqa          = 256
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: f_norm_eps            = 0.0e+00
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: f_norm_rms_eps        = 1.0e-06
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: f_clamp_kqv           = 0.0e+00
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: f_max_alibi_bias      = 0.0e+00
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: f_logit_scale         = 0.0e+00
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: f_attn_scale          = 0.0e+00
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: f_attn_value_scale    = 0.0000
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: n_ff                  = 11008
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: n_expert              = 0
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: n_expert_used         = 0
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: n_expert_groups       = 0
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: n_group_used          = 0
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: causal attn           = 1
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: pooling type          = -1
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: rope type             = 2
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: rope scaling          = linear
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: freq_base_train       = 1000000.0
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: freq_scale_train      = 1
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: n_ctx_orig_yarn       = 32768
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: rope_yarn_log_mul     = 0.0000
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: rope_finetuned        = unknown
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: model type            = 3B
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: model params          = 3.09 B
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: general.name          = Qwen2.5 3B Instruct
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: vocab type            = BPE
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: n_vocab               = 151936
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: n_merges              = 151387
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: BOS token             = 151643 '<|endoftext|>'
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: EOS token             = 151645 '<|im_end|>'
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: EOT token             = 151645 '<|im_end|>'
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: PAD token             = 151643 '<|endoftext|>'
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: LF token              = 198 'Ċ'
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: FIM PRE token         = 151659 '<|fim_prefix|>'
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: FIM SUF token         = 151661 '<|fim_suffix|>'
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: FIM MID token         = 151660 '<|fim_middle|>'
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: FIM PAD token         = 151662 '<|fim_pad|>'
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: FIM REP token         = 151663 '<|repo_name|>'
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: FIM SEP token         = 151664 '<|file_sep|>'
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: EOG token             = 128247 '</s>'
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: EOG token             = 151643 '<|endoftext|>'
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: EOG token             = 151645 '<|im_end|>'
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: EOG token             = 151662 '<|fim_pad|>'
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: EOG token             = 151663 '<|repo_name|>'
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: EOG token             = 151664 '<|file_sep|>'
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: print_info: max token length      = 256
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: load_tensors: loading model tensors, this can take a while... (load_mode = none)
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: load_tensors:          AMX model buffer size =  1869.05 MiB
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: load_tensors:          CPU model buffer size =   244.35 MiB
+Dec 18 02:09:54 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:09:54.970Z level=INFO source=llama_server.go:1459 msg="waiting for llama-server to become available" status="llm server loading model"
+Dec 18 02:09:55 ip-10-0-143-114 ollama[6032]: cmn  common_init_: added </s> logit bias = -inf
+Dec 18 02:09:55 ip-10-0-143-114 ollama[6032]: cmn  common_init_: added <|endoftext|> logit bias = -inf
+Dec 18 02:09:55 ip-10-0-143-114 ollama[6032]: cmn  common_init_: added <|im_end|> logit bias = -inf
+Dec 18 02:09:55 ip-10-0-143-114 ollama[6032]: cmn  common_init_: added <|fim_pad|> logit bias = -inf
+Dec 18 02:09:55 ip-10-0-143-114 ollama[6032]: cmn  common_init_: added <|repo_name|> logit bias = -inf
+Dec 18 02:09:55 ip-10-0-143-114 ollama[6032]: cmn  common_init_: added <|file_sep|> logit bias = -inf
+Dec 18 02:09:55 ip-10-0-143-114 ollama[6032]: llama_context: constructing llama_context
+Dec 18 02:09:55 ip-10-0-143-114 ollama[6032]: llama_context: n_seq_max             = 1
+Dec 18 02:09:55 ip-10-0-143-114 ollama[6032]: llama_context: n_ctx                 = 16384
+Dec 18 02:09:55 ip-10-0-143-114 ollama[6032]: llama_context: n_ctx_seq             = 16384
+Dec 18 02:09:55 ip-10-0-143-114 ollama[6032]: llama_context: n_batch               = 1024
+Dec 18 02:09:55 ip-10-0-143-114 ollama[6032]: llama_context: n_ubatch              = 1024
+Dec 18 02:09:55 ip-10-0-143-114 ollama[6032]: llama_context: causal_attn           = 1
+Dec 18 02:09:55 ip-10-0-143-114 ollama[6032]: llama_context: flash_attn            = auto
+Dec 18 02:09:55 ip-10-0-143-114 ollama[6032]: llama_context: kv_unified            = false
+Dec 18 02:09:55 ip-10-0-143-114 ollama[6032]: llama_context: freq_base             = 1000000.0
+Dec 18 02:09:55 ip-10-0-143-114 ollama[6032]: llama_context: freq_scale            = 1
+Dec 18 02:09:55 ip-10-0-143-114 ollama[6032]: llama_context: n_rs_seq              = 0
+Dec 18 02:09:55 ip-10-0-143-114 ollama[6032]: llama_context: rs_replay             = false
+Dec 18 02:09:55 ip-10-0-143-114 ollama[6032]: llama_context: n_outputs_max         = 1
+Dec 18 02:09:55 ip-10-0-143-114 ollama[6032]: llama_context: n_outputs_max_per_seq = 1
+Dec 18 02:09:55 ip-10-0-143-114 ollama[6032]: llama_context: n_ctx_seq (16384) < n_ctx_train (32768) -- the full capacity of the model will not be utilized
+Dec 18 02:09:55 ip-10-0-143-114 ollama[6032]: llama_context:        CPU  output buffer size =     0.58 MiB
+Dec 18 02:09:55 ip-10-0-143-114 ollama[6032]: llama_kv_cache:        CPU KV buffer size =   576.00 MiB
+Dec 18 02:09:55 ip-10-0-143-114 ollama[6032]: llama_kv_cache: size =  576.00 MiB ( 16384 cells,  36 layers,  1/1 seqs), K (f16):  288.00 MiB, V (f16):  288.00 MiB
+Dec 18 02:09:55 ip-10-0-143-114 ollama[6032]: llama_kv_cache: n_rot_k = 0, n_embd_head_k_all = 128
+Dec 18 02:09:55 ip-10-0-143-114 ollama[6032]: llama_kv_cache: n_rot_v = 0, n_embd_head_k_all = 128
+Dec 18 02:09:55 ip-10-0-143-114 ollama[6032]: sched_reserve: reserving ...
+Dec 18 02:09:55 ip-10-0-143-114 ollama[6032]: resolve_fused_ops: Flash Attention enabled
+Dec 18 02:09:55 ip-10-0-143-114 ollama[6032]: resolve_fused_ops: resolving fused DeepSeek V4 HC support:
+Dec 18 02:09:55 ip-10-0-143-114 ollama[6032]: resolve_fused_ops: fused DeepSeek V4 HC pre enabled
+Dec 18 02:09:55 ip-10-0-143-114 ollama[6032]: resolve_fused_ops: fused DeepSeek V4 HC comb enabled
+Dec 18 02:09:55 ip-10-0-143-114 ollama[6032]: resolve_fused_ops: fused DeepSeek V4 HC post enabled
+Dec 18 02:09:55 ip-10-0-143-114 ollama[6032]: sched_reserve:        CPU compute buffer size =   201.04 MiB
+Dec 18 02:09:55 ip-10-0-143-114 ollama[6032]: sched_reserve: graph: nodes = 1233, splits = 1, input objects = 4, input tensors = 9
+Dec 18 02:09:55 ip-10-0-143-114 ollama[6032]: sched_reserve: reserve took 3.63 ms, sched copies = 1
+Dec 18 02:09:55 ip-10-0-143-114 ollama[6032]: cmn          init: llama threadpool init, n_threads = 2
+Dec 18 02:09:55 ip-10-0-143-114 ollama[6032]: cmn  common_init_: warming up the model with an empty run - please wait ... (--no-warmup to disable)
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]: srv    load_model: initializing, n_slots = 1, n_ctx_slot = 16384, kv_unified = 'false'
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]: spec common_specu: no implementations specified for speculative decoding
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]: slot   load_model: id  0 | task -1 | new slot, n_ctx = 16384
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]: srv    load_model: prompt cache is enabled, size limit: 8192 MiB
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]: srv    load_model: use `--cache-ram 0` to disable the prompt cache
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]: srv    load_model: for more info see https://github.com/ggml-org/llama.cpp/pull/16391
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]: srv    load_model: context checkpoints enabled, max = 32, min spacing = 8192
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]: srv          init: idle slots will be saved to prompt cache upon starting a new task
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]: srv          init: init: chat template, example_format: '<|im_start|>system
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]: You are a helpful assistant<|im_end|>
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]: <|im_start|>user
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]: Hello<|im_end|>
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]: <|im_start|>assistant
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]: Hi there<|im_end|>
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]: <|im_start|>user
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]: How are you?<|im_end|>
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]: <|im_start|>assistant
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]: '
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]: srv          init: init: chat template, thinking = 0
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]: srv          init: preserve_reasoning kwarg: not supported by template
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]: srv  server_run_i: model loaded
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]: srv  server_on_li: listening on http://127.0.0.1:42931
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]: srv  update_slots: all slots are idle
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:09:56.476Z level=INFO source=llama_server.go:1471 msg="llama-server started in 1.76 seconds"
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:09:56.477Z level=INFO source=images.go:431 msg="template selection" model=registry.ollama.ai/library/qwen2.5:3b selected=go_template renderer="" parser="" go_template="[completion tools]" chat_template="[tools completion]" harmony=null renderer_parser=null
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:09:56.477Z level=INFO source=sched.go:803 msg="loaded runners" count=1
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:09:56.477Z level=INFO source=llama_server.go:1404 msg="waiting for llama-server to start responding"
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:09:56.477Z level=INFO source=llama_server.go:1471 msg="llama-server started in 1.76 seconds"
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]: srv  server_strea: conv_id= (empty=1)
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]: slot       select: id  0 | task -1 |  - skipping, slot is empty
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]: slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]: srv  update_promp: updating prompt cache
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]: srv   find_better:  - looking for better prompt, base f_keep = -1.000, f_sim = 0.000
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]: srv        update:  - cache state: 0 prompts, 0.000 MiB (limits: 8192.000 MiB, 16384 tokens, 8589934592 est)
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]: srv  update_promp: prompt cache update took 0.01 ms
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]:         top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]: slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]: slot   operator(): id  0 | task 0 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 2959
+Dec 18 02:09:56 ip-10-0-143-114 ollama[6032]: slot   operator(): id  0 | task 0 | cached n_tokens = 0, memory_seq_rm [0, end)
+Dec 18 02:10:07 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =   1024, progress = 0.35, t =  11.15 s / 91.86 tokens per second
+Dec 18 02:10:07 ip-10-0-143-114 ollama[6032]: slot   operator(): id  0 | task 0 | cached n_tokens = 1024, memory_seq_rm [1024, end)
+Dec 18 02:10:21 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =   2048, progress = 0.69, t =  24.61 s / 83.21 tokens per second
+Dec 18 02:10:21 ip-10-0-143-114 ollama[6032]: slot   operator(): id  0 | task 0 | cached n_tokens = 2048, memory_seq_rm [2048, end)
+Dec 18 02:10:21 ip-10-0-143-114 ollama[6032]: slot init_sampler: id  0 | task 0 | init sampler, took 0.38 ms, tokens: text = 2959, total = 2959
+Dec 18 02:10:39 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 0 | prompt eval time =   39137.81 ms /  2959 tokens (   13.23 ms per token,    75.60 tokens per second)
+Dec 18 02:10:39 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 0 |        eval time =    3511.91 ms /    30 tokens (  121.10 ms per token,     8.26 tokens per second)
+Dec 18 02:10:39 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 0 |       total time =   42649.73 ms /  2989 tokens
+Dec 18 02:10:39 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 0 |    graphs reused =         29
+Dec 18 02:10:39 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 0 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 18 02:10:39 ip-10-0-143-114 ollama[6032]: slot      release: id  0 | task 0 | stop processing: n_tokens = 2988, truncated = 0
+Dec 18 02:10:39 ip-10-0-143-114 ollama[6032]: srv  update_slots: all slots are idle
+Dec 18 02:10:39 ip-10-0-143-114 ollama[6032]: [GIN] 2026/12/18 - 02:10:39 | 200 |   44.47s |       127.0.0.1 | POST     "/api/chat"
+Dec 18 02:10:39 ip-10-0-143-114 ollama[6032]: srv  server_strea: conv_id= (empty=1)
+Dec 18 02:10:39 ip-10-0-143-114 ollama[6032]: slot       select: id  0 | task -1 |  - checking sim = 0.988 (2972/3008) > 0.100
+Dec 18 02:10:39 ip-10-0-143-114 ollama[6032]: slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.988 (> 0.100 thold), f_keep = 0.995
+Dec 18 02:10:39 ip-10-0-143-114 ollama[6032]: srv   find_better:  - looking for better prompt, base f_keep = 0.995, f_sim = 0.988
+Dec 18 02:10:39 ip-10-0-143-114 ollama[6032]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 18 02:10:39 ip-10-0-143-114 ollama[6032]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 18 02:10:39 ip-10-0-143-114 ollama[6032]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 18 02:10:39 ip-10-0-143-114 ollama[6032]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 18 02:10:39 ip-10-0-143-114 ollama[6032]:         top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+Dec 18 02:10:39 ip-10-0-143-114 ollama[6032]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 18 02:10:39 ip-10-0-143-114 ollama[6032]: slot launch_slot_: id  0 | task 33 | processing task, is_child = 0
+Dec 18 02:10:39 ip-10-0-143-114 ollama[6032]: slot   operator(): id  0 | task 33 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 3008
+Dec 18 02:10:39 ip-10-0-143-114 ollama[6032]: slot   operator(): id  0 | task 33 | cached n_tokens = 2972, memory_seq_rm [2972, end)
+Dec 18 02:10:39 ip-10-0-143-114 ollama[6032]: slot init_sampler: id  0 | task 33 | init sampler, took 0.39 ms, tokens: text = 3008, total = 3008
+Dec 18 02:10:48 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 33 | prompt eval time =    1770.10 ms /    36 tokens (   49.17 ms per token,    20.34 tokens per second)
+Dec 18 02:10:48 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 33 |        eval time =    6528.38 ms /    54 tokens (  123.18 ms per token,     8.12 tokens per second)
+Dec 18 02:10:48 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 33 |       total time =    8298.48 ms /    90 tokens
+Dec 18 02:10:48 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 33 |    graphs reused =         81
+Dec 18 02:10:48 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 33 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 18 02:10:48 ip-10-0-143-114 ollama[6032]: [GIN] 2026/12/18 - 02:10:48 | 200 |     8.3s |       127.0.0.1 | POST     "/api/chat"
+Dec 18 02:10:48 ip-10-0-143-114 ollama[6032]: slot      release: id  0 | task 33 | stop processing: n_tokens = 3061, truncated = 0
+Dec 18 02:10:48 ip-10-0-143-114 ollama[6032]: srv  update_slots: all slots are idle
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:10:49.101Z level=INFO source=sched.go:318 msg="reloading model" reason="runner options changed" runner.name=registry.ollama.ai/library/qwen2.5:3b runner.pid=6672 runner.num_ctx=16384 runner.size="2.8 GiB" runner.vram="1.8 GiB" runner.parallel=1 runner.model=/usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:10:49.206Z level=INFO source=sched.go:1204 msg="disabling mmap for llama-server load by default" model=/usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6 reason=cpu
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:10:49.206Z level=INFO source=server.go:108 msg="using llama-server for model" model=/usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:10:49.207Z level=INFO source=llama_server.go:494 msg="starting llama-server" cmd="/usr/local/lib/ollama/llama-server --model /usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6 --port 33729 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4"
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:10:49.207Z level=INFO source=sched.go:676 msg="system memory" total="15.3 GiB" free="13.9 GiB" free_swap="3.0 GiB"
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:10:49.207Z level=INFO source=llama_server.go:1151 msg="loading model via llama-server" model=/usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:10:49.207Z level=INFO source=llama_server.go:1404 msg="waiting for llama-server to start responding"
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:10:49.207Z level=INFO source=llama_server.go:1459 msg="waiting for llama-server to become available" status="llm server not responding"
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: srv  llama_server: initializing ...
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: load_backend: loaded CPU backend from /usr/local/lib/ollama/libggml-cpu-sapphirerapids.so
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: cmn  common_param: common_params_print_info: build 1 (467be7e23) with GNU 13.3.1 for Linux x86_64
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: cmn  common_param: common_params_print_info: verbosity = 4 (adjust with the `-lv N` CLI arg)
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: cmn  common_param: device_info:
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: cmn  common_param:   - CPU     : Intel(R) Xeon(R) 6975P-C (15701 MiB, 15701 MiB free)
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: cmn  common_param: system_info: n_threads = 2 (n_threads_batch = 2) / 4 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VBMI = 1 | AVX512_VNNI = 1 | AVX512_BF16 = 1 | AMX_INT8 = 1 | LLAMAFILE = 1 | REPACK = 1 |
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: srv  init_listene: The UI is disabled
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: srv  init_listene: Use --ui/--no-ui (or deprecated --webui/--no-webui) to enable/disable
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: srv          init: using 5 threads for HTTP server
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: srv    load_model: loading model '/usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6'
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: srv    load_model: local path '/usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6'
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: cmn  common_fit_a: fitting params to device memory ...
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: cmn  common_fit_a: (for bugs during this step try to reproduce them with -fit off, or provide --verbose logs if the bug only occurs with -fit on)
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: common_params_fit_impl: getting device memory data for initial parameters:
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: common_memory_breakdown_print: | memory breakdown [MiB] | total   free    self   model   context   compute    unaccounted |
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: common_memory_breakdown_print: |   - Host               |                  476 =   244 +     144 +      88                |
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: common_memory_breakdown_print: |   - AMX                |                 1869 =  1869 +       0 +       0                |
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: common_params_fit_impl: projected to use 476 MiB of host memory vs. 15701 MiB of total host memory
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: common_params_fit_impl: will leave 15224 >= 1024 MiB of system memory, no changes needed
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: common_fit_params: successfully fit params to free device memory
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: common_fit_params: fitting params to free memory took 0.14 seconds
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: llama_model_loader: loaded meta data with 35 key-value pairs and 434 tensors from /usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6 (version GGUF V3 (latest))
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   0:                       general.architecture str              = qwen2
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   1:                               general.type str              = model
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   2:                               general.name str              = Qwen2.5 3B Instruct
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   3:                           general.finetune str              = Instruct
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   4:                           general.basename str              = Qwen2.5
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   5:                         general.size_label str              = 3B
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   6:                            general.license str              = other
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   7:                       general.license.name str              = qwen-research
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   8:                       general.license.link str              = https://huggingface.co/Qwen/Qwen2.5-3...
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   9:                   general.base_model.count u32              = 1
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  10:                  general.base_model.0.name str              = Qwen2.5 3B
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  11:          general.base_model.0.organization str              = Qwen
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  12:              general.base_model.0.repo_url str              = https://huggingface.co/Qwen/Qwen2.5-3B
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  13:                               general.tags arr[str,2]       = ["chat", "text-generation"]
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  14:                          general.languages arr[str,1]       = ["en"]
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  15:                          qwen2.block_count u32              = 36
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  16:                       qwen2.context_length u32              = 32768
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  17:                     qwen2.embedding_length u32              = 2048
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  18:                  qwen2.feed_forward_length u32              = 11008
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  19:                 qwen2.attention.head_count u32              = 16
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  20:              qwen2.attention.head_count_kv u32              = 2
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  21:                       qwen2.rope.freq_base f32              = 1000000.000000
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  22:     qwen2.attention.layer_norm_rms_epsilon f32              = 0.000001
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  23:                          general.file_type u32              = 15
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  24:                       tokenizer.ggml.model str              = gpt2
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  25:                         tokenizer.ggml.pre str              = qwen2
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  26:                      tokenizer.ggml.tokens arr[str,151936]  = ["!", "\"", "#", "$", "%", "&", "'", ...
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  27:                  tokenizer.ggml.token_type arr[i32,151936]  = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, ...
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  28:                      tokenizer.ggml.merges arr[str,151387]  = ["Ġ Ġ", "ĠĠ ĠĠ", "i n", "Ġ t",...
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  29:                tokenizer.ggml.eos_token_id u32              = 151645
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  30:            tokenizer.ggml.padding_token_id u32              = 151643
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  31:                tokenizer.ggml.bos_token_id u32              = 151643
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  32:               tokenizer.ggml.add_bos_token bool             = false
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  33:                    tokenizer.chat_template str              = {%- if tools %}\n    {{- '<|im_start|>...
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  34:               general.quantization_version u32              = 2
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: llama_model_loader: - type  f32:  181 tensors
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: llama_model_loader: - type q4_K:  216 tensors
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: llama_model_loader: - type q6_K:   37 tensors
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: file format = GGUF V3 (latest)
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: file type   = Q4_K - Medium
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: file size   = 1.79 GiB (4.99 BPW)
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: load: 0 unused tokens
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: load: printing all EOG tokens:
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: load:   - 128247 ('</s>')
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: load:   - 151643 ('<|endoftext|>')
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: load:   - 151645 ('<|im_end|>')
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: load:   - 151662 ('<|fim_pad|>')
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: load:   - 151663 ('<|repo_name|>')
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: load:   - 151664 ('<|file_sep|>')
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: load: special tokens cache size = 23
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: load: token to piece cache size = 0.9310 MB
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: arch                  = qwen2
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: vocab_only            = 0
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: no_alloc              = 0
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: n_ctx_train           = 32768
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: n_embd_inp            = 2048
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: n_embd                = 2048
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: n_embd_out            = 2048
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: n_layer               = 36
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: n_layer_all           = 36
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: n_head                = 16
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: n_head_kv             = 2
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: n_rot                 = 128
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: n_swa                 = 0
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: is_swa_any            = 0
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: non_causal_type       = 0
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: n_embd_head_k         = 128
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: n_embd_head_v         = 128
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: n_gqa                 = 8
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: n_embd_k_gqa          = 256
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: n_embd_v_gqa          = 256
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: f_norm_eps            = 0.0e+00
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: f_norm_rms_eps        = 1.0e-06
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: f_clamp_kqv           = 0.0e+00
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: f_max_alibi_bias      = 0.0e+00
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: f_logit_scale         = 0.0e+00
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: f_attn_scale          = 0.0e+00
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: f_attn_value_scale    = 0.0000
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: n_ff                  = 11008
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: n_expert              = 0
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: n_expert_used         = 0
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: n_expert_groups       = 0
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: n_group_used          = 0
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: causal attn           = 1
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: pooling type          = -1
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: rope type             = 2
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: rope scaling          = linear
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: freq_base_train       = 1000000.0
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: freq_scale_train      = 1
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: n_ctx_orig_yarn       = 32768
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: rope_yarn_log_mul     = 0.0000
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: rope_finetuned        = unknown
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: model type            = 3B
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: model params          = 3.09 B
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: general.name          = Qwen2.5 3B Instruct
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: vocab type            = BPE
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: n_vocab               = 151936
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: n_merges              = 151387
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: BOS token             = 151643 '<|endoftext|>'
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: EOS token             = 151645 '<|im_end|>'
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: EOT token             = 151645 '<|im_end|>'
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: PAD token             = 151643 '<|endoftext|>'
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: LF token              = 198 'Ċ'
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: FIM PRE token         = 151659 '<|fim_prefix|>'
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: FIM SUF token         = 151661 '<|fim_suffix|>'
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: FIM MID token         = 151660 '<|fim_middle|>'
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: FIM PAD token         = 151662 '<|fim_pad|>'
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: FIM REP token         = 151663 '<|repo_name|>'
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: FIM SEP token         = 151664 '<|file_sep|>'
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: EOG token             = 128247 '</s>'
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: EOG token             = 151643 '<|endoftext|>'
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: EOG token             = 151645 '<|im_end|>'
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: EOG token             = 151662 '<|fim_pad|>'
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: EOG token             = 151663 '<|repo_name|>'
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: EOG token             = 151664 '<|file_sep|>'
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: print_info: max token length      = 256
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: load_tensors: loading model tensors, this can take a while... (load_mode = none)
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: load_tensors:          AMX model buffer size =  1869.05 MiB
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: load_tensors:          CPU model buffer size =   244.35 MiB
+Dec 18 02:10:49 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:10:49.458Z level=INFO source=llama_server.go:1459 msg="waiting for llama-server to become available" status="llm server loading model"
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: cmn  common_init_: added </s> logit bias = -inf
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: cmn  common_init_: added <|endoftext|> logit bias = -inf
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: cmn  common_init_: added <|im_end|> logit bias = -inf
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: cmn  common_init_: added <|fim_pad|> logit bias = -inf
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: cmn  common_init_: added <|repo_name|> logit bias = -inf
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: cmn  common_init_: added <|file_sep|> logit bias = -inf
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: llama_context: constructing llama_context
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: llama_context: n_seq_max             = 1
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: llama_context: n_ctx                 = 4096
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: llama_context: n_ctx_seq             = 4096
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: llama_context: n_batch               = 512
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: llama_context: n_ubatch              = 512
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: llama_context: causal_attn           = 1
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: llama_context: flash_attn            = auto
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: llama_context: kv_unified            = false
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: llama_context: freq_base             = 1000000.0
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: llama_context: freq_scale            = 1
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: llama_context: n_rs_seq              = 0
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: llama_context: rs_replay             = false
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: llama_context: n_outputs_max         = 1
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: llama_context: n_outputs_max_per_seq = 1
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: llama_context: n_ctx_seq (4096) < n_ctx_train (32768) -- the full capacity of the model will not be utilized
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: llama_context:        CPU  output buffer size =     0.58 MiB
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: llama_kv_cache:        CPU KV buffer size =   144.00 MiB
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: llama_kv_cache: size =  144.00 MiB (  4096 cells,  36 layers,  1/1 seqs), K (f16):   72.00 MiB, V (f16):   72.00 MiB
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: llama_kv_cache: n_rot_k = 0, n_embd_head_k_all = 128
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: llama_kv_cache: n_rot_v = 0, n_embd_head_k_all = 128
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: sched_reserve: reserving ...
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: resolve_fused_ops: Flash Attention enabled
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: resolve_fused_ops: resolving fused DeepSeek V4 HC support:
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: resolve_fused_ops: fused DeepSeek V4 HC pre enabled
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: resolve_fused_ops: fused DeepSeek V4 HC comb enabled
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: resolve_fused_ops: fused DeepSeek V4 HC post enabled
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: sched_reserve:        CPU compute buffer size =    88.52 MiB
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: sched_reserve: graph: nodes = 1233, splits = 1, input objects = 4, input tensors = 9
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: sched_reserve: reserve took 3.71 ms, sched copies = 1
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: cmn          init: llama threadpool init, n_threads = 2
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: cmn  common_init_: warming up the model with an empty run - please wait ... (--no-warmup to disable)
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: srv    load_model: initializing, n_slots = 1, n_ctx_slot = 4096, kv_unified = 'false'
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: spec common_specu: no implementations specified for speculative decoding
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: slot   load_model: id  0 | task -1 | new slot, n_ctx = 4096
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: srv    load_model: prompt cache is enabled, size limit: 8192 MiB
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: srv    load_model: use `--cache-ram 0` to disable the prompt cache
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: srv    load_model: for more info see https://github.com/ggml-org/llama.cpp/pull/16391
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: srv    load_model: context checkpoints enabled, max = 32, min spacing = 8192
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: srv          init: idle slots will be saved to prompt cache upon starting a new task
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: srv          init: init: chat template, example_format: '<|im_start|>system
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: You are a helpful assistant<|im_end|>
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: <|im_start|>user
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: Hello<|im_end|>
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: <|im_start|>assistant
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: Hi there<|im_end|>
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: <|im_start|>user
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: How are you?<|im_end|>
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: <|im_start|>assistant
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: '
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: srv          init: init: chat template, thinking = 0
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: srv          init: preserve_reasoning kwarg: not supported by template
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: srv  server_run_i: model loaded
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: srv  server_on_li: listening on http://127.0.0.1:33729
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: srv  update_slots: all slots are idle
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:10:50.715Z level=INFO source=llama_server.go:1471 msg="llama-server started in 1.51 seconds"
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:10:50.715Z level=INFO source=images.go:431 msg="template selection" model=registry.ollama.ai/library/qwen2.5:3b selected=go_template renderer="" parser="" go_template="[completion tools]" chat_template="[tools completion]" harmony=null renderer_parser=null
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:10:50.715Z level=INFO source=sched.go:803 msg="loaded runners" count=1
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:10:50.715Z level=INFO source=llama_server.go:1404 msg="waiting for llama-server to start responding"
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:10:50.715Z level=INFO source=llama_server.go:1471 msg="llama-server started in 1.51 seconds"
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: srv  server_strea: conv_id= (empty=1)
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: slot       select: id  0 | task -1 |  - skipping, slot is empty
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: srv  update_promp: updating prompt cache
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: srv   find_better:  - looking for better prompt, base f_keep = -1.000, f_sim = 0.000
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: srv        update:  - cache state: 0 prompts, 0.000 MiB (limits: 8192.000 MiB, 4096 tokens, 8589934592 est)
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: srv  update_promp: prompt cache update took 0.01 ms
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]:         top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: slot   operator(): id  0 | task 0 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 38
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: slot   operator(): id  0 | task 0 | cached n_tokens = 0, memory_seq_rm [0, end)
+Dec 18 02:10:50 ip-10-0-143-114 ollama[6032]: slot init_sampler: id  0 | task 0 | init sampler, took 0.01 ms, tokens: text = 38, total = 38
+Dec 18 02:10:57 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 0 | prompt eval time =     660.08 ms /    38 tokens (   17.37 ms per token,    57.57 tokens per second)
+Dec 18 02:10:57 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 0 |        eval time =    6213.93 ms /    64 tokens (   98.63 ms per token,    10.14 tokens per second)
+Dec 18 02:10:57 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 0 |       total time =    6874.02 ms /   102 tokens
+Dec 18 02:10:57 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 0 |    graphs reused =         63
+Dec 18 02:10:57 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 0 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 18 02:10:57 ip-10-0-143-114 ollama[6032]: slot      release: id  0 | task 0 | stop processing: n_tokens = 101, truncated = 0
+Dec 18 02:10:57 ip-10-0-143-114 ollama[6032]: srv  update_slots: all slots are idle
+Dec 18 02:10:57 ip-10-0-143-114 ollama[6032]: [GIN] 2026/12/18 - 02:10:57 | 200 |    8.49s |       127.0.0.1 | POST     "/api/generate"
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:11:07.493Z level=INFO source=sched.go:318 msg="reloading model" reason="runner options changed" runner.name=registry.ollama.ai/library/qwen2.5:3b runner.pid=8304 runner.num_ctx=4096 runner.size="2.3 GiB" runner.vram="1.8 GiB" runner.parallel=1 runner.model=/usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:11:07.603Z level=INFO source=sched.go:1204 msg="disabling mmap for llama-server load by default" model=/usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6 reason=cpu
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:11:07.603Z level=INFO source=server.go:108 msg="using llama-server for model" model=/usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:11:07.603Z level=INFO source=llama_server.go:494 msg="starting llama-server" cmd="/usr/local/lib/ollama/llama-server --model /usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6 --port 46855 --host 127.0.0.1 --no-webui --offline -c 16384 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 1024 -ub 1024 --context-shift --keep 4"
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:11:07.603Z level=INFO source=sched.go:676 msg="system memory" total="15.3 GiB" free="12.9 GiB" free_swap="3.0 GiB"
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:11:07.603Z level=INFO source=llama_server.go:1151 msg="loading model via llama-server" model=/usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:11:07.603Z level=INFO source=llama_server.go:1404 msg="waiting for llama-server to start responding"
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:11:07.604Z level=INFO source=llama_server.go:1459 msg="waiting for llama-server to become available" status="llm server not responding"
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: srv  llama_server: initializing ...
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: load_backend: loaded CPU backend from /usr/local/lib/ollama/libggml-cpu-sapphirerapids.so
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: cmn  common_param: common_params_print_info: build 1 (467be7e23) with GNU 13.3.1 for Linux x86_64
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: cmn  common_param: common_params_print_info: verbosity = 4 (adjust with the `-lv N` CLI arg)
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: cmn  common_param: device_info:
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: cmn  common_param:   - CPU     : Intel(R) Xeon(R) 6975P-C (15701 MiB, 15701 MiB free)
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: cmn  common_param: system_info: n_threads = 2 (n_threads_batch = 2) / 4 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VBMI = 1 | AVX512_VNNI = 1 | AVX512_BF16 = 1 | AMX_INT8 = 1 | LLAMAFILE = 1 | REPACK = 1 |
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: srv  init_listene: The UI is disabled
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: srv  init_listene: Use --ui/--no-ui (or deprecated --webui/--no-webui) to enable/disable
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: srv          init: using 5 threads for HTTP server
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: srv    load_model: loading model '/usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6'
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: srv    load_model: local path '/usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6'
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: cmn  common_fit_a: fitting params to device memory ...
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: cmn  common_fit_a: (for bugs during this step try to reproduce them with -fit off, or provide --verbose logs if the bug only occurs with -fit on)
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: common_params_fit_impl: getting device memory data for initial parameters:
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: common_memory_breakdown_print: | memory breakdown [MiB] | total   free    self   model   context   compute    unaccounted |
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: common_memory_breakdown_print: |   - Host               |                 1021 =   244 +     576 +     201                |
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: common_memory_breakdown_print: |   - AMX                |                 1869 =  1869 +       0 +       0                |
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: common_params_fit_impl: projected to use 1021 MiB of host memory vs. 15701 MiB of total host memory
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: common_params_fit_impl: will leave 14680 >= 1024 MiB of system memory, no changes needed
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: common_fit_params: successfully fit params to free device memory
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: common_fit_params: fitting params to free memory took 0.14 seconds
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: llama_model_loader: loaded meta data with 35 key-value pairs and 434 tensors from /usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6 (version GGUF V3 (latest))
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   0:                       general.architecture str              = qwen2
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   1:                               general.type str              = model
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   2:                               general.name str              = Qwen2.5 3B Instruct
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   3:                           general.finetune str              = Instruct
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   4:                           general.basename str              = Qwen2.5
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   5:                         general.size_label str              = 3B
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   6:                            general.license str              = other
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   7:                       general.license.name str              = qwen-research
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   8:                       general.license.link str              = https://huggingface.co/Qwen/Qwen2.5-3...
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   9:                   general.base_model.count u32              = 1
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  10:                  general.base_model.0.name str              = Qwen2.5 3B
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  11:          general.base_model.0.organization str              = Qwen
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  12:              general.base_model.0.repo_url str              = https://huggingface.co/Qwen/Qwen2.5-3B
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  13:                               general.tags arr[str,2]       = ["chat", "text-generation"]
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  14:                          general.languages arr[str,1]       = ["en"]
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  15:                          qwen2.block_count u32              = 36
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  16:                       qwen2.context_length u32              = 32768
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  17:                     qwen2.embedding_length u32              = 2048
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  18:                  qwen2.feed_forward_length u32              = 11008
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  19:                 qwen2.attention.head_count u32              = 16
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  20:              qwen2.attention.head_count_kv u32              = 2
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  21:                       qwen2.rope.freq_base f32              = 1000000.000000
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  22:     qwen2.attention.layer_norm_rms_epsilon f32              = 0.000001
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  23:                          general.file_type u32              = 15
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  24:                       tokenizer.ggml.model str              = gpt2
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  25:                         tokenizer.ggml.pre str              = qwen2
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  26:                      tokenizer.ggml.tokens arr[str,151936]  = ["!", "\"", "#", "$", "%", "&", "'", ...
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  27:                  tokenizer.ggml.token_type arr[i32,151936]  = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, ...
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  28:                      tokenizer.ggml.merges arr[str,151387]  = ["Ġ Ġ", "ĠĠ ĠĠ", "i n", "Ġ t",...
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  29:                tokenizer.ggml.eos_token_id u32              = 151645
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  30:            tokenizer.ggml.padding_token_id u32              = 151643
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  31:                tokenizer.ggml.bos_token_id u32              = 151643
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  32:               tokenizer.ggml.add_bos_token bool             = false
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  33:                    tokenizer.chat_template str              = {%- if tools %}\n    {{- '<|im_start|>...
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  34:               general.quantization_version u32              = 2
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: llama_model_loader: - type  f32:  181 tensors
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: llama_model_loader: - type q4_K:  216 tensors
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: llama_model_loader: - type q6_K:   37 tensors
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: file format = GGUF V3 (latest)
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: file type   = Q4_K - Medium
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: file size   = 1.79 GiB (4.99 BPW)
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: load: 0 unused tokens
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: load: printing all EOG tokens:
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: load:   - 128247 ('</s>')
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: load:   - 151643 ('<|endoftext|>')
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: load:   - 151645 ('<|im_end|>')
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: load:   - 151662 ('<|fim_pad|>')
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: load:   - 151663 ('<|repo_name|>')
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: load:   - 151664 ('<|file_sep|>')
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: load: special tokens cache size = 23
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: load: token to piece cache size = 0.9310 MB
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: arch                  = qwen2
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: vocab_only            = 0
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: no_alloc              = 0
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: n_ctx_train           = 32768
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: n_embd_inp            = 2048
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: n_embd                = 2048
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: n_embd_out            = 2048
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: n_layer               = 36
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: n_layer_all           = 36
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: n_head                = 16
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: n_head_kv             = 2
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: n_rot                 = 128
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: n_swa                 = 0
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: is_swa_any            = 0
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: non_causal_type       = 0
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: n_embd_head_k         = 128
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: n_embd_head_v         = 128
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: n_gqa                 = 8
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: n_embd_k_gqa          = 256
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: n_embd_v_gqa          = 256
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: f_norm_eps            = 0.0e+00
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: f_norm_rms_eps        = 1.0e-06
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: f_clamp_kqv           = 0.0e+00
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: f_max_alibi_bias      = 0.0e+00
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: f_logit_scale         = 0.0e+00
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: f_attn_scale          = 0.0e+00
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: f_attn_value_scale    = 0.0000
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: n_ff                  = 11008
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: n_expert              = 0
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: n_expert_used         = 0
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: n_expert_groups       = 0
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: n_group_used          = 0
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: causal attn           = 1
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: pooling type          = -1
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: rope type             = 2
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: rope scaling          = linear
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: freq_base_train       = 1000000.0
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: freq_scale_train      = 1
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: n_ctx_orig_yarn       = 32768
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: rope_yarn_log_mul     = 0.0000
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: rope_finetuned        = unknown
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: model type            = 3B
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: model params          = 3.09 B
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: general.name          = Qwen2.5 3B Instruct
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: vocab type            = BPE
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: n_vocab               = 151936
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: n_merges              = 151387
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: BOS token             = 151643 '<|endoftext|>'
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: EOS token             = 151645 '<|im_end|>'
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: EOT token             = 151645 '<|im_end|>'
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: PAD token             = 151643 '<|endoftext|>'
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: LF token              = 198 'Ċ'
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: FIM PRE token         = 151659 '<|fim_prefix|>'
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: FIM SUF token         = 151661 '<|fim_suffix|>'
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: FIM MID token         = 151660 '<|fim_middle|>'
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: FIM PAD token         = 151662 '<|fim_pad|>'
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: FIM REP token         = 151663 '<|repo_name|>'
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: FIM SEP token         = 151664 '<|file_sep|>'
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: EOG token             = 128247 '</s>'
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: EOG token             = 151643 '<|endoftext|>'
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: EOG token             = 151645 '<|im_end|>'
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: EOG token             = 151662 '<|fim_pad|>'
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: EOG token             = 151663 '<|repo_name|>'
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: EOG token             = 151664 '<|file_sep|>'
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: print_info: max token length      = 256
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: load_tensors: loading model tensors, this can take a while... (load_mode = none)
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: load_tensors:          AMX model buffer size =  1869.05 MiB
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: load_tensors:          CPU model buffer size =   244.35 MiB
+Dec 18 02:11:07 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:11:07.856Z level=INFO source=llama_server.go:1459 msg="waiting for llama-server to become available" status="llm server loading model"
+Dec 18 02:11:08 ip-10-0-143-114 ollama[6032]: cmn  common_init_: added </s> logit bias = -inf
+Dec 18 02:11:08 ip-10-0-143-114 ollama[6032]: cmn  common_init_: added <|endoftext|> logit bias = -inf
+Dec 18 02:11:08 ip-10-0-143-114 ollama[6032]: cmn  common_init_: added <|im_end|> logit bias = -inf
+Dec 18 02:11:08 ip-10-0-143-114 ollama[6032]: cmn  common_init_: added <|fim_pad|> logit bias = -inf
+Dec 18 02:11:08 ip-10-0-143-114 ollama[6032]: cmn  common_init_: added <|repo_name|> logit bias = -inf
+Dec 18 02:11:08 ip-10-0-143-114 ollama[6032]: cmn  common_init_: added <|file_sep|> logit bias = -inf
+Dec 18 02:11:08 ip-10-0-143-114 ollama[6032]: llama_context: constructing llama_context
+Dec 18 02:11:08 ip-10-0-143-114 ollama[6032]: llama_context: n_seq_max             = 1
+Dec 18 02:11:08 ip-10-0-143-114 ollama[6032]: llama_context: n_ctx                 = 16384
+Dec 18 02:11:08 ip-10-0-143-114 ollama[6032]: llama_context: n_ctx_seq             = 16384
+Dec 18 02:11:08 ip-10-0-143-114 ollama[6032]: llama_context: n_batch               = 1024
+Dec 18 02:11:08 ip-10-0-143-114 ollama[6032]: llama_context: n_ubatch              = 1024
+Dec 18 02:11:08 ip-10-0-143-114 ollama[6032]: llama_context: causal_attn           = 1
+Dec 18 02:11:08 ip-10-0-143-114 ollama[6032]: llama_context: flash_attn            = auto
+Dec 18 02:11:08 ip-10-0-143-114 ollama[6032]: llama_context: kv_unified            = false
+Dec 18 02:11:08 ip-10-0-143-114 ollama[6032]: llama_context: freq_base             = 1000000.0
+Dec 18 02:11:08 ip-10-0-143-114 ollama[6032]: llama_context: freq_scale            = 1
+Dec 18 02:11:08 ip-10-0-143-114 ollama[6032]: llama_context: n_rs_seq              = 0
+Dec 18 02:11:08 ip-10-0-143-114 ollama[6032]: llama_context: rs_replay             = false
+Dec 18 02:11:08 ip-10-0-143-114 ollama[6032]: llama_context: n_outputs_max         = 1
+Dec 18 02:11:08 ip-10-0-143-114 ollama[6032]: llama_context: n_outputs_max_per_seq = 1
+Dec 18 02:11:08 ip-10-0-143-114 ollama[6032]: llama_context: n_ctx_seq (16384) < n_ctx_train (32768) -- the full capacity of the model will not be utilized
+Dec 18 02:11:08 ip-10-0-143-114 ollama[6032]: llama_context:        CPU  output buffer size =     0.58 MiB
+Dec 18 02:11:08 ip-10-0-143-114 ollama[6032]: llama_kv_cache:        CPU KV buffer size =   576.00 MiB
+Dec 18 02:11:08 ip-10-0-143-114 ollama[6032]: llama_kv_cache: size =  576.00 MiB ( 16384 cells,  36 layers,  1/1 seqs), K (f16):  288.00 MiB, V (f16):  288.00 MiB
+Dec 18 02:11:08 ip-10-0-143-114 ollama[6032]: llama_kv_cache: n_rot_k = 0, n_embd_head_k_all = 128
+Dec 18 02:11:08 ip-10-0-143-114 ollama[6032]: llama_kv_cache: n_rot_v = 0, n_embd_head_k_all = 128
+Dec 18 02:11:08 ip-10-0-143-114 ollama[6032]: sched_reserve: reserving ...
+Dec 18 02:11:08 ip-10-0-143-114 ollama[6032]: resolve_fused_ops: Flash Attention enabled
+Dec 18 02:11:08 ip-10-0-143-114 ollama[6032]: resolve_fused_ops: resolving fused DeepSeek V4 HC support:
+Dec 18 02:11:08 ip-10-0-143-114 ollama[6032]: resolve_fused_ops: fused DeepSeek V4 HC pre enabled
+Dec 18 02:11:08 ip-10-0-143-114 ollama[6032]: resolve_fused_ops: fused DeepSeek V4 HC comb enabled
+Dec 18 02:11:08 ip-10-0-143-114 ollama[6032]: resolve_fused_ops: fused DeepSeek V4 HC post enabled
+Dec 18 02:11:08 ip-10-0-143-114 ollama[6032]: sched_reserve:        CPU compute buffer size =   201.04 MiB
+Dec 18 02:11:08 ip-10-0-143-114 ollama[6032]: sched_reserve: graph: nodes = 1233, splits = 1, input objects = 4, input tensors = 9
+Dec 18 02:11:08 ip-10-0-143-114 ollama[6032]: sched_reserve: reserve took 3.66 ms, sched copies = 1
+Dec 18 02:11:08 ip-10-0-143-114 ollama[6032]: cmn          init: llama threadpool init, n_threads = 2
+Dec 18 02:11:08 ip-10-0-143-114 ollama[6032]: cmn  common_init_: warming up the model with an empty run - please wait ... (--no-warmup to disable)
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]: srv    load_model: initializing, n_slots = 1, n_ctx_slot = 16384, kv_unified = 'false'
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]: spec common_specu: no implementations specified for speculative decoding
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]: slot   load_model: id  0 | task -1 | new slot, n_ctx = 16384
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]: srv    load_model: prompt cache is enabled, size limit: 8192 MiB
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]: srv    load_model: use `--cache-ram 0` to disable the prompt cache
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]: srv    load_model: for more info see https://github.com/ggml-org/llama.cpp/pull/16391
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]: srv    load_model: context checkpoints enabled, max = 32, min spacing = 8192
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]: srv          init: idle slots will be saved to prompt cache upon starting a new task
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]: srv          init: init: chat template, example_format: '<|im_start|>system
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]: You are a helpful assistant<|im_end|>
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]: <|im_start|>user
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]: Hello<|im_end|>
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]: <|im_start|>assistant
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]: Hi there<|im_end|>
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]: <|im_start|>user
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]: How are you?<|im_end|>
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]: <|im_start|>assistant
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]: '
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]: srv          init: init: chat template, thinking = 0
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]: srv          init: preserve_reasoning kwarg: not supported by template
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]: srv  server_run_i: model loaded
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]: srv  server_on_li: listening on http://127.0.0.1:46855
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]: srv  update_slots: all slots are idle
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:11:09.363Z level=INFO source=llama_server.go:1471 msg="llama-server started in 1.76 seconds"
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:11:09.363Z level=INFO source=images.go:431 msg="template selection" model=registry.ollama.ai/library/qwen2.5:3b selected=go_template renderer="" parser="" go_template="[completion tools]" chat_template="[tools completion]" harmony=null renderer_parser=null
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:11:09.363Z level=INFO source=sched.go:803 msg="loaded runners" count=1
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:11:09.363Z level=INFO source=llama_server.go:1404 msg="waiting for llama-server to start responding"
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:11:09.363Z level=INFO source=llama_server.go:1471 msg="llama-server started in 1.76 seconds"
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]: srv  server_strea: conv_id= (empty=1)
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]: slot       select: id  0 | task -1 |  - skipping, slot is empty
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]: slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]: srv  update_promp: updating prompt cache
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]: srv   find_better:  - looking for better prompt, base f_keep = -1.000, f_sim = 0.000
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]: srv        update:  - cache state: 0 prompts, 0.000 MiB (limits: 8192.000 MiB, 16384 tokens, 8589934592 est)
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]: srv  update_promp: prompt cache update took 0.01 ms
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]:         top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]: slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]: slot   operator(): id  0 | task 0 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 3056
+Dec 18 02:11:09 ip-10-0-143-114 ollama[6032]: slot   operator(): id  0 | task 0 | cached n_tokens = 0, memory_seq_rm [0, end)
+Dec 18 02:11:20 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =   1024, progress = 0.34, t =  11.43 s / 89.62 tokens per second
+Dec 18 02:11:20 ip-10-0-143-114 ollama[6032]: slot   operator(): id  0 | task 0 | cached n_tokens = 1024, memory_seq_rm [1024, end)
+Dec 18 02:11:34 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =   2048, progress = 0.67, t =  25.17 s / 81.37 tokens per second
+Dec 18 02:11:34 ip-10-0-143-114 ollama[6032]: slot   operator(): id  0 | task 0 | cached n_tokens = 2048, memory_seq_rm [2048, end)
+Dec 18 02:11:34 ip-10-0-143-114 ollama[6032]: slot init_sampler: id  0 | task 0 | init sampler, took 0.40 ms, tokens: text = 3056, total = 3056
+Dec 18 02:12:02 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 0 | n_gen =    100, tg =   8.05 t/s, tg_3s =   8.13 t/s
+Dec 18 02:12:04 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 0 | prompt eval time =   41258.08 ms /  3056 tokens (   13.50 ms per token,    74.07 tokens per second)
+Dec 18 02:12:04 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 0 |        eval time =   14180.48 ms /   115 tokens (  124.39 ms per token,     8.04 tokens per second)
+Dec 18 02:12:04 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 0 |       total time =   55438.56 ms /  3171 tokens
+Dec 18 02:12:04 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 0 |    graphs reused =        113
+Dec 18 02:12:04 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 0 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 18 02:12:04 ip-10-0-143-114 ollama[6032]: slot      release: id  0 | task 0 | stop processing: n_tokens = 3170, truncated = 0
+Dec 18 02:12:04 ip-10-0-143-114 ollama[6032]: srv  update_slots: all slots are idle
+Dec 18 02:12:04 ip-10-0-143-114 ollama[6032]: [GIN] 2026/12/18 - 02:12:04 | 200 |   57.31s |       127.0.0.1 | POST     "/api/chat"
+Dec 18 02:12:05 ip-10-0-143-114 ollama[6032]: srv  server_strea: conv_id= (empty=1)
+Dec 18 02:12:05 ip-10-0-143-114 ollama[6032]: slot       select: id  0 | task -1 |  - checking sim = 0.901 (3069/3405) > 0.100
+Dec 18 02:12:05 ip-10-0-143-114 ollama[6032]: slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.901 (> 0.100 thold), f_keep = 0.968
+Dec 18 02:12:05 ip-10-0-143-114 ollama[6032]: srv   find_better:  - looking for better prompt, base f_keep = 0.968, f_sim = 0.901
+Dec 18 02:12:05 ip-10-0-143-114 ollama[6032]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 18 02:12:05 ip-10-0-143-114 ollama[6032]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 18 02:12:05 ip-10-0-143-114 ollama[6032]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 18 02:12:05 ip-10-0-143-114 ollama[6032]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 18 02:12:05 ip-10-0-143-114 ollama[6032]:         top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+Dec 18 02:12:05 ip-10-0-143-114 ollama[6032]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 18 02:12:05 ip-10-0-143-114 ollama[6032]: slot launch_slot_: id  0 | task 118 | processing task, is_child = 0
+Dec 18 02:12:05 ip-10-0-143-114 ollama[6032]: slot   operator(): id  0 | task 118 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 3405
+Dec 18 02:12:05 ip-10-0-143-114 ollama[6032]: slot   operator(): id  0 | task 118 | cached n_tokens = 3069, memory_seq_rm [3069, end)
+Dec 18 02:12:05 ip-10-0-143-114 ollama[6032]: slot init_sampler: id  0 | task 118 | init sampler, took 0.46 ms, tokens: text = 3405, total = 3405
+Dec 18 02:12:24 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 118 | n_gen =    100, tg =   7.71 t/s, tg_3s =   7.79 t/s
+Dec 18 02:12:25 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 118 | prompt eval time =    6395.37 ms /   336 tokens (   19.03 ms per token,    52.54 tokens per second)
+Dec 18 02:12:25 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 118 |        eval time =   13229.64 ms /   103 tokens (  129.70 ms per token,     7.71 tokens per second)
+Dec 18 02:12:25 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 118 |       total time =   19625.00 ms /   439 tokens
+Dec 18 02:12:25 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 118 |    graphs reused =        214
+Dec 18 02:12:25 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 118 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 18 02:12:25 ip-10-0-143-114 ollama[6032]: slot      release: id  0 | task 118 | stop processing: n_tokens = 3507, truncated = 0
+Dec 18 02:12:25 ip-10-0-143-114 ollama[6032]: srv  update_slots: all slots are idle
+Dec 18 02:12:25 ip-10-0-143-114 ollama[6032]: [GIN] 2026/12/18 - 02:12:25 | 200 |   19.63s |       127.0.0.1 | POST     "/api/chat"
+Dec 18 02:12:25 ip-10-0-143-114 ollama[6032]: [GIN] 2026/12/18 - 02:12:25 | 200 |  23.27µs |       127.0.0.1 | HEAD     "/"
+Dec 18 02:12:26 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:12:26.818Z level=INFO source=download.go:182 msg="downloading 85e4a5b7b8ef in 16 156 MB part(s)"
+Dec 18 02:12:30 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:12:30.041Z level=INFO source=download.go:182 msg="downloading eade0a07cac7 in 1 1.4 KB part(s)"
+Dec 18 02:12:30 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:12:30.606Z level=INFO source=download.go:182 msg="downloading d18a5cc71b84 in 1 11 KB part(s)"
+Dec 18 02:12:31 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:12:31.007Z level=INFO source=download.go:182 msg="downloading 0914c7781e00 in 1 119 B part(s)"
+Dec 18 02:12:32 ip-10-0-143-114 ollama[6032]: [GIN] 2026/12/18 - 02:12:32 | 200 |    6.98s |       127.0.0.1 | POST     "/api/pull"
+Dec 18 02:12:32 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:12:32.952Z level=INFO source=sched.go:1204 msg="disabling mmap for llama-server load by default" model=/usr/share/ollama/.ollama/models/blobs/sha256-85e4a5b7b8ef0e48af0e8658f5aaab9c2324c76c1641493f4d1e25fce54b18b9 reason=cpu
+Dec 18 02:12:32 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:12:32.952Z level=INFO source=server.go:108 msg="using llama-server for model" model=/usr/share/ollama/.ollama/models/blobs/sha256-85e4a5b7b8ef0e48af0e8658f5aaab9c2324c76c1641493f4d1e25fce54b18b9
+Dec 18 02:12:32 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:12:32.952Z level=INFO source=llama_server.go:494 msg="starting llama-server" cmd="/usr/local/lib/ollama/llama-server --model /usr/share/ollama/.ollama/models/blobs/sha256-85e4a5b7b8ef0e48af0e8658f5aaab9c2324c76c1641493f4d1e25fce54b18b9 --port 46749 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4"
+Dec 18 02:12:32 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:12:32.952Z level=INFO source=sched.go:676 msg="system memory" total="15.3 GiB" free="11.2 GiB" free_swap="3.0 GiB"
+Dec 18 02:12:32 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:12:32.952Z level=INFO source=llama_server.go:1151 msg="loading model via llama-server" model=/usr/share/ollama/.ollama/models/blobs/sha256-85e4a5b7b8ef0e48af0e8658f5aaab9c2324c76c1641493f4d1e25fce54b18b9
+Dec 18 02:12:32 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:12:32.952Z level=INFO source=llama_server.go:1404 msg="waiting for llama-server to start responding"
+Dec 18 02:12:32 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:12:32.952Z level=INFO source=llama_server.go:1459 msg="waiting for llama-server to become available" status="llm server not responding"
+Dec 18 02:12:32 ip-10-0-143-114 ollama[6032]: srv  llama_server: initializing ...
+Dec 18 02:12:32 ip-10-0-143-114 ollama[6032]: load_backend: loaded CPU backend from /usr/local/lib/ollama/libggml-cpu-sapphirerapids.so
+Dec 18 02:12:32 ip-10-0-143-114 ollama[6032]: cmn  common_param: common_params_print_info: build 1 (467be7e23) with GNU 13.3.1 for Linux x86_64
+Dec 18 02:12:32 ip-10-0-143-114 ollama[6032]: cmn  common_param: common_params_print_info: verbosity = 4 (adjust with the `-lv N` CLI arg)
+Dec 18 02:12:32 ip-10-0-143-114 ollama[6032]: cmn  common_param: device_info:
+Dec 18 02:12:32 ip-10-0-143-114 ollama[6032]: cmn  common_param:   - CPU     : Intel(R) Xeon(R) 6975P-C (15701 MiB, 15701 MiB free)
+Dec 18 02:12:32 ip-10-0-143-114 ollama[6032]: cmn  common_param: system_info: n_threads = 2 (n_threads_batch = 2) / 4 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VBMI = 1 | AVX512_VNNI = 1 | AVX512_BF16 = 1 | AMX_INT8 = 1 | LLAMAFILE = 1 | REPACK = 1 |
+Dec 18 02:12:32 ip-10-0-143-114 ollama[6032]: srv  init_listene: The UI is disabled
+Dec 18 02:12:32 ip-10-0-143-114 ollama[6032]: srv  init_listene: Use --ui/--no-ui (or deprecated --webui/--no-webui) to enable/disable
+Dec 18 02:12:32 ip-10-0-143-114 ollama[6032]: srv          init: using 5 threads for HTTP server
+Dec 18 02:12:32 ip-10-0-143-114 ollama[6032]: srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+Dec 18 02:12:32 ip-10-0-143-114 ollama[6032]: srv    load_model: loading model '/usr/share/ollama/.ollama/models/blobs/sha256-85e4a5b7b8ef0e48af0e8658f5aaab9c2324c76c1641493f4d1e25fce54b18b9'
+Dec 18 02:12:32 ip-10-0-143-114 ollama[6032]: srv    load_model: local path '/usr/share/ollama/.ollama/models/blobs/sha256-85e4a5b7b8ef0e48af0e8658f5aaab9c2324c76c1641493f4d1e25fce54b18b9'
+Dec 18 02:12:32 ip-10-0-143-114 ollama[6032]: cmn  common_fit_a: fitting params to device memory ...
+Dec 18 02:12:32 ip-10-0-143-114 ollama[6032]: cmn  common_fit_a: (for bugs during this step try to reproduce them with -fit off, or provide --verbose logs if the bug only occurs with -fit on)
+Dec 18 02:12:32 ip-10-0-143-114 ollama[6032]: common_params_fit_impl: getting device memory data for initial parameters:
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: common_memory_breakdown_print: | memory breakdown [MiB] | total   free    self   model   context   compute    unaccounted |
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: common_memory_breakdown_print: |   - Host               |                  967 =   305 +     576 +      86                |
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: common_memory_breakdown_print: |   - AMX                |                 2421 =  2421 +       0 +       0                |
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: common_params_fit_impl: projected to use 967 MiB of host memory vs. 15701 MiB of total host memory
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: common_params_fit_impl: will leave 14734 >= 1024 MiB of system memory, no changes needed
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: common_fit_params: successfully fit params to free device memory
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: common_fit_params: fitting params to free memory took 0.15 seconds
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: llama_model_loader: loaded meta data with 33 key-value pairs and 398 tensors from /usr/share/ollama/.ollama/models/blobs/sha256-85e4a5b7b8ef0e48af0e8658f5aaab9c2324c76c1641493f4d1e25fce54b18b9 (version GGUF V3 (latest))
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   0:                       general.architecture str              = qwen3
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   1:                           general.basename str              = Qwen3
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   2:                          general.file_type u32              = 15
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   3:                           general.finetune str              = Instruct
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   4:                            general.license str              = apache-2.0
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   5:                       general.license.link str              = https://huggingface.co/Qwen/Qwen3-4B-...
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   6:                               general.name str              = Qwen3 4B Instruct 2507
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   7:                    general.parameter_count u64              = 4022468096
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   8:               general.quantization_version u32              = 2
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   9:                         general.size_label str              = 4B
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  10:                               general.tags arr[str,1]       = ["text-generation"]
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  11:                               general.type str              = model
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  12:                            general.version str              = 2507
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  13:                 qwen3.attention.head_count u32              = 32
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  14:              qwen3.attention.head_count_kv u32              = 8
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  15:                 qwen3.attention.key_length u32              = 128
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  16:     qwen3.attention.layer_norm_rms_epsilon f32              = 0.000001
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  17:               qwen3.attention.value_length u32              = 128
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  18:                          qwen3.block_count u32              = 36
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  19:                       qwen3.context_length u32              = 262144
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  20:                     qwen3.embedding_length u32              = 2560
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  21:                  qwen3.feed_forward_length u32              = 9728
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  22:                       qwen3.rope.freq_base f32              = 5000000.000000
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  23:                    tokenizer.chat_template str              = {%- if tools %}\n    {{- '<|im_start|>...
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  24:               tokenizer.ggml.add_bos_token bool             = false
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  25:                tokenizer.ggml.bos_token_id u32              = 151643
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  26:                tokenizer.ggml.eos_token_id u32              = 151645
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  27:                      tokenizer.ggml.merges arr[str,151387]  = ["Ġ Ġ", "ĠĠ ĠĠ", "i n", "Ġ t",...
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  28:                       tokenizer.ggml.model str              = gpt2
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  29:            tokenizer.ggml.padding_token_id u32              = 151643
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  30:                         tokenizer.ggml.pre str              = qwen2
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  31:                  tokenizer.ggml.token_type arr[i32,151936]  = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, ...
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  32:                      tokenizer.ggml.tokens arr[str,151936]  = ["!", "\"", "#", "$", "%", "&", "'", ...
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: llama_model_loader: - type  f32:  145 tensors
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: llama_model_loader: - type q4_K:  216 tensors
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: llama_model_loader: - type q6_K:   37 tensors
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: file format = GGUF V3 (latest)
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: file type   = Q4_K - Medium
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: file size   = 2.32 GiB (4.95 BPW)
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: load: 0 unused tokens
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: load: printing all EOG tokens:
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: load:   - 128247 ('</s>')
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: load:   - 151643 ('<|endoftext|>')
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: load:   - 151645 ('<|im_end|>')
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: load:   - 151662 ('<|fim_pad|>')
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: load:   - 151663 ('<|repo_name|>')
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: load:   - 151664 ('<|file_sep|>')
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: load: special tokens cache size = 27
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:12:33.203Z level=INFO source=llama_server.go:1459 msg="waiting for llama-server to become available" status="llm server loading model"
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: load: token to piece cache size = 0.9311 MB
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: arch                  = qwen3
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: vocab_only            = 0
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: no_alloc              = 0
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: n_ctx_train           = 262144
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: n_embd_inp            = 2560
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: n_embd                = 2560
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: n_embd_out            = 2560
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: n_layer               = 36
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: n_layer_all           = 36
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: n_head                = 32
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: n_head_kv             = 8
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: n_rot                 = 128
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: n_swa                 = 0
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: is_swa_any            = 0
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: non_causal_type       = 0
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: n_embd_head_k         = 128
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: n_embd_head_v         = 128
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: n_gqa                 = 4
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: n_embd_k_gqa          = 1024
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: n_embd_v_gqa          = 1024
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: f_norm_eps            = 0.0e+00
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: f_norm_rms_eps        = 1.0e-06
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: f_clamp_kqv           = 0.0e+00
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: f_max_alibi_bias      = 0.0e+00
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: f_logit_scale         = 0.0e+00
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: f_attn_scale          = 0.0e+00
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: f_attn_value_scale    = 0.0000
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: n_ff                  = 9728
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: n_expert              = 0
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: n_expert_used         = 0
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: n_expert_groups       = 0
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: n_group_used          = 0
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: causal attn           = 1
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: pooling type          = -1
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: rope type             = 2
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: rope scaling          = linear
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: freq_base_train       = 5000000.0
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: freq_scale_train      = 1
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: n_ctx_orig_yarn       = 262144
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: rope_yarn_log_mul     = 0.0000
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: rope_finetuned        = unknown
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: model type            = 4B
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: model params          = 4.02 B
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: general.name          = Qwen3 4B Instruct 2507
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: vocab type            = BPE
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: n_vocab               = 151936
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: n_merges              = 151387
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: BOS token             = 151643 '<|endoftext|>'
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: EOS token             = 151645 '<|im_end|>'
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: EOT token             = 151645 '<|im_end|>'
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: PAD token             = 151643 '<|endoftext|>'
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: LF token              = 198 'Ċ'
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: FIM PRE token         = 151659 '<|fim_prefix|>'
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: FIM SUF token         = 151661 '<|fim_suffix|>'
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: FIM MID token         = 151660 '<|fim_middle|>'
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: FIM PAD token         = 151662 '<|fim_pad|>'
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: FIM REP token         = 151663 '<|repo_name|>'
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: FIM SEP token         = 151664 '<|file_sep|>'
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: EOG token             = 128247 '</s>'
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: EOG token             = 151643 '<|endoftext|>'
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: EOG token             = 151645 '<|im_end|>'
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: EOG token             = 151662 '<|fim_pad|>'
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: EOG token             = 151663 '<|repo_name|>'
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: EOG token             = 151664 '<|file_sep|>'
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: print_info: max token length      = 256
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: load_tensors: loading model tensors, this can take a while... (load_mode = none)
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: load_tensors:          AMX model buffer size =  2421.92 MiB
+Dec 18 02:12:33 ip-10-0-143-114 ollama[6032]: load_tensors:          CPU model buffer size =   305.03 MiB
+Dec 18 02:12:34 ip-10-0-143-114 ollama[6032]: cmn  common_init_: added </s> logit bias = -inf
+Dec 18 02:12:34 ip-10-0-143-114 ollama[6032]: cmn  common_init_: added <|endoftext|> logit bias = -inf
+Dec 18 02:12:34 ip-10-0-143-114 ollama[6032]: cmn  common_init_: added <|im_end|> logit bias = -inf
+Dec 18 02:12:34 ip-10-0-143-114 ollama[6032]: cmn  common_init_: added <|fim_pad|> logit bias = -inf
+Dec 18 02:12:34 ip-10-0-143-114 ollama[6032]: cmn  common_init_: added <|repo_name|> logit bias = -inf
+Dec 18 02:12:34 ip-10-0-143-114 ollama[6032]: cmn  common_init_: added <|file_sep|> logit bias = -inf
+Dec 18 02:12:34 ip-10-0-143-114 ollama[6032]: llama_context: constructing llama_context
+Dec 18 02:12:34 ip-10-0-143-114 ollama[6032]: llama_context: n_seq_max             = 1
+Dec 18 02:12:34 ip-10-0-143-114 ollama[6032]: llama_context: n_ctx                 = 4096
+Dec 18 02:12:34 ip-10-0-143-114 ollama[6032]: llama_context: n_ctx_seq             = 4096
+Dec 18 02:12:34 ip-10-0-143-114 ollama[6032]: llama_context: n_batch               = 512
+Dec 18 02:12:34 ip-10-0-143-114 ollama[6032]: llama_context: n_ubatch              = 512
+Dec 18 02:12:34 ip-10-0-143-114 ollama[6032]: llama_context: causal_attn           = 1
+Dec 18 02:12:34 ip-10-0-143-114 ollama[6032]: llama_context: flash_attn            = auto
+Dec 18 02:12:34 ip-10-0-143-114 ollama[6032]: llama_context: kv_unified            = false
+Dec 18 02:12:34 ip-10-0-143-114 ollama[6032]: llama_context: freq_base             = 5000000.0
+Dec 18 02:12:34 ip-10-0-143-114 ollama[6032]: llama_context: freq_scale            = 1
+Dec 18 02:12:34 ip-10-0-143-114 ollama[6032]: llama_context: n_rs_seq              = 0
+Dec 18 02:12:34 ip-10-0-143-114 ollama[6032]: llama_context: rs_replay             = false
+Dec 18 02:12:34 ip-10-0-143-114 ollama[6032]: llama_context: n_outputs_max         = 1
+Dec 18 02:12:34 ip-10-0-143-114 ollama[6032]: llama_context: n_outputs_max_per_seq = 1
+Dec 18 02:12:34 ip-10-0-143-114 ollama[6032]: llama_context: n_ctx_seq (4096) < n_ctx_train (262144) -- the full capacity of the model will not be utilized
+Dec 18 02:12:34 ip-10-0-143-114 ollama[6032]: llama_context:        CPU  output buffer size =     0.58 MiB
+Dec 18 02:12:34 ip-10-0-143-114 ollama[6032]: llama_kv_cache:        CPU KV buffer size =   576.00 MiB
+Dec 18 02:12:34 ip-10-0-143-114 ollama[6032]: llama_kv_cache: size =  576.00 MiB (  4096 cells,  36 layers,  1/1 seqs), K (f16):  288.00 MiB, V (f16):  288.00 MiB
+Dec 18 02:12:34 ip-10-0-143-114 ollama[6032]: llama_kv_cache: n_rot_k = 0, n_embd_head_k_all = 128
+Dec 18 02:12:34 ip-10-0-143-114 ollama[6032]: llama_kv_cache: n_rot_v = 0, n_embd_head_k_all = 128
+Dec 18 02:12:34 ip-10-0-143-114 ollama[6032]: sched_reserve: reserving ...
+Dec 18 02:12:34 ip-10-0-143-114 ollama[6032]: resolve_fused_ops: Flash Attention enabled
+Dec 18 02:12:34 ip-10-0-143-114 ollama[6032]: resolve_fused_ops: resolving fused DeepSeek V4 HC support:
+Dec 18 02:12:34 ip-10-0-143-114 ollama[6032]: resolve_fused_ops: fused DeepSeek V4 HC pre enabled
+Dec 18 02:12:34 ip-10-0-143-114 ollama[6032]: resolve_fused_ops: fused DeepSeek V4 HC comb enabled
+Dec 18 02:12:34 ip-10-0-143-114 ollama[6032]: resolve_fused_ops: fused DeepSeek V4 HC post enabled
+Dec 18 02:12:34 ip-10-0-143-114 ollama[6032]: sched_reserve:        CPU compute buffer size =    86.02 MiB
+Dec 18 02:12:34 ip-10-0-143-114 ollama[6032]: sched_reserve: graph: nodes = 1269, splits = 1, input objects = 4, input tensors = 9
+Dec 18 02:12:34 ip-10-0-143-114 ollama[6032]: sched_reserve: reserve took 3.80 ms, sched copies = 1
+Dec 18 02:12:34 ip-10-0-143-114 ollama[6032]: cmn          init: llama threadpool init, n_threads = 2
+Dec 18 02:12:34 ip-10-0-143-114 ollama[6032]: cmn  common_init_: warming up the model with an empty run - please wait ... (--no-warmup to disable)
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]: srv    load_model: initializing, n_slots = 1, n_ctx_slot = 4096, kv_unified = 'false'
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]: spec common_specu: no implementations specified for speculative decoding
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]: slot   load_model: id  0 | task -1 | new slot, n_ctx = 4096
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]: srv    load_model: prompt cache is enabled, size limit: 8192 MiB
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]: srv    load_model: use `--cache-ram 0` to disable the prompt cache
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]: srv    load_model: for more info see https://github.com/ggml-org/llama.cpp/pull/16391
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]: srv    load_model: context checkpoints enabled, max = 32, min spacing = 8192
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]: srv          init: idle slots will be saved to prompt cache upon starting a new task
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]: srv          init: init: chat template, example_format: '<|im_start|>system
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]: You are a helpful assistant<|im_end|>
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]: <|im_start|>user
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]: Hello<|im_end|>
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]: <|im_start|>assistant
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]: Hi there<|im_end|>
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]: <|im_start|>user
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]: How are you?<|im_end|>
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]: <|im_start|>assistant
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]: '
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]: srv          init: init: chat template, thinking = 1
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]: srv          init: preserve_reasoning kwarg: not supported by template
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]: srv  server_run_i: model loaded
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]: srv  server_on_li: listening on http://127.0.0.1:46749
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]: srv  update_slots: all slots are idle
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:12:35.214Z level=INFO source=llama_server.go:1471 msg="llama-server started in 2.26 seconds"
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:12:35.215Z level=INFO source=images.go:431 msg="template selection" model=registry.ollama.ai/library/qwen3:4b-instruct selected=gguf_chat_template renderer="" parser="" go_template="[completion tools]" chat_template="[tools thinking completion]" harmony=null renderer_parser=null
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:12:35.215Z level=INFO source=sched.go:803 msg="loaded runners" count=2
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:12:35.215Z level=INFO source=llama_server.go:1404 msg="waiting for llama-server to start responding"
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:12:35.215Z level=INFO source=llama_server.go:1471 msg="llama-server started in 2.26 seconds"
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]: srv  server_strea: conv_id= (empty=1)
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]: slot       select: id  0 | task -1 |  - skipping, slot is empty
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]: slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]: srv  update_promp: updating prompt cache
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]: srv   find_better:  - looking for better prompt, base f_keep = -1.000, f_sim = 0.000
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]: srv        update:  - cache state: 0 prompts, 0.000 MiB (limits: 8192.000 MiB, 4096 tokens, 8589934592 est)
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]: srv  update_promp: prompt cache update took 0.01 ms
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]:         top_k = 20, top_p = 0.800, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.700
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]: slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]: slot   operator(): id  0 | task 0 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 17
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]: slot   operator(): id  0 | task 0 | cached n_tokens = 0, memory_seq_rm [0, end)
+Dec 18 02:12:35 ip-10-0-143-114 ollama[6032]: slot init_sampler: id  0 | task 0 | init sampler, took 0.01 ms, tokens: text = 17, total = 17
+Dec 18 02:12:43 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 0 | prompt eval time =     378.16 ms /    17 tokens (   22.24 ms per token,    44.95 tokens per second)
+Dec 18 02:12:43 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 0 |        eval time =    7911.79 ms /    64 tokens (  125.58 ms per token,     7.96 tokens per second)
+Dec 18 02:12:43 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 0 |       total time =    8289.95 ms /    81 tokens
+Dec 18 02:12:43 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 0 |    graphs reused =         63
+Dec 18 02:12:43 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 0 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 18 02:12:43 ip-10-0-143-114 ollama[6032]: slot      release: id  0 | task 0 | stop processing: n_tokens = 80, truncated = 0
+Dec 18 02:12:43 ip-10-0-143-114 ollama[6032]: srv  update_slots: all slots are idle
+Dec 18 02:12:43 ip-10-0-143-114 ollama[6032]: [GIN] 2026/12/18 - 02:12:43 | 200 |   10.63s |       127.0.0.1 | POST     "/api/generate"
+Dec 18 02:12:52 ip-10-0-143-114 ollama[6032]: [GIN] 2026/12/18 - 02:12:52 | 200 |   2.75ms |       127.0.0.1 | GET      "/api/tags"
+Dec 18 02:12:52 ip-10-0-143-114 ollama[6032]: [GIN] 2026/12/18 - 02:12:52 | 200 |  43.17ms |       127.0.0.1 | POST     "/api/show"
+Dec 18 02:12:52 ip-10-0-143-114 ollama[6032]: [GIN] 2026/12/18 - 02:12:52 | 200 |  43.66ms |       127.0.0.1 | POST     "/api/show"
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:12:53.571Z level=INFO source=sched.go:318 msg="reloading model" reason="runner options changed" runner.name=registry.ollama.ai/library/qwen3:4b-instruct runner.pid=11176 runner.num_ctx=4096 runner.size="3.3 GiB" runner.vram="2.4 GiB" runner.parallel=1 runner.model=/usr/share/ollama/.ollama/models/blobs/sha256-85e4a5b7b8ef0e48af0e8658f5aaab9c2324c76c1641493f4d1e25fce54b18b9
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:12:53.698Z level=INFO source=sched.go:1204 msg="disabling mmap for llama-server load by default" model=/usr/share/ollama/.ollama/models/blobs/sha256-85e4a5b7b8ef0e48af0e8658f5aaab9c2324c76c1641493f4d1e25fce54b18b9 reason=cpu
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:12:53.698Z level=INFO source=server.go:108 msg="using llama-server for model" model=/usr/share/ollama/.ollama/models/blobs/sha256-85e4a5b7b8ef0e48af0e8658f5aaab9c2324c76c1641493f4d1e25fce54b18b9
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:12:53.698Z level=INFO source=llama_server.go:494 msg="starting llama-server" cmd="/usr/local/lib/ollama/llama-server --model /usr/share/ollama/.ollama/models/blobs/sha256-85e4a5b7b8ef0e48af0e8658f5aaab9c2324c76c1641493f4d1e25fce54b18b9 --port 39653 --host 127.0.0.1 --no-webui --offline -c 32768 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 1024 -ub 1024 --context-shift --keep 4"
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:12:53.699Z level=INFO source=sched.go:676 msg="system memory" total="15.3 GiB" free="10.2 GiB" free_swap="3.0 GiB"
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:12:53.699Z level=INFO source=llama_server.go:1151 msg="loading model via llama-server" model=/usr/share/ollama/.ollama/models/blobs/sha256-85e4a5b7b8ef0e48af0e8658f5aaab9c2324c76c1641493f4d1e25fce54b18b9
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:12:53.699Z level=INFO source=llama_server.go:1404 msg="waiting for llama-server to start responding"
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:12:53.699Z level=INFO source=llama_server.go:1459 msg="waiting for llama-server to become available" status="llm server not responding"
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: srv  llama_server: initializing ...
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: load_backend: loaded CPU backend from /usr/local/lib/ollama/libggml-cpu-sapphirerapids.so
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: cmn  common_param: common_params_print_info: build 1 (467be7e23) with GNU 13.3.1 for Linux x86_64
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: cmn  common_param: common_params_print_info: verbosity = 4 (adjust with the `-lv N` CLI arg)
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: cmn  common_param: device_info:
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: cmn  common_param:   - CPU     : Intel(R) Xeon(R) 6975P-C (15701 MiB, 15701 MiB free)
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: cmn  common_param: system_info: n_threads = 2 (n_threads_batch = 2) / 4 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VBMI = 1 | AVX512_VNNI = 1 | AVX512_BF16 = 1 | AMX_INT8 = 1 | LLAMAFILE = 1 | REPACK = 1 |
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: srv  init_listene: The UI is disabled
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: srv  init_listene: Use --ui/--no-ui (or deprecated --webui/--no-webui) to enable/disable
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: srv          init: using 5 threads for HTTP server
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: srv    load_model: loading model '/usr/share/ollama/.ollama/models/blobs/sha256-85e4a5b7b8ef0e48af0e8658f5aaab9c2324c76c1641493f4d1e25fce54b18b9'
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: srv    load_model: local path '/usr/share/ollama/.ollama/models/blobs/sha256-85e4a5b7b8ef0e48af0e8658f5aaab9c2324c76c1641493f4d1e25fce54b18b9'
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: cmn  common_fit_a: fitting params to device memory ...
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: cmn  common_fit_a: (for bugs during this step try to reproduce them with -fit off, or provide --verbose logs if the bug only occurs with -fit on)
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: common_params_fit_impl: getting device memory data for initial parameters:
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: common_memory_breakdown_print: | memory breakdown [MiB] | total   free    self   model   context   compute    unaccounted |
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: common_memory_breakdown_print: |   - Host               |                 5141 =   305 +    4608 +     228                |
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: common_memory_breakdown_print: |   - AMX                |                 2421 =  2421 +       0 +       0                |
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: common_params_fit_impl: projected to use 5141 MiB of host memory vs. 15701 MiB of total host memory
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: common_params_fit_impl: will leave 10560 >= 1024 MiB of system memory, no changes needed
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: common_fit_params: successfully fit params to free device memory
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: common_fit_params: fitting params to free memory took 0.14 seconds
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: llama_model_loader: loaded meta data with 33 key-value pairs and 398 tensors from /usr/share/ollama/.ollama/models/blobs/sha256-85e4a5b7b8ef0e48af0e8658f5aaab9c2324c76c1641493f4d1e25fce54b18b9 (version GGUF V3 (latest))
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   0:                       general.architecture str              = qwen3
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   1:                           general.basename str              = Qwen3
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   2:                          general.file_type u32              = 15
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   3:                           general.finetune str              = Instruct
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   4:                            general.license str              = apache-2.0
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   5:                       general.license.link str              = https://huggingface.co/Qwen/Qwen3-4B-...
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   6:                               general.name str              = Qwen3 4B Instruct 2507
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   7:                    general.parameter_count u64              = 4022468096
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   8:               general.quantization_version u32              = 2
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv   9:                         general.size_label str              = 4B
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  10:                               general.tags arr[str,1]       = ["text-generation"]
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  11:                               general.type str              = model
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  12:                            general.version str              = 2507
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  13:                 qwen3.attention.head_count u32              = 32
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  14:              qwen3.attention.head_count_kv u32              = 8
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  15:                 qwen3.attention.key_length u32              = 128
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  16:     qwen3.attention.layer_norm_rms_epsilon f32              = 0.000001
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  17:               qwen3.attention.value_length u32              = 128
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  18:                          qwen3.block_count u32              = 36
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  19:                       qwen3.context_length u32              = 262144
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  20:                     qwen3.embedding_length u32              = 2560
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  21:                  qwen3.feed_forward_length u32              = 9728
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  22:                       qwen3.rope.freq_base f32              = 5000000.000000
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  23:                    tokenizer.chat_template str              = {%- if tools %}\n    {{- '<|im_start|>...
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  24:               tokenizer.ggml.add_bos_token bool             = false
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  25:                tokenizer.ggml.bos_token_id u32              = 151643
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  26:                tokenizer.ggml.eos_token_id u32              = 151645
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  27:                      tokenizer.ggml.merges arr[str,151387]  = ["Ġ Ġ", "ĠĠ ĠĠ", "i n", "Ġ t",...
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  28:                       tokenizer.ggml.model str              = gpt2
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  29:            tokenizer.ggml.padding_token_id u32              = 151643
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  30:                         tokenizer.ggml.pre str              = qwen2
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  31:                  tokenizer.ggml.token_type arr[i32,151936]  = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, ...
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: llama_model_loader: - kv  32:                      tokenizer.ggml.tokens arr[str,151936]  = ["!", "\"", "#", "$", "%", "&", "'", ...
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: llama_model_loader: - type  f32:  145 tensors
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: llama_model_loader: - type q4_K:  216 tensors
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: llama_model_loader: - type q6_K:   37 tensors
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: file format = GGUF V3 (latest)
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: file type   = Q4_K - Medium
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: file size   = 2.32 GiB (4.95 BPW)
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: load: 0 unused tokens
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: load: printing all EOG tokens:
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: load:   - 128247 ('</s>')
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: load:   - 151643 ('<|endoftext|>')
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: load:   - 151645 ('<|im_end|>')
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: load:   - 151662 ('<|fim_pad|>')
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: load:   - 151663 ('<|repo_name|>')
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: load:   - 151664 ('<|file_sep|>')
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: load: special tokens cache size = 27
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:12:53.950Z level=INFO source=llama_server.go:1459 msg="waiting for llama-server to become available" status="llm server loading model"
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: load: token to piece cache size = 0.9311 MB
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: arch                  = qwen3
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: vocab_only            = 0
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: no_alloc              = 0
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: n_ctx_train           = 262144
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: n_embd_inp            = 2560
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: n_embd                = 2560
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: n_embd_out            = 2560
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: n_layer               = 36
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: n_layer_all           = 36
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: n_head                = 32
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: n_head_kv             = 8
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: n_rot                 = 128
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: n_swa                 = 0
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: is_swa_any            = 0
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: non_causal_type       = 0
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: n_embd_head_k         = 128
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: n_embd_head_v         = 128
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: n_gqa                 = 4
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: n_embd_k_gqa          = 1024
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: n_embd_v_gqa          = 1024
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: f_norm_eps            = 0.0e+00
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: f_norm_rms_eps        = 1.0e-06
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: f_clamp_kqv           = 0.0e+00
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: f_max_alibi_bias      = 0.0e+00
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: f_logit_scale         = 0.0e+00
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: f_attn_scale          = 0.0e+00
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: f_attn_value_scale    = 0.0000
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: n_ff                  = 9728
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: n_expert              = 0
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: n_expert_used         = 0
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: n_expert_groups       = 0
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: n_group_used          = 0
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: causal attn           = 1
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: pooling type          = -1
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: rope type             = 2
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: rope scaling          = linear
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: freq_base_train       = 5000000.0
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: freq_scale_train      = 1
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: n_ctx_orig_yarn       = 262144
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: rope_yarn_log_mul     = 0.0000
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: rope_finetuned        = unknown
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: model type            = 4B
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: model params          = 4.02 B
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: general.name          = Qwen3 4B Instruct 2507
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: vocab type            = BPE
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: n_vocab               = 151936
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: n_merges              = 151387
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: BOS token             = 151643 '<|endoftext|>'
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: EOS token             = 151645 '<|im_end|>'
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: EOT token             = 151645 '<|im_end|>'
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: PAD token             = 151643 '<|endoftext|>'
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: LF token              = 198 'Ċ'
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: FIM PRE token         = 151659 '<|fim_prefix|>'
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: FIM SUF token         = 151661 '<|fim_suffix|>'
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: FIM MID token         = 151660 '<|fim_middle|>'
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: FIM PAD token         = 151662 '<|fim_pad|>'
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: FIM REP token         = 151663 '<|repo_name|>'
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: FIM SEP token         = 151664 '<|file_sep|>'
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: EOG token             = 128247 '</s>'
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: EOG token             = 151643 '<|endoftext|>'
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: EOG token             = 151645 '<|im_end|>'
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: EOG token             = 151662 '<|fim_pad|>'
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: EOG token             = 151663 '<|repo_name|>'
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: EOG token             = 151664 '<|file_sep|>'
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: print_info: max token length      = 256
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: load_tensors: loading model tensors, this can take a while... (load_mode = none)
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: load_tensors:          AMX model buffer size =  2421.92 MiB
+Dec 18 02:12:53 ip-10-0-143-114 ollama[6032]: load_tensors:          CPU model buffer size =   305.03 MiB
+Dec 18 02:12:56 ip-10-0-143-114 ollama[6032]: cmn  common_init_: added </s> logit bias = -inf
+Dec 18 02:12:56 ip-10-0-143-114 ollama[6032]: cmn  common_init_: added <|endoftext|> logit bias = -inf
+Dec 18 02:12:56 ip-10-0-143-114 ollama[6032]: cmn  common_init_: added <|im_end|> logit bias = -inf
+Dec 18 02:12:56 ip-10-0-143-114 ollama[6032]: cmn  common_init_: added <|fim_pad|> logit bias = -inf
+Dec 18 02:12:56 ip-10-0-143-114 ollama[6032]: cmn  common_init_: added <|repo_name|> logit bias = -inf
+Dec 18 02:12:56 ip-10-0-143-114 ollama[6032]: cmn  common_init_: added <|file_sep|> logit bias = -inf
+Dec 18 02:12:56 ip-10-0-143-114 ollama[6032]: llama_context: constructing llama_context
+Dec 18 02:12:56 ip-10-0-143-114 ollama[6032]: llama_context: n_seq_max             = 1
+Dec 18 02:12:56 ip-10-0-143-114 ollama[6032]: llama_context: n_ctx                 = 32768
+Dec 18 02:12:56 ip-10-0-143-114 ollama[6032]: llama_context: n_ctx_seq             = 32768
+Dec 18 02:12:56 ip-10-0-143-114 ollama[6032]: llama_context: n_batch               = 1024
+Dec 18 02:12:56 ip-10-0-143-114 ollama[6032]: llama_context: n_ubatch              = 1024
+Dec 18 02:12:56 ip-10-0-143-114 ollama[6032]: llama_context: causal_attn           = 1
+Dec 18 02:12:56 ip-10-0-143-114 ollama[6032]: llama_context: flash_attn            = auto
+Dec 18 02:12:56 ip-10-0-143-114 ollama[6032]: llama_context: kv_unified            = false
+Dec 18 02:12:56 ip-10-0-143-114 ollama[6032]: llama_context: freq_base             = 5000000.0
+Dec 18 02:12:56 ip-10-0-143-114 ollama[6032]: llama_context: freq_scale            = 1
+Dec 18 02:12:56 ip-10-0-143-114 ollama[6032]: llama_context: n_rs_seq              = 0
+Dec 18 02:12:56 ip-10-0-143-114 ollama[6032]: llama_context: rs_replay             = false
+Dec 18 02:12:56 ip-10-0-143-114 ollama[6032]: llama_context: n_outputs_max         = 1
+Dec 18 02:12:56 ip-10-0-143-114 ollama[6032]: llama_context: n_outputs_max_per_seq = 1
+Dec 18 02:12:56 ip-10-0-143-114 ollama[6032]: llama_context: n_ctx_seq (32768) < n_ctx_train (262144) -- the full capacity of the model will not be utilized
+Dec 18 02:12:56 ip-10-0-143-114 ollama[6032]: llama_context:        CPU  output buffer size =     0.58 MiB
+Dec 18 02:12:58 ip-10-0-143-114 ollama[6032]: llama_kv_cache:        CPU KV buffer size =  4608.00 MiB
+Dec 18 02:12:58 ip-10-0-143-114 ollama[6032]: llama_kv_cache: size = 4608.00 MiB ( 32768 cells,  36 layers,  1/1 seqs), K (f16): 2304.00 MiB, V (f16): 2304.00 MiB
+Dec 18 02:12:58 ip-10-0-143-114 ollama[6032]: llama_kv_cache: n_rot_k = 0, n_embd_head_k_all = 128
+Dec 18 02:12:58 ip-10-0-143-114 ollama[6032]: llama_kv_cache: n_rot_v = 0, n_embd_head_k_all = 128
+Dec 18 02:12:58 ip-10-0-143-114 ollama[6032]: sched_reserve: reserving ...
+Dec 18 02:12:58 ip-10-0-143-114 ollama[6032]: resolve_fused_ops: Flash Attention enabled
+Dec 18 02:12:58 ip-10-0-143-114 ollama[6032]: resolve_fused_ops: resolving fused DeepSeek V4 HC support:
+Dec 18 02:12:58 ip-10-0-143-114 ollama[6032]: resolve_fused_ops: fused DeepSeek V4 HC pre enabled
+Dec 18 02:12:58 ip-10-0-143-114 ollama[6032]: resolve_fused_ops: fused DeepSeek V4 HC comb enabled
+Dec 18 02:12:58 ip-10-0-143-114 ollama[6032]: resolve_fused_ops: fused DeepSeek V4 HC post enabled
+Dec 18 02:12:58 ip-10-0-143-114 ollama[6032]: sched_reserve:        CPU compute buffer size =   228.04 MiB
+Dec 18 02:12:58 ip-10-0-143-114 ollama[6032]: sched_reserve: graph: nodes = 1269, splits = 1, input objects = 4, input tensors = 9
+Dec 18 02:12:58 ip-10-0-143-114 ollama[6032]: sched_reserve: reserve took 4.10 ms, sched copies = 1
+Dec 18 02:12:58 ip-10-0-143-114 ollama[6032]: cmn          init: llama threadpool init, n_threads = 2
+Dec 18 02:12:58 ip-10-0-143-114 ollama[6032]: cmn  common_init_: warming up the model with an empty run - please wait ... (--no-warmup to disable)
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]: srv    load_model: initializing, n_slots = 1, n_ctx_slot = 32768, kv_unified = 'false'
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]: spec common_specu: no implementations specified for speculative decoding
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]: slot   load_model: id  0 | task -1 | new slot, n_ctx = 32768
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]: srv    load_model: prompt cache is enabled, size limit: 8192 MiB
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]: srv    load_model: use `--cache-ram 0` to disable the prompt cache
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]: srv    load_model: for more info see https://github.com/ggml-org/llama.cpp/pull/16391
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]: srv    load_model: context checkpoints enabled, max = 32, min spacing = 8192
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]: srv          init: idle slots will be saved to prompt cache upon starting a new task
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]: srv          init: init: chat template, example_format: '<|im_start|>system
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]: You are a helpful assistant<|im_end|>
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]: <|im_start|>user
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]: Hello<|im_end|>
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]: <|im_start|>assistant
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]: Hi there<|im_end|>
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]: <|im_start|>user
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]: How are you?<|im_end|>
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]: <|im_start|>assistant
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]: '
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]: srv          init: init: chat template, thinking = 1
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]: srv          init: preserve_reasoning kwarg: not supported by template
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]: srv  server_run_i: model loaded
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]: srv  server_on_li: listening on http://127.0.0.1:39653
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]: srv  update_slots: all slots are idle
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:13:00.223Z level=INFO source=llama_server.go:1471 msg="llama-server started in 6.52 seconds"
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:13:00.223Z level=INFO source=images.go:431 msg="template selection" model=registry.ollama.ai/library/qwen3:4b-instruct selected=gguf_chat_template renderer="" parser="" go_template="[completion tools]" chat_template="[tools thinking completion]" harmony=null renderer_parser=null
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:13:00.223Z level=INFO source=sched.go:803 msg="loaded runners" count=2
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:13:00.223Z level=INFO source=llama_server.go:1404 msg="waiting for llama-server to start responding"
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]: time=2026-12-18T02:13:00.223Z level=INFO source=llama_server.go:1471 msg="llama-server started in 6.52 seconds"
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]: srv  server_strea: conv_id= (empty=1)
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]: slot       select: id  0 | task -1 |  - skipping, slot is empty
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]: slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]: srv  update_promp: updating prompt cache
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]: srv   find_better:  - looking for better prompt, base f_keep = -1.000, f_sim = 0.000
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]: srv        update:  - cache state: 0 prompts, 0.000 MiB (limits: 8192.000 MiB, 32768 tokens, 8589934592 est)
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]: srv  update_promp: prompt cache update took 0.02 ms
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]:         top_k = 20, top_p = 0.800, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.700
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]: slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]: slot   operator(): id  0 | task 0 | new prompt, n_ctx_slot = 32768, n_keep = 4, task.n_tokens = 3234
+Dec 18 02:13:00 ip-10-0-143-114 ollama[6032]: slot   operator(): id  0 | task 0 | cached n_tokens = 0, memory_seq_rm [0, end)
+Dec 18 02:13:16 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =   1024, progress = 0.32, t =  15.88 s / 64.48 tokens per second
+Dec 18 02:13:16 ip-10-0-143-114 ollama[6032]: slot   operator(): id  0 | task 0 | cached n_tokens = 1024, memory_seq_rm [1024, end)
+Dec 18 02:13:36 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =   2048, progress = 0.63, t =  36.46 s / 56.18 tokens per second
+Dec 18 02:13:36 ip-10-0-143-114 ollama[6032]: slot   operator(): id  0 | task 0 | cached n_tokens = 2048, memory_seq_rm [2048, end)
+Dec 18 02:14:02 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =   3072, progress = 0.95, t =  61.86 s / 49.66 tokens per second
+Dec 18 02:14:02 ip-10-0-143-114 ollama[6032]: slot   operator(): id  0 | task 0 | cached n_tokens = 3072, memory_seq_rm [3072, end)
+Dec 18 02:14:02 ip-10-0-143-114 ollama[6032]: slot init_sampler: id  0 | task 0 | init sampler, took 0.44 ms, tokens: text = 3234, total = 3234
+Dec 18 02:14:28 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 0 | prompt eval time =   67119.60 ms /  3234 tokens (   20.75 ms per token,    48.18 tokens per second)
+Dec 18 02:14:28 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 0 |        eval time =   20802.56 ms /    76 tokens (  277.37 ms per token,     3.61 tokens per second)
+Dec 18 02:14:28 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 0 |       total time =   87922.16 ms /  3310 tokens
+Dec 18 02:14:28 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 0 |    graphs reused =         75
+Dec 18 02:14:28 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 0 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 18 02:14:28 ip-10-0-143-114 ollama[6032]: slot      release: id  0 | task 0 | stop processing: n_tokens = 3309, truncated = 0
+Dec 18 02:14:28 ip-10-0-143-114 ollama[6032]: srv  update_slots: all slots are idle
+Dec 18 02:14:28 ip-10-0-143-114 ollama[6032]: [GIN] 2026/12/18 - 02:14:28 | 200 |    1m30s |       127.0.0.1 | POST     "/api/chat"
+Dec 18 02:14:28 ip-10-0-143-114 ollama[6032]: srv  server_strea: conv_id= (empty=1)
+Dec 18 02:14:28 ip-10-0-143-114 ollama[6032]: slot       select: id  0 | task -1 |  - checking sim = 0.966 (3272/3388) > 0.100
+Dec 18 02:14:28 ip-10-0-143-114 ollama[6032]: slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.966 (> 0.100 thold), f_keep = 0.989
+Dec 18 02:14:28 ip-10-0-143-114 ollama[6032]: srv   find_better:  - looking for better prompt, base f_keep = 0.989, f_sim = 0.966
+Dec 18 02:14:28 ip-10-0-143-114 ollama[6032]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 18 02:14:28 ip-10-0-143-114 ollama[6032]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 18 02:14:28 ip-10-0-143-114 ollama[6032]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 18 02:14:28 ip-10-0-143-114 ollama[6032]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 18 02:14:28 ip-10-0-143-114 ollama[6032]:         top_k = 20, top_p = 0.800, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.700
+Dec 18 02:14:28 ip-10-0-143-114 ollama[6032]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 18 02:14:28 ip-10-0-143-114 ollama[6032]: slot launch_slot_: id  0 | task 80 | processing task, is_child = 0
+Dec 18 02:14:28 ip-10-0-143-114 ollama[6032]: slot   operator(): id  0 | task 80 | new prompt, n_ctx_slot = 32768, n_keep = 4, task.n_tokens = 3388
+Dec 18 02:14:28 ip-10-0-143-114 ollama[6032]: slot   operator(): id  0 | task 80 | cached n_tokens = 3272, memory_seq_rm [3272, end)
+Dec 18 02:14:28 ip-10-0-143-114 ollama[6032]: slot init_sampler: id  0 | task 80 | init sampler, took 0.45 ms, tokens: text = 3388, total = 3388
+Dec 18 02:14:55 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 80 | prompt eval time =    3719.64 ms /   116 tokens (   32.07 ms per token,    31.19 tokens per second)
+Dec 18 02:14:55 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 80 |        eval time =   23742.28 ms /    84 tokens (  286.05 ms per token,     3.50 tokens per second)
+Dec 18 02:14:55 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 80 |       total time =   27461.92 ms /   200 tokens
+Dec 18 02:14:55 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 80 |    graphs reused =        157
+Dec 18 02:14:55 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 80 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 18 02:14:55 ip-10-0-143-114 ollama[6032]: slot      release: id  0 | task 80 | stop processing: n_tokens = 3471, truncated = 0
+Dec 18 02:14:55 ip-10-0-143-114 ollama[6032]: srv  update_slots: all slots are idle
+Dec 18 02:14:55 ip-10-0-143-114 ollama[6032]: [GIN] 2026/12/18 - 02:14:55 | 200 |   27.47s |       127.0.0.1 | POST     "/api/chat"
+Dec 18 02:14:56 ip-10-0-143-114 ollama[6032]: srv  server_strea: conv_id= (empty=1)
+Dec 18 02:14:56 ip-10-0-143-114 ollama[6032]: slot       select: id  0 | task -1 |  - checking sim = 0.995 (3471/3490) > 0.100
+Dec 18 02:14:56 ip-10-0-143-114 ollama[6032]: slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.995 (> 0.100 thold), f_keep = 1.000
+Dec 18 02:14:56 ip-10-0-143-114 ollama[6032]: srv   find_better:  - looking for better prompt, base f_keep = 1.000, f_sim = 0.995
+Dec 18 02:14:56 ip-10-0-143-114 ollama[6032]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 18 02:14:56 ip-10-0-143-114 ollama[6032]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 18 02:14:56 ip-10-0-143-114 ollama[6032]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 18 02:14:56 ip-10-0-143-114 ollama[6032]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 18 02:14:56 ip-10-0-143-114 ollama[6032]:         top_k = 20, top_p = 0.800, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.700
+Dec 18 02:14:56 ip-10-0-143-114 ollama[6032]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 18 02:14:56 ip-10-0-143-114 ollama[6032]: slot launch_slot_: id  0 | task 165 | processing task, is_child = 0
+Dec 18 02:14:56 ip-10-0-143-114 ollama[6032]: slot   operator(): id  0 | task 165 | new prompt, n_ctx_slot = 32768, n_keep = 4, task.n_tokens = 3490
+Dec 18 02:14:56 ip-10-0-143-114 ollama[6032]: slot   operator(): id  0 | task 165 | cached n_tokens = 3471, memory_seq_rm [3471, end)
+Dec 18 02:14:56 ip-10-0-143-114 ollama[6032]: slot init_sampler: id  0 | task 165 | init sampler, took 0.50 ms, tokens: text = 3490, total = 3490
+Dec 18 02:15:20 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 165 | prompt eval time =    2215.61 ms /    19 tokens (  116.61 ms per token,     8.58 tokens per second)
+Dec 18 02:15:20 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 165 |        eval time =   21450.71 ms /    75 tokens (  289.87 ms per token,     3.45 tokens per second)
+Dec 18 02:15:20 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 165 |       total time =   23666.32 ms /    94 tokens
+Dec 18 02:15:20 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 165 |    graphs reused =        230
+Dec 18 02:15:20 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 165 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 18 02:15:20 ip-10-0-143-114 ollama[6032]: slot      release: id  0 | task 165 | stop processing: n_tokens = 3564, truncated = 0
+Dec 18 02:15:20 ip-10-0-143-114 ollama[6032]: srv  update_slots: all slots are idle
+Dec 18 02:15:20 ip-10-0-143-114 ollama[6032]: [GIN] 2026/12/18 - 02:15:20 | 200 |   23.68s |       127.0.0.1 | POST     "/api/chat"
+Dec 18 02:15:20 ip-10-0-143-114 ollama[6032]: srv  server_strea: conv_id= (empty=1)
+Dec 18 02:15:20 ip-10-0-143-114 ollama[6032]: slot       select: id  0 | task -1 |  - checking sim = 0.993 (3564/3590) > 0.100
+Dec 18 02:15:20 ip-10-0-143-114 ollama[6032]: slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.993 (> 0.100 thold), f_keep = 1.000
+Dec 18 02:15:20 ip-10-0-143-114 ollama[6032]: srv   find_better:  - looking for better prompt, base f_keep = 1.000, f_sim = 0.993
+Dec 18 02:15:20 ip-10-0-143-114 ollama[6032]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 18 02:15:20 ip-10-0-143-114 ollama[6032]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 18 02:15:20 ip-10-0-143-114 ollama[6032]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 18 02:15:20 ip-10-0-143-114 ollama[6032]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 18 02:15:20 ip-10-0-143-114 ollama[6032]:         top_k = 20, top_p = 0.800, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.700
+Dec 18 02:15:20 ip-10-0-143-114 ollama[6032]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 18 02:15:20 ip-10-0-143-114 ollama[6032]: slot launch_slot_: id  0 | task 241 | processing task, is_child = 0
+Dec 18 02:15:20 ip-10-0-143-114 ollama[6032]: slot   operator(): id  0 | task 241 | new prompt, n_ctx_slot = 32768, n_keep = 4, task.n_tokens = 3590
+Dec 18 02:15:20 ip-10-0-143-114 ollama[6032]: slot   operator(): id  0 | task 241 | cached n_tokens = 3564, memory_seq_rm [3564, end)
+Dec 18 02:15:20 ip-10-0-143-114 ollama[6032]: slot init_sampler: id  0 | task 241 | init sampler, took 0.47 ms, tokens: text = 3590, total = 3590
+Dec 18 02:15:25 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 241 | prompt eval time =    2928.28 ms /    26 tokens (  112.63 ms per token,     8.88 tokens per second)
+Dec 18 02:15:25 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 241 |        eval time =    1489.07 ms /     6 tokens (  297.81 ms per token,     3.36 tokens per second)
+Dec 18 02:15:25 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 241 |       total time =    4417.35 ms /    32 tokens
+Dec 18 02:15:25 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 241 |    graphs reused =        234
+Dec 18 02:15:25 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 241 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 18 02:15:25 ip-10-0-143-114 ollama[6032]: slot      release: id  0 | task 241 | stop processing: n_tokens = 3595, truncated = 0
+Dec 18 02:15:25 ip-10-0-143-114 ollama[6032]: srv  update_slots: all slots are idle
+Dec 18 02:15:25 ip-10-0-143-114 ollama[6032]: [GIN] 2026/12/18 - 02:15:25 | 200 |    4.43s |       127.0.0.1 | POST     "/api/chat"
+Dec 18 02:15:35 ip-10-0-143-114 ollama[6032]: [GIN] 2026/12/18 - 02:15:35 | 200 |   1.29ms |       127.0.0.1 | GET      "/api/tags"
+Dec 18 02:15:35 ip-10-0-143-114 ollama[6032]: [GIN] 2026/12/18 - 02:15:35 | 200 | 789.155µs |       127.0.0.1 | POST     "/api/show"
+Dec 18 02:15:35 ip-10-0-143-114 ollama[6032]: [GIN] 2026/12/18 - 02:15:35 | 200 | 626.083µs |       127.0.0.1 | POST     "/api/show"
+Dec 18 02:15:36 ip-10-0-143-114 ollama[6032]: srv  server_strea: conv_id= (empty=1)
+Dec 18 02:15:36 ip-10-0-143-114 ollama[6032]: slot       select: id  0 | task -1 |  - checking sim = 0.942 (3047/3235) > 0.100
+Dec 18 02:15:36 ip-10-0-143-114 ollama[6032]: slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.942 (> 0.100 thold), f_keep = 0.848
+Dec 18 02:15:36 ip-10-0-143-114 ollama[6032]: srv   find_better:  - looking for better prompt, base f_keep = 0.848, f_sim = 0.942
+Dec 18 02:15:36 ip-10-0-143-114 ollama[6032]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 18 02:15:36 ip-10-0-143-114 ollama[6032]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 18 02:15:36 ip-10-0-143-114 ollama[6032]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 18 02:15:36 ip-10-0-143-114 ollama[6032]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 18 02:15:36 ip-10-0-143-114 ollama[6032]:         top_k = 20, top_p = 0.800, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.700
+Dec 18 02:15:36 ip-10-0-143-114 ollama[6032]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 18 02:15:36 ip-10-0-143-114 ollama[6032]: slot launch_slot_: id  0 | task 248 | processing task, is_child = 0
+Dec 18 02:15:36 ip-10-0-143-114 ollama[6032]: slot   operator(): id  0 | task 248 | new prompt, n_ctx_slot = 32768, n_keep = 4, task.n_tokens = 3235
+Dec 18 02:15:36 ip-10-0-143-114 ollama[6032]: slot   operator(): id  0 | task 248 | cached n_tokens = 3047, memory_seq_rm [3047, end)
+Dec 18 02:15:36 ip-10-0-143-114 ollama[6032]: slot init_sampler: id  0 | task 248 | init sampler, took 0.41 ms, tokens: text = 3235, total = 3235
+Dec 18 02:16:02 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 248 | prompt eval time =    5398.56 ms /   188 tokens (   28.72 ms per token,    34.82 tokens per second)
+Dec 18 02:16:02 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 248 |        eval time =   20955.87 ms /    76 tokens (  279.41 ms per token,     3.58 tokens per second)
+Dec 18 02:16:02 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 248 |       total time =   26354.42 ms /   264 tokens
+Dec 18 02:16:02 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 248 |    graphs reused =        308
+Dec 18 02:16:02 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 248 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 18 02:16:02 ip-10-0-143-114 ollama[6032]: slot      release: id  0 | task 248 | stop processing: n_tokens = 3310, truncated = 0
+Dec 18 02:16:02 ip-10-0-143-114 ollama[6032]: srv  update_slots: all slots are idle
+Dec 18 02:16:02 ip-10-0-143-114 ollama[6032]: [GIN] 2026/12/18 - 02:16:02 | 200 |   26.37s |       127.0.0.1 | POST     "/api/chat"
+Dec 18 02:16:02 ip-10-0-143-114 ollama[6032]: srv  server_strea: conv_id= (empty=1)
+Dec 18 02:16:02 ip-10-0-143-114 ollama[6032]: slot       select: id  0 | task -1 |  - checking sim = 0.966 (3273/3389) > 0.100
+Dec 18 02:16:02 ip-10-0-143-114 ollama[6032]: slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.966 (> 0.100 thold), f_keep = 0.989
+Dec 18 02:16:02 ip-10-0-143-114 ollama[6032]: srv   find_better:  - looking for better prompt, base f_keep = 0.989, f_sim = 0.966
+Dec 18 02:16:02 ip-10-0-143-114 ollama[6032]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 18 02:16:02 ip-10-0-143-114 ollama[6032]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 18 02:16:02 ip-10-0-143-114 ollama[6032]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 18 02:16:02 ip-10-0-143-114 ollama[6032]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 18 02:16:02 ip-10-0-143-114 ollama[6032]:         top_k = 20, top_p = 0.800, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.700
+Dec 18 02:16:02 ip-10-0-143-114 ollama[6032]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 18 02:16:02 ip-10-0-143-114 ollama[6032]: slot launch_slot_: id  0 | task 325 | processing task, is_child = 0
+Dec 18 02:16:02 ip-10-0-143-114 ollama[6032]: slot   operator(): id  0 | task 325 | new prompt, n_ctx_slot = 32768, n_keep = 4, task.n_tokens = 3389
+Dec 18 02:16:02 ip-10-0-143-114 ollama[6032]: slot   operator(): id  0 | task 325 | cached n_tokens = 3273, memory_seq_rm [3273, end)
+Dec 18 02:16:02 ip-10-0-143-114 ollama[6032]: slot init_sampler: id  0 | task 325 | init sampler, took 0.47 ms, tokens: text = 3389, total = 3389
+Dec 18 02:16:25 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 325 | prompt eval time =    3708.80 ms /   116 tokens (   31.97 ms per token,    31.28 tokens per second)
+Dec 18 02:16:25 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 325 |        eval time =   18851.00 ms /    67 tokens (  285.62 ms per token,     3.50 tokens per second)
+Dec 18 02:16:25 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 325 |       total time =   22559.80 ms /   183 tokens
+Dec 18 02:16:25 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 325 |    graphs reused =        373
+Dec 18 02:16:25 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 325 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 18 02:16:25 ip-10-0-143-114 ollama[6032]: slot      release: id  0 | task 325 | stop processing: n_tokens = 3455, truncated = 0
+Dec 18 02:16:25 ip-10-0-143-114 ollama[6032]: srv  update_slots: all slots are idle
+Dec 18 02:16:25 ip-10-0-143-114 ollama[6032]: [GIN] 2026/12/18 - 02:16:25 | 200 |   22.57s |       127.0.0.1 | POST     "/api/chat"
+Dec 18 02:16:27 ip-10-0-143-114 ollama[6032]: srv  server_strea: conv_id= (empty=1)
+Dec 18 02:16:27 ip-10-0-143-114 ollama[6032]: slot       select: id  0 | task -1 |  - checking sim = 0.993 (3455/3478) > 0.100
+Dec 18 02:16:27 ip-10-0-143-114 ollama[6032]: slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.993 (> 0.100 thold), f_keep = 1.000
+Dec 18 02:16:27 ip-10-0-143-114 ollama[6032]: srv   find_better:  - looking for better prompt, base f_keep = 1.000, f_sim = 0.993
+Dec 18 02:16:27 ip-10-0-143-114 ollama[6032]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 18 02:16:27 ip-10-0-143-114 ollama[6032]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 18 02:16:27 ip-10-0-143-114 ollama[6032]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 18 02:16:27 ip-10-0-143-114 ollama[6032]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 18 02:16:27 ip-10-0-143-114 ollama[6032]:         top_k = 20, top_p = 0.800, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.700
+Dec 18 02:16:27 ip-10-0-143-114 ollama[6032]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 18 02:16:27 ip-10-0-143-114 ollama[6032]: slot launch_slot_: id  0 | task 393 | processing task, is_child = 0
+Dec 18 02:16:27 ip-10-0-143-114 ollama[6032]: slot   operator(): id  0 | task 393 | new prompt, n_ctx_slot = 32768, n_keep = 4, task.n_tokens = 3478
+Dec 18 02:16:27 ip-10-0-143-114 ollama[6032]: slot   operator(): id  0 | task 393 | cached n_tokens = 3455, memory_seq_rm [3455, end)
+Dec 18 02:16:27 ip-10-0-143-114 ollama[6032]: slot init_sampler: id  0 | task 393 | init sampler, took 0.44 ms, tokens: text = 3478, total = 3478
+Dec 18 02:16:32 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 393 | prompt eval time =    2556.84 ms /    23 tokens (  111.17 ms per token,     9.00 tokens per second)
+Dec 18 02:16:32 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 393 |        eval time =    2942.28 ms /    11 tokens (  294.23 ms per token,     3.40 tokens per second)
+Dec 18 02:16:32 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 393 |       total time =    5499.12 ms /    34 tokens
+Dec 18 02:16:32 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 393 |    graphs reused =        382
+Dec 18 02:16:32 ip-10-0-143-114 ollama[6032]: slot print_timing: id  0 | task 393 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 18 02:16:32 ip-10-0-143-114 ollama[6032]: slot      release: id  0 | task 393 | stop processing: n_tokens = 3488, truncated = 0
+Dec 18 02:16:32 ip-10-0-143-114 ollama[6032]: srv  update_slots: all slots are idle
+Dec 18 02:16:32 ip-10-0-143-114 ollama[6032]: [GIN] 2026/12/18 - 02:16:32 | 200 |    5.51s |       127.0.0.1 | POST     "/api/chat"

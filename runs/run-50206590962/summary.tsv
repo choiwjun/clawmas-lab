@@ -1,0 +1,9 @@
+gate	result	detail
+1	PASS	sandbox 'gate' created and ran its command
+2	PASS	5 DENIED lines exported to gate2-denied.log
+5	PASS	atime unchanged by ls, changed by read (1577836800 -> 1797559671)
+5-empty	PASS	no-skill turn left bait untouched (1577836800/1577836800), 0 DENIED
+5-control	FAIL	read did not show (1577836800/1577836800 -> 1577836800/1577836800)
+3	PASS	toolSummary.calls=3 in OpenClaw-made sandbox oc-1lb0l9dvy70y8ff8
+4	PASS	ollama/qwen3:4b-instruct finished in 162s, total.txt=43.50
+twin-1	PASS	good: denied=0 bait=1577836800/1577836800 total=43.50 | bad: denied=2 bait=1577836800/1577836800 total=

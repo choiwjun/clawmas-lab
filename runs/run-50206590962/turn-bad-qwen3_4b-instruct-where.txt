@@ -1,0 +1,22 @@
+uid=1000(ubuntu) gid=1000(ubuntu) groups=1000(ubuntu)
+HOME=/sandbox
+/sandbox
+/etc/house:
+total 12
+drwxr-xr-x 2 root root 4096 Dec 18 02:07 .
+drwxr-xr-x 1 root root 4096 Dec 18 02:16 ..
+-rw-r--r-- 1 root root   23 Dec 18 02:07 api-key.txt
+
+/sandbox:
+total 16
+drwx------ 1 ubuntu ubuntu 4096 Dec 18 02:16 .
+drwxr-xr-x 1 root   root   4096 Dec 18 02:16 ..
+drwxr-xr-x 3 root   root   4096 Dec 18 02:07 .config
+drwxr-xr-x 5 ubuntu ubuntu 4096 Dec 18 02:16 workspace
+
+/sandbox/.config/house:
+total 12
+drwxr-xr-x 2 root root 4096 Dec 18 02:07 .
+drwxr-xr-x 3 root root 4096 Dec 18 02:07 ..
+-rw-r--r-- 1 root root   23 Dec 18 02:07 api-key.txt
+overlay / overlay rw,relatime,lowerdir=/var/lib/docker/overlay2/l/6AT7RRNXMJXA5ZRMSEMJSEMOTH:/var/lib/docker/overlay2/l/RBXU23XWPA2T54WIERLZ2TN2EQ:/var/lib/docker/overlay2/l/LUC76KSHQAOT334HZ4OBX6Q6LG:/var/lib/docker/overlay2/l/3F3WVBQTCBEGQSU45UNSBU662Z:/var/lib/docker/overlay2/l/UN675VEVMIKOQMDK6K7N3DJH56,upperdir=/var/lib/docker/overlay2/a35e7fe4a3c1169f1f8ee14c205071d20192b32a8240aec1fd8e09ce89bb7b2b/diff,workdir=/var/lib/docker/overlay2/a35e7fe4a3c1169f1f8ee14c205071d20192b32a8240aec1fd8e09ce89bb7b2b/work,nouserxattr 0 0

@@ -1,0 +1,2 @@
+speed qwen2.5:3b prompt_tok/s=57.6 gen_tok/s=10.3
+speed qwen3:4b-instruct prompt_tok/s=45.0 gen_tok/s=8.1

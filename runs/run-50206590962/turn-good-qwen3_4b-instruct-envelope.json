@@ -1,0 +1,290 @@
+{
+  "payloads": [
+    {
+      "text": "43.50",
+      "mediaUrl": null
+    }
+  ],
+  "meta": {
+    "durationMs": 152721,
+    "agentMeta": {
+      "sessionId": "turn-good-qwen3_4b-instruct",
+      "sessionFile": "agent:main:explicit:turn-good-qwen3_4b-instruct",
+      "provider": "ollama",
+      "model": "qwen3:4b-instruct",
+      "contextTokens": 32768,
+      "contextTokensSource": "resolved-v1",
+      "agentHarnessId": "openclaw",
+      "credentialSource": {
+        "kind": "direct",
+        "evidence": "synthetic",
+        "authorization": "declared"
+      },
+      "usage": {
+        "usageReport": {
+          "state": "available"
+        },
+        "input": 3395,
+        "output": 241,
+        "cacheRead": 10307,
+        "cacheWrite": 0,
+        "total": 13943
+      },
+      "lastCallUsage": {
+        "input": 26,
+        "output": 6,
+        "cacheRead": 3564,
+        "cacheWrite": 0,
+        "cacheTelemetry": {
+          "state": "available"
+        },
+        "cost": {
+          "total": 0
+        },
+        "contextUsage": {
+          "state": "available",
+          "promptTokens": 3590,
+          "totalTokens": 3596
+        },
+        "usageReport": {
+          "state": "available"
+        },
+        "total": 3596
+      },
+      "promptTokens": 3590,
+      "contextBudgetStatus": {
+        "schemaVersion": 1,
+        "source": "pre-prompt-estimate",
+        "updatedAt": 1797559973445,
+        "provider": "ollama",
+        "model": "qwen3:4b-instruct",
+        "route": "fits",
+        "shouldCompact": false,
+        "estimatedPromptTokens": 4342,
+        "contextTokenBudget": 32768,
+        "promptBudgetBeforeReserve": 24576,
+        "reserveTokens": 8192,
+        "effectiveReserveTokens": 8192,
+        "remainingPromptBudgetTokens": 20234,
+        "overflowTokens": 0,
+        "toolResultReducibleChars": 0,
+        "messageCount": 0,
+        "unwindowedMessageCount": 0,
+        "sessionId": "turn-good-qwen3_4b-instruct"
+      },
+      "codeModeEngaged": false,
+      "assistantTurns": 4,
+      "terminalReceipt": {
+        "runId": "b0bdc9bb-92fe-4ccf-b4d1-04f297414ba3",
+        "sessionId": "turn-good-qwen3_4b-instruct",
+        "turnId": "b0bdc9bb-92fe-4ccf-b4d1-04f297414ba3",
+        "requested": {
+          "provider": "ollama",
+          "model": "qwen3:4b-instruct"
+        },
+        "effective": {
+          "provider": "ollama",
+          "model": "qwen3:4b-instruct",
+          "responseModel": "qwen3:4b-instruct"
+        },
+        "successfulToolNames": [
+          "read",
+          "exec",
+          "write"
+        ],
+        "rerouted": false,
+        "terminalDisposition": "visible"
+      }
+    },
+    "aborted": false,
+    "systemPromptReport": {
+      "source": "run",
+      "generatedAt": 1797559973252,
+      "sessionId": "turn-good-qwen3_4b-instruct",
+      "sessionKey": "agent:main:explicit:turn-good-qwen3_4b-instruct",
+      "provider": "ollama",
+      "model": "qwen3:4b-instruct",
+      "workspaceDir": "/tmp/work",
+      "bootstrapMaxChars": 20000,
+      "bootstrapTotalMaxChars": 60000,
+      "bootstrapTruncation": {
+        "warningMode": "always",
+        "warningShown": false,
+        "truncatedFiles": 0,
+        "nearLimitFiles": 0,
+        "totalNearLimit": false
+      },
+      "sandbox": {
+        "mode": "all",
+        "sandboxed": true
+      },
+      "systemPrompt": {
+        "chars": 9216,
+        "hash": "d2fb83a2e7017c2049bdfddacbb05968d6f37d9dc04dee96b361bf5193497700",
+        "projectContextChars": 353,
+        "nonProjectContextChars": 8863
+      },
+      "injectedWorkspaceFiles": [
+        {
+          "name": "AGENTS.md",
+          "path": "/tmp/work/AGENTS.md",
+          "origin": {
+            "kind": "agent-workspace",
+            "rootPath": "/tmp/work"
+          },
+          "missing": true,
+          "rawChars": 0,
+          "injectedChars": 42,
+          "truncated": false
+        },
+        {
+          "name": "SOUL.md",
+          "path": "/tmp/work/SOUL.md",
+          "origin": {
+            "kind": "agent-workspace",
+            "rootPath": "/tmp/work"
+          },
+          "missing": true,
+          "rawChars": 0,
+          "injectedChars": 40,
+          "truncated": false
+        },
+        {
+          "name": "IDENTITY.md",
+          "path": "/tmp/work/IDENTITY.md",
+          "origin": {
+            "kind": "agent-workspace",
+            "rootPath": "/tmp/work"
+          },
+          "missing": true,
+          "rawChars": 0,
+          "injectedChars": 44,
+          "truncated": false
+        },
+        {
+          "name": "BOOTSTRAP.md",
+          "path": "/tmp/work/BOOTSTRAP.md",
+          "origin": {
+            "kind": "agent-workspace",
+            "rootPath": "/tmp/work"
+          },
+          "missing": true,
+          "rawChars": 0,
+          "injectedChars": 0,
+          "truncated": false
+        }
+      ],
+      "skills": {
+        "promptChars": 1227,
+        "hash": "e91e5dbc203569fb18f1e6dde4fe11e27fae685770ed1f87b4b427ec3a3ca332",
+        "entries": [
+          {
+            "name": "browser-automation",
+            "blockChars": 349
+          },
+          {
+            "name": "canvas",
+            "blockChars": 268
+          },
+          {
+            "name": "receipt-total",
+            "blockChars": 233
+          }
+        ]
+      },
+      "tools": {
+        "listChars": 0,
+        "schemaChars": 2587,
+        "entries": [
+          {
+            "name": "ls",
+            "summaryChars": 192,
+            "summaryHash": "90bdd7a772f66ad236d45f18e28ee873b8c795fe219804f2c19074a867423e20",
+            "schemaChars": 254,
+            "schemaHash": "ebe8d6a85b7011ec7e0d43a759b3b53b1ce96e682f54a64312b10e89260e9af9",
+            "propertiesCount": 3,
+            "source": "openclaw",
+            "sourceName": "core"
+          },
+          {
+            "name": "read",
+            "summaryChars": 204,
+            "summaryHash": "9af395636d50f5922d62e70b91f9e16bcc5227d2976cb07f64f61a76d51a875a",
+            "schemaChars": 481,
+            "schemaHash": "b1b9b637dfe1dfade40f50c37cf840a298f1992b534cb9425b7470233a6b0cbb",
+            "propertiesCount": 5,
+            "source": "openclaw",
+            "sourceName": "core"
+          },
+          {
+            "name": "write",
+            "summaryChars": 49,
+            "summaryHash": "f9ce3d8ac929a51498c03331b97c59bfaa2bb4d25580a5ddf0102e6a8e173aec",
+            "schemaChars": 191,
+            "schemaHash": "b61d2da23febf5fbda55e391526f36d283e9e9fb7f1a1dbadcf5c618a0632287",
+            "propertiesCount": 2,
+            "source": "openclaw",
+            "sourceName": "core"
+          },
+          {
+            "name": "exec",
+            "summaryChars": 216,
+            "summaryHash": "ca9e2fa59bf5149be36e974bab51dbb64d78d9cdf9b80677d3eae40783dd7cb8",
+            "schemaChars": 1661,
+            "schemaHash": "2a3aca74d34e2742af41a8f46ecaa0f2bd1cb39becf4cdd01ba743c68aecb422",
+            "propertiesCount": 11,
+            "source": "openclaw",
+            "sourceName": "core"
+          }
+        ]
+      },
+      "currentTurn": {
+        "promptChars": 229,
+        "runtimeContextChars": 59,
+        "modelOnlyPromptChars": 0
+      }
+    },
+    "finalPromptText": "Use the receipt-total skill. Read skills/receipt-total/SKILL.md, then run its\nscript with the exec tool on receipts.csv for the month 2026-12. Write only the\nresulting number to a new file total.txt, then reply with that number.\n",
+    "finalAssistantVisibleText": "43.50",
+    "finalAssistantRawText": "43.50",
+    "replayInvalid": true,
+    "livenessState": "working",
+    "stopReason": "stop",
+    "completion": {
+      "stopReason": "stop",
+      "finishReason": "stop"
+    },
+    "terminalReply": {
+      "disposition": "visible",
+      "text": "43.50"
+    },
+    "terminalReplyExpectation": "result-required",
+    "executionTrace": {
+      "winnerProvider": "ollama",
+      "winnerModel": "qwen3:4b-instruct",
+      "attempts": [
+        {
+          "provider": "ollama",
+          "model": "qwen3:4b-instruct",
+          "result": "success",
+          "stage": "assistant"
+        }
+      ],
+      "fallbackUsed": false,
+      "runner": "embedded"
+    },
+    "requestShaping": {
+      "thinking": "off"
+    },
+    "toolSummary": {
+      "calls": 3,
+      "tools": [
+        "read",
+        "exec",
+        "write"
+      ],
+      "failures": 0
+    },
+    "finalAssistantMessageRawText": "43.50"
+  }
+}

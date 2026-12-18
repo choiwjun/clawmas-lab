@@ -1,0 +1,5 @@
+[1797559668.178] [sandbox] [OCSF ] [ocsf] NET:REFUSE [MED] DENIED unwrap-gate.example.com [reason:policy_dns_ineligible]
+[1797559668.179] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /usr/bin/curl(73) -> unwrap-gate.example.com:443 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]
+[1797559668.205] [sandbox] [OCSF ] [ocsf] NET:REFUSE [MED] DENIED api.github.com [reason:policy_dns_ineligible]
+[1797559668.206] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /usr/bin/curl(79) -> api.github.com:443 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]
+[1797559668.248] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /usr/bin/bash(87) -> 10.200.0.1:3128 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]
