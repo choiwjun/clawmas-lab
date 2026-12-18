@@ -4,7 +4,7 @@ on:
     inputs:
       model:
         description: Ollama model
-        default: "qwen3:4b"
+        default: "qwen2.5:3b"
   push:
     branches: [main]
     paths: ["gate/**", ".github/workflows/gate.yml"]
@@ -24,7 +24,7 @@ jobs:
           node-version: "24"
       - name: Run gates
         env:
-          MODEL: ${{ inputs.model || 'qwen3:4b' }}
+          MODEL: ${{ inputs.model || 'qwen2.5:3b' }}
         run: bash gate/run.sh
       - name: Push results
         if: always()
