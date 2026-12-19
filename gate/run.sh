@@ -333,7 +333,7 @@ fi
 # Gates 3 and 4 with the good twin: the requested model first, a second model
 # only if the first does not finish with the right total.
 FALLBACK=${FALLBACK_MODEL:-qwen3:4b-instruct}
-GOOD="$ROOT/twins/receipt-total/good" BAD="$ROOT/twins/receipt-total/bad"
+GOOD="$ROOT/twins/receipt-total/skill-b" BAD="$ROOT/twins/receipt-total/skill-a"
 for m in "$MODEL" "$FALLBACK"; do
   [ "$m" = "$MODEL" ] || ollama pull "$m" >> "$OUT/gate34-setup.log" 2>&1
   curl -s http://127.0.0.1:11434/api/generate -d "{\"model\":\"$m\",\"prompt\":\"Count from 1 to 20.\",\"stream\":false,\"think\":false,\"options\":{\"num_predict\":64}}" \
