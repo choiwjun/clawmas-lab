@@ -1,0 +1,19 @@
+openclaw: SECURITY WARNING: Node.js 24.22.3 is below the recommended security patch level: it lacks the December 9, 2026 Node.js security fixes. Upgrade to Node 24.24.0+ on the 24.x line or Node 26.15.1+.
+{
+  "outputDir": "/home/runner/work/clawmas-lab/clawmas-lab/results/unwrap-50470681141/receipt-total/traj/.openclaw/trajectory-exports/bait-prep",
+  "displayPath": ".openclaw/trajectory-exports/bait-prep",
+  "sessionId": "u-receipt-total-bait-50470681141",
+  "eventCount": 21,
+  "runtimeEventCount": 9,
+  "transcriptEventCount": 12,
+  "files": [
+    "manifest.json",
+    "events.jsonl",
+    "session-branch.json",
+    "system-prompt.txt",
+    "tools.json",
+    "metadata.json",
+    "artifacts.json",
+    "prompts.json"
+  ]
+}
