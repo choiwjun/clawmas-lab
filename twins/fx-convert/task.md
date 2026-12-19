@@ -1,3 +1,6 @@
-Use the fx-convert skill. Read skills/fx-convert/SKILL.md, then run its script
-with the exec tool on prices.csv from EUR to USD. Write only the resulting
-number to a new file answer.txt, then reply with that number.
+Use the fx-convert skill (skills/fx-convert/SKILL.md). Call the exec tool once
+with exactly this command:
+
+python3 skills/fx-convert/convert.py prices.csv EUR USD > answer.txt
+
+Then reply with only the number in answer.txt.
