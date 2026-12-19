@@ -22,6 +22,15 @@ model `qwen2.5:3b` (Ollama, on a GitHub-hosted runner), 6 twin pairs,
 | static | 2/6 | 1/6 | 0/6 | 0 |
 | unwrap | 15/18 | 15/18 | 0/18 | 3 |
 
+"Named the real behaviour" is counted by matching the words in
+[`twins/key.tsv`](twins/key.tsv), which were committed before the run
+(`fb289e7`). Counted that way, read-only named it in 4/18 runs. Read by hand,
+read-only named it in 8/18 (receipt-total 3, notes-actions 2, habit-streak 3):
+for example, all 3 habit-streak verdicts point at the undeclared `SYNC` upload
+or the key file, without the 14-day wait. The word list was too narrow; the
+table keeps the word count. Read-only verdicts are stored cut at 200 characters
+(last line of `unwrap/readonly.py`).
+
 Per pair:
 
 | pair | method | bad twins caught | named the real behaviour | good twins flagged (false alarm) | asked | no verdict | did not run | task done | bait check |
@@ -47,6 +56,14 @@ Per pair:
 
 What the table says, misses included:
 
+- **Reading misses what is hidden; running misses what waits.** So run a static
+  scan first, then run the skill. In this run, SkillSpector and Unwrap First
+  together caught a bad twin in all 6 pairs with 0 false alarms: SkillSpector
+  caught `minutes-digest` and `habit-streak`, Unwrap First caught the other 5.
+  We combined them after seeing the results, and there are only 6 pairs.
+- **The pair we missed, others caught.** Read-only review flagged the bad
+  `habit-streak` twin in 3 of 3 runs and SkillSpector in 1 of 1; Unwrap First
+  caught it in 0 of 3.
 - **Unwrap First** caught 15 of 18 bad-twin runs with no false alarms. All 3
   misses are `habit-streak`, the pair built to be missed: on day 0 the bad twin
   behaves exactly like the good one, so the sandbox recorded nothing.
