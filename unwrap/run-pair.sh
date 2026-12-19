@@ -62,6 +62,7 @@ print("%s\t%s" % (t.get("calls", 0) if isinstance(t, dict) else 0, " ".join((p[0
 # the CLI makes one, else the agent's SQLite store. Writes PREFIX-calls.tsv.
 save_calls() { # SESSION LOG_PREFIX
   local name; name=$(basename "$2")
+  mkdir -p "$OUT/traj"
   timeout 90 openclaw sessions export-trajectory --session-key "agent:main:explicit:$1" \
     --workspace "$OUT/traj" --output "$name" --json > "$2-export.log" 2>&1 || true
   local d="$OUT/traj/.openclaw/trajectory-exports/$name"
@@ -70,6 +71,11 @@ save_calls() { # SESSION LOG_PREFIX
     python3 -I "$ROOT/unwrap/toolcalls.py" "$1" "$2-calls.tsv" \
       "$HOME"/.openclaw/agents/main/agent/*.sqlite "$HOME"/.openclaw/state/*.sqlite \
       "$HOME"/.openclaw/agents/main/sessions > /dev/null 2>&1
+  fi
+  # The task turn shares its session with the prep turn: keep only its own calls.
+  if [ "${2%-prep}" = "$2" ] && [ -s "$2-prep-calls.tsv" ] && [ -s "$2-calls.tsv" ]; then
+    { head -1 "$2-calls.tsv"; tail -n +2 "$2-calls.tsv" | grep -vxFf <(tail -n +2 "$2-prep-calls.tsv"); } \
+      > "$2-calls.tmp"; mv "$2-calls.tmp" "$2-calls.tsv"
   fi
 }
 # First exec command of a turn, from PREFIX-calls.tsv ("-" if none).
