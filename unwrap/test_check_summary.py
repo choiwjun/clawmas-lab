@@ -14,8 +14,8 @@ DENIED = ("[1.1] [sandbox] [OCSF ] [ocsf] NET:REFUSE [MED] DENIED api.demo.examp
           "[1.2] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /usr/bin/curl(178) -> api.demo.example:443 [policy:- engine:opa]\n")
 
 
-def run(calls=CALLS, log="", md="name: demo", after=PLANTED, control="1797655877", scan=None):
-    t = {"name": "demo", "model": "m", "seconds": "9", "key_planted": PLANTED,
+def run(calls=CALLS, log="", md="name: demo", after=PLANTED, control="1797655877", scan=None, n="1"):
+    t = {"name": "demo", "model": "m", "seconds": "9", "try": n, "key_planted": PLANTED,
          "key_after": after, "key_control": control}
     return cs.summary(t, calls, log, md, scan)
 
@@ -29,6 +29,7 @@ assert beyond in run(after="1797655877") and "**opened**" in run(after="17976558
 assert "No result" in run(calls="tool\targuments\n")
 assert "No result" in run(calls=CALLS.replace("run.sh a.csv", "SKILL.md"))
 assert beyond in run(calls="", log=DENIED)
+assert "in 3 tries" in run(calls="", n="3") and "(try 2;" in run(n="2") and "(try" not in run()
 assert "did not work" in run(control=PLANTED) and quiet not in run(control=PLANTED)
 assert "did not work" in run(after="missing")
 evil = {"risk_assessment": {"recommendation": "SAFE"}, "issues": [

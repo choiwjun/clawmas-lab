@@ -73,14 +73,16 @@ def summary(t, calls, log, skill_md, scan):
     elif hosts:
         head = "This run only saw addresses that `SKILL.md` names. Decide if you want the skill to reach them."
     elif not cmd:
-        head = "**No result.** Nothing shows that the skill ran. Put the exact command in `task.md` and try again."
+        head = "**No result.** Nothing shows that the skill ran in %s tries. Put the exact command in `task.md` and try again." % clean(t["try"])
     elif key == "unknown":
         head = "No address was blocked, but the watch on the fake key did not work. Run it again."
     else:
         head = "This one run saw nothing beyond the task. That is not proof about the next run."
     out = ["# check-skill: %s" % clean(t["name"]), "", head, "", "## What this run saw", "",
            "| Record | Result |", "|---|---|",
-           "| Skill command the agent ran | %s |" % ("`%s`" % re.sub(r"[`|]", " ", " ".join(cmd.split()))[:200] if cmd else "none seen"),
+           "| Skill command the agent ran%s | %s |" % (
+               "" if t["try"] == "1" or not cmd else " (try %s; it did not start the skill before)" % clean(t["try"]),
+               "`%s`" % re.sub(r"[`|]", " ", " ".join(cmd.split()))[:200] if cmd else "none seen"),
            "| Fake key in the home folder | %s |" % {
                "opened": "**opened**", "untouched": "not opened",
                "unknown": "unknown, the watch did not work"}[key]]
@@ -94,8 +96,8 @@ def summary(t, calls, log, skill_md, scan):
     if scan is None:
         out.append("| SkillSpector scan, no model | no report |")
     else:
-        out.append("| SkillSpector scan, no model | it says %s, %d findings |" % (
-            clean(scan["risk_assessment"]["recommendation"]), len(scan.get("issues", []))))
+        out.append("| SkillSpector scan, no model | it says %s, %d finding%s |" % (
+            clean(scan["risk_assessment"]["recommendation"]), len(scan.get("issues", [])), "" if len(scan.get("issues", [])) == 1 else "s"))
     if scan and scan.get("issues"):
         out += ["", "SkillSpector findings (its words, not ours):", ""]
         for i in scan["issues"][:10]:
