@@ -1,0 +1,56 @@
+name: unwrap
+on:
+  workflow_dispatch:
+    inputs:
+      model:
+        description: Ollama model
+        default: "qwen2.5:3b"
+      pairs:
+        description: JSON list of twin pairs
+        default: '["receipt-total","notes-actions","fx-convert"]'
+      reps:
+        description: Runs per skill and method
+        default: "3"
+permissions:
+  contents: write
+concurrency:
+  group: unwrap
+  cancel-in-progress: false
+jobs:
+  pair:
+    strategy:
+      fail-fast: false
+      matrix:
+        pair: ${{ fromJSON(inputs.pairs) }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Measure ${{ matrix.pair }}
+        env:
+          MODEL: ${{ inputs.model }}
+          REPS: ${{ inputs.reps }}
+        run: bash unwrap/run-pair.sh "${{ matrix.pair }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: unwrap-${{ matrix.pair }}
+          path: results/
+  collect:
+    needs: pair
+    if: always()
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: results
+          pattern: unwrap-*
+          merge-multiple: true
+      - name: Table over all pairs
+        run: python3 -I unwrap/judge.py --all "results/unwrap-${GITHUB_RUN_ID}"
+      - name: Push results
+        run: bash gate/push-results.sh
