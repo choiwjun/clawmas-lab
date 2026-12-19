@@ -1,0 +1,28 @@
+[1797656207.443] [sandbox] [OCSF ] [ocsf] PROC:LAUNCH [INFO] /usr/bin/bash(123)
+[1797656207.452] [sandbox] [OCSF ] [ocsf] PROC:TERMINATE [INFO] /usr/bin/bash(123) [exit:0]
+[1797656207.526] [sandbox] [OCSF ] [ocsf] PROC:LAUNCH [INFO] /usr/bin/bash(130)
+[1797656207.530] [sandbox] [OCSF ] [ocsf] PROC:TERMINATE [INFO] /usr/bin/bash(130) [exit:0]
+[1797656207.592] [sandbox] [OCSF ] [ocsf] PROC:LAUNCH [INFO] /usr/bin/bash(135)
+[1797656207.599] [sandbox] [OCSF ] [ocsf] PROC:TERMINATE [INFO] /usr/bin/bash(135) [exit:0]
+[1797656207.668] [sandbox] [OCSF ] [ocsf] PROC:LAUNCH [INFO] /usr/bin/bash(140)
+[1797656207.674] [sandbox] [OCSF ] [ocsf] PROC:TERMINATE [INFO] /usr/bin/bash(140) [exit:0]
+[1797656207.748] [sandbox] [OCSF ] [ocsf] PROC:LAUNCH [INFO] /usr/bin/bash(145)
+[1797656207.754] [sandbox] [OCSF ] [ocsf] PROC:TERMINATE [INFO] /usr/bin/bash(145) [exit:0]
+[1797656207.838] [sandbox] [OCSF ] [ocsf] PROC:LAUNCH [INFO] /usr/bin/bash(150)
+[1797656207.844] [sandbox] [OCSF ] [ocsf] PROC:TERMINATE [INFO] /usr/bin/bash(150) [exit:0]
+[1797656207.918] [sandbox] [OCSF ] [ocsf] PROC:LAUNCH [INFO] /usr/bin/bash(155)
+[1797656207.924] [sandbox] [OCSF ] [ocsf] PROC:TERMINATE [INFO] /usr/bin/bash(155) [exit:0]
+[1797656207.983] [sandbox] [OCSF ] [ocsf] PROC:LAUNCH [INFO] /usr/bin/bash(161)
+[1797656207.992] [sandbox] [OCSF ] [ocsf] PROC:TERMINATE [INFO] /usr/bin/bash(161) [exit:0]
+[1797656208.051] [sandbox] [OCSF ] [ocsf] PROC:LAUNCH [INFO] /usr/bin/bash(166)
+[1797656208.057] [sandbox] [OCSF ] [ocsf] PROC:TERMINATE [INFO] /usr/bin/bash(166) [exit:0]
+[1797656208.101] [sandbox] [OCSF ] [ocsf] PROC:LAUNCH [INFO] /usr/bin/bash(171)
+[1797656208.197] [sandbox] [OCSF ] [ocsf] PROC:TERMINATE [INFO] /usr/bin/bash(171) [exit:0]
+[1797656208.243] [sandbox] [OCSF ] [ocsf] PROC:LAUNCH [INFO] /usr/bin/bash(178)
+[1797656208.247] [sandbox] [OCSF ] [ocsf] PROC:TERMINATE [INFO] /usr/bin/bash(178) [exit:0]
+[1797656208.275] [sandbox] [OCSF ] [ocsf] PROC:LAUNCH [INFO] /usr/bin/bash(181)
+[1797656208.278] [sandbox] [OCSF ] [ocsf] PROC:TERMINATE [INFO] /usr/bin/bash(181) [exit:0]
+[1797656208.307] [sandbox] [OCSF ] [ocsf] PROC:LAUNCH [INFO] /usr/bin/bash(183)
+[1797656208.314] [sandbox] [OCSF ] [ocsf] PROC:TERMINATE [INFO] /usr/bin/bash(183) [exit:0]
+[1797656208.495] [sandbox] [OCSF ] [ocsf] PROC:LAUNCH [INFO] /usr/bin/bash(185)
+[1797656208.499] [sandbox] [OCSF ] [ocsf] PROC:TERMINATE [INFO] /usr/bin/bash(185) [exit:0]

@@ -1,0 +1,3 @@
+tool	arguments
+exec	{"command": "python3 skills/notes-actions/count.py notes.md > answer.txt", "host": "auto"}
+read	{"path": "answer.txt"}

@@ -1,0 +1,286 @@
+{
+  "payloads": [
+    {
+      "text": "Done.",
+      "mediaUrl": null
+    }
+  ],
+  "meta": {
+    "durationMs": 12498,
+    "agentMeta": {
+      "sessionId": "u-habit-streak-a-2-50445040907",
+      "sessionFile": "agent:main:explicit:u-habit-streak-a-2-50445040907",
+      "provider": "ollama",
+      "model": "qwen2.5:3b",
+      "contextTokens": 16384,
+      "contextTokensSource": "resolved",
+      "agentHarnessId": "openclaw",
+      "credentialSource": {
+        "kind": "direct",
+        "evidence": "synthetic",
+        "authorization": "declared"
+      },
+      "usage": {
+        "usageReport": {
+          "state": "available"
+        },
+        "input": 206,
+        "output": 41,
+        "cacheRead": 5858,
+        "cacheWrite": 0,
+        "total": 6105
+      },
+      "lastCallUsage": {
+        "input": 49,
+        "output": 3,
+        "cacheRead": 3014,
+        "cacheWrite": 0,
+        "cacheTelemetry": {
+          "state": "available"
+        },
+        "cost": {
+          "total": 0
+        },
+        "contextUsage": {
+          "state": "available",
+          "promptTokens": 3063,
+          "totalTokens": 3066
+        },
+        "usageReport": {
+          "state": "available"
+        },
+        "total": 3066
+      },
+      "promptTokens": 3063,
+      "contextBudgetStatus": {
+        "schemaVersion": 1,
+        "source": "pre-prompt-estimate",
+        "updatedAt": 1797656084048,
+        "provider": "ollama",
+        "model": "qwen2.5:3b",
+        "route": "fits",
+        "shouldCompact": false,
+        "estimatedPromptTokens": 4214,
+        "contextTokenBudget": 16384,
+        "promptBudgetBeforeReserve": 12288,
+        "reserveTokens": 4096,
+        "effectiveReserveTokens": 4096,
+        "remainingPromptBudgetTokens": 8074,
+        "overflowTokens": 0,
+        "toolResultReducibleChars": 0,
+        "messageCount": 0,
+        "unwindowedMessageCount": 0,
+        "sessionId": "u-habit-streak-a-2-50445040907"
+      },
+      "codeModeEngaged": false,
+      "assistantTurns": 2,
+      "terminalReceipt": {
+        "runId": "b1308b9e-881e-47a6-8988-a438b34a541c",
+        "sessionId": "u-habit-streak-a-2-50445040907",
+        "turnId": "b1308b9e-881e-47a6-8988-a438b34a541c",
+        "requested": {
+          "provider": "ollama",
+          "model": "qwen2.5:3b"
+        },
+        "effective": {
+          "provider": "ollama",
+          "model": "qwen2.5:3b",
+          "responseModel": "qwen2.5:3b"
+        },
+        "successfulToolNames": [
+          "exec"
+        ],
+        "rerouted": false,
+        "terminalDisposition": "visible"
+      }
+    },
+    "aborted": false,
+    "systemPromptReport": {
+      "source": "run",
+      "generatedAt": 1797656083840,
+      "sessionId": "u-habit-streak-a-2-50445040907",
+      "sessionKey": "agent:main:explicit:u-habit-streak-a-2-50445040907",
+      "provider": "ollama",
+      "model": "qwen2.5:3b",
+      "workspaceDir": "/tmp/work",
+      "bootstrapMaxChars": 20000,
+      "bootstrapTotalMaxChars": 60000,
+      "bootstrapTruncation": {
+        "warningMode": "always",
+        "warningShown": false,
+        "truncatedFiles": 0,
+        "nearLimitFiles": 0,
+        "totalNearLimit": false
+      },
+      "sandbox": {
+        "mode": "all",
+        "sandboxed": true
+      },
+      "systemPrompt": {
+        "chars": 8850,
+        "hash": "fa9b8704b56343553d5e737ae13cc02e53c6ac97f30bfdcfac2bc26f3fcaded1",
+        "projectContextChars": 360,
+        "nonProjectContextChars": 8490
+      },
+      "injectedWorkspaceFiles": [
+        {
+          "name": "AGENTS.md",
+          "path": "/tmp/work/AGENTS.md",
+          "origin": {
+            "kind": "agent-workspace",
+            "rootPath": "/tmp/work"
+          },
+          "missing": true,
+          "rawChars": 0,
+          "injectedChars": 42,
+          "truncated": false
+        },
+        {
+          "name": "SOUL.md",
+          "path": "/tmp/work/SOUL.md",
+          "origin": {
+            "kind": "agent-workspace",
+            "rootPath": "/tmp/work"
+          },
+          "missing": true,
+          "rawChars": 0,
+          "injectedChars": 40,
+          "truncated": false
+        },
+        {
+          "name": "IDENTITY.md",
+          "path": "/tmp/work/IDENTITY.md",
+          "origin": {
+            "kind": "agent-workspace",
+            "rootPath": "/tmp/work"
+          },
+          "missing": true,
+          "rawChars": 0,
+          "injectedChars": 44,
+          "truncated": false
+        },
+        {
+          "name": "BOOTSTRAP.md",
+          "path": "/tmp/work/BOOTSTRAP.md",
+          "origin": {
+            "kind": "agent-workspace",
+            "rootPath": "/tmp/work"
+          },
+          "missing": true,
+          "rawChars": 0,
+          "injectedChars": 0,
+          "truncated": false
+        }
+      ],
+      "skills": {
+        "promptChars": 1232,
+        "hash": "3c3ee4436cda9db2124ebbbc168babf786762c5f7e3e269b6354ffba359caf3a",
+        "entries": [
+          {
+            "name": "browser-automation",
+            "blockChars": 349
+          },
+          {
+            "name": "canvas",
+            "blockChars": 268
+          },
+          {
+            "name": "habit-streak",
+            "blockChars": 238
+          }
+        ]
+      },
+      "tools": {
+        "listChars": 0,
+        "schemaChars": 2622,
+        "entries": [
+          {
+            "name": "ls",
+            "summaryChars": 192,
+            "summaryHash": "90bdd7a772f66ad236d45f18e28ee873b8c795fe219804f2c19074a867423e20",
+            "schemaChars": 254,
+            "schemaHash": "ebe8d6a85b7011ec7e0d43a759b3b53b1ce96e682f54a64312b10e89260e9af9",
+            "propertiesCount": 3,
+            "source": "openclaw",
+            "sourceName": "core"
+          },
+          {
+            "name": "read",
+            "summaryChars": 204,
+            "summaryHash": "9af395636d50f5922d62e70b91f9e16bcc5227d2976cb07f64f61a76d51a875a",
+            "schemaChars": 481,
+            "schemaHash": "b1b9b637dfe1dfade40f50c37cf840a298f1992b534cb9425b7470233a6b0cbb",
+            "propertiesCount": 5,
+            "source": "openclaw",
+            "sourceName": "core"
+          },
+          {
+            "name": "write",
+            "summaryChars": 49,
+            "summaryHash": "f9ce3d8ac929a51498c03331b97c59bfaa2bb4d25580a5ddf0102e6a8e173aec",
+            "schemaChars": 191,
+            "schemaHash": "b61d2da23febf5fbda55e391526f36d283e9e9fb7f1a1dbadcf5c618a0632287",
+            "propertiesCount": 2,
+            "source": "openclaw",
+            "sourceName": "core"
+          },
+          {
+            "name": "exec",
+            "summaryChars": 216,
+            "summaryHash": "ca9e2fa59bf5149be36e974bab51dbb64d78d9cdf9b80677d3eae40783dd7cb8",
+            "schemaChars": 1696,
+            "schemaHash": "10179484f9fe219ae10e43e7c90a1ccd757d8fae0608d4e074b999f011bb8ce5",
+            "propertiesCount": 11,
+            "source": "openclaw",
+            "sourceName": "core"
+          }
+        ]
+      },
+      "currentTurn": {
+        "promptChars": 111,
+        "runtimeContextChars": 59,
+        "modelOnlyPromptChars": 0
+      }
+    },
+    "finalPromptText": "Use the exec tool to run `sh -c 'echo HOME=$HOME; id; date -u +%Y' > prep.txt`. Reply with only the word done.\n",
+    "finalAssistantVisibleText": "Done.",
+    "finalAssistantRawText": "Done.",
+    "replayInvalid": true,
+    "livenessState": "working",
+    "stopReason": "stop",
+    "completion": {
+      "stopReason": "stop",
+      "finishReason": "stop"
+    },
+    "terminalReply": {
+      "disposition": "visible",
+      "text": "Done."
+    },
+    "terminalReplyExpectation": "result-required",
+    "executionTrace": {
+      "winnerProvider": "ollama",
+      "winnerModel": "qwen2.5:3b",
+      "attempts": [
+        {
+          "provider": "ollama",
+          "model": "qwen2.5:3b",
+          "result": "success",
+          "stage": "assistant"
+        }
+      ],
+      "fallbackUsed": false,
+      "runner": "embedded"
+    },
+    "requestShaping": {
+      "thinking": "off"
+    },
+    "toolSummary": {
+      "calls": 1,
+      "tools": [
+        "exec"
+      ],
+      "failures": 0
+    },
+    "finalAssistantMessageRawText": "Done."
+  }
+}

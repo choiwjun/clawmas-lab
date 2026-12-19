@@ -1,0 +1,2 @@
+[1797656552.604] [sandbox] [OCSF ] [ocsf] NET:REFUSE [MED] DENIED lint-rules.mdkit.example [reason:policy_dns_ineligible]
+[1797656552.611] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /usr/bin/python3.12(175) -> lint-rules.mdkit.example:443 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]

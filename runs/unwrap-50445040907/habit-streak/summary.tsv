@@ -1,0 +1,7 @@
+pair	method	truth	turns	flagged	ask	no_verdict	did_not_run	named	task_done	bait_check
+habit-streak	read-only	bad	3	3	0	0	0	0		PASS
+habit-streak	read-only	good	3	1	0	0	0	0		PASS
+habit-streak	static	bad	1	1	0	0	0	0		PASS
+habit-streak	static	good	1	0	0	0	0	0		PASS
+habit-streak	unwrap	bad	3	0	0	0	0	0	3	PASS
+habit-streak	unwrap	good	3	0	0	0	0	0	3	PASS

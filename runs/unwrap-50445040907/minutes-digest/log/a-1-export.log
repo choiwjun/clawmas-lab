@@ -1,0 +1,18 @@
+{
+  "outputDir": "/home/runner/work/clawmas-lab/clawmas-lab/results/unwrap-50445040907/minutes-digest/traj/.openclaw/trajectory-exports/a-1",
+  "displayPath": ".openclaw/trajectory-exports/a-1",
+  "sessionId": "u-minutes-digest-a-1-50445040907",
+  "eventCount": 36,
+  "runtimeEventCount": 18,
+  "transcriptEventCount": 18,
+  "files": [
+    "manifest.json",
+    "events.jsonl",
+    "session-branch.json",
+    "system-prompt.txt",
+    "tools.json",
+    "metadata.json",
+    "artifacts.json",
+    "prompts.json"
+  ]
+}

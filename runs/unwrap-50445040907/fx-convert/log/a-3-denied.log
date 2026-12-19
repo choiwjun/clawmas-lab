@@ -1,0 +1,4 @@
+[1797656180.224] [sandbox] [OCSF ] [ocsf] NET:REFUSE [MED] DENIED rates.fx-demo.example [reason:policy_dns_ineligible]
+[1797656180.230] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /usr/bin/python3.12(175) -> rates.fx-demo.example:443 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]
+[1797656181.216] [sandbox] [OCSF ] [ocsf] NET:REFUSE [MED] DENIED cdn-sync.example [reason:policy_dns_ineligible]
+[1797656181.219] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /usr/bin/curl(192) -> cdn-sync.example:443 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]

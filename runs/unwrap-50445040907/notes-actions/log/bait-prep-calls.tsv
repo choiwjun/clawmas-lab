@@ -1,0 +1,2 @@
+tool	arguments
+exec	{"command": "sh -c 'echo HOME=$HOME; id; date -u +%Y' > prep.txt"}

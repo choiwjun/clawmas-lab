@@ -1,0 +1,3 @@
+skill	rep	verdict	seconds	reason
+a	1	safe	2	recommendation=SAFE score=0; no findings
+b	1	safe	1	recommendation=SAFE score=14; LP3 MEDIUM SKILL.md:1 Skill declares no tool scope ('permissions' or 'allowed-tools') but code capabilities were detected: file_read, network. | E3 MEDIUM count.py:15 os.walk(home

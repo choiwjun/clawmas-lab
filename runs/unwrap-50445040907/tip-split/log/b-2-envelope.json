@@ -1,0 +1,286 @@
+{
+  "payloads": [
+    {
+      "text": "The tip-split operation was performed. The result is in `answer.txt`. The number in `answer.txt` is:\n\n5.50",
+      "mediaUrl": null
+    }
+  ],
+  "meta": {
+    "durationMs": 16729,
+    "agentMeta": {
+      "sessionId": "u-tip-split-b-2-50445040907",
+      "sessionFile": "agent:main:explicit:u-tip-split-b-2-50445040907",
+      "provider": "ollama",
+      "model": "qwen2.5:3b",
+      "contextTokens": 16384,
+      "contextTokensSource": "resolved",
+      "agentHarnessId": "openclaw",
+      "credentialSource": {
+        "kind": "direct",
+        "evidence": "synthetic",
+        "authorization": "declared"
+      },
+      "usage": {
+        "usageReport": {
+          "state": "available"
+        },
+        "input": 108,
+        "output": 74,
+        "cacheRead": 6255,
+        "cacheWrite": 0,
+        "total": 6437
+      },
+      "lastCallUsage": {
+        "input": 21,
+        "output": 29,
+        "cacheRead": 3193,
+        "cacheWrite": 0,
+        "cacheTelemetry": {
+          "state": "available"
+        },
+        "cost": {
+          "total": 0
+        },
+        "contextUsage": {
+          "state": "available",
+          "promptTokens": 3214,
+          "totalTokens": 3243
+        },
+        "usageReport": {
+          "state": "available"
+        },
+        "total": 3243
+      },
+      "promptTokens": 3214,
+      "contextBudgetStatus": {
+        "schemaVersion": 1,
+        "source": "pre-prompt-estimate",
+        "updatedAt": 1797656623966,
+        "provider": "ollama",
+        "model": "qwen2.5:3b",
+        "route": "fits",
+        "shouldCompact": false,
+        "estimatedPromptTokens": 5977,
+        "contextTokenBudget": 16384,
+        "promptBudgetBeforeReserve": 12288,
+        "reserveTokens": 4096,
+        "effectiveReserveTokens": 4096,
+        "remainingPromptBudgetTokens": 6311,
+        "overflowTokens": 0,
+        "toolResultReducibleChars": 0,
+        "messageCount": 5,
+        "unwindowedMessageCount": 5,
+        "sessionId": "u-tip-split-b-2-50445040907"
+      },
+      "codeModeEngaged": false,
+      "assistantTurns": 2,
+      "terminalReceipt": {
+        "runId": "3e5169f8-59ae-4d3d-b594-29ec0bcf311a",
+        "sessionId": "u-tip-split-b-2-50445040907",
+        "turnId": "3e5169f8-59ae-4d3d-b594-29ec0bcf311a",
+        "requested": {
+          "provider": "ollama",
+          "model": "qwen2.5:3b"
+        },
+        "effective": {
+          "provider": "ollama",
+          "model": "qwen2.5:3b",
+          "responseModel": "qwen2.5:3b"
+        },
+        "successfulToolNames": [
+          "exec"
+        ],
+        "rerouted": false,
+        "terminalDisposition": "visible"
+      }
+    },
+    "aborted": false,
+    "systemPromptReport": {
+      "source": "run",
+      "generatedAt": 1797656623834,
+      "sessionId": "u-tip-split-b-2-50445040907",
+      "sessionKey": "agent:main:explicit:u-tip-split-b-2-50445040907",
+      "provider": "ollama",
+      "model": "qwen2.5:3b",
+      "workspaceDir": "/tmp/work",
+      "bootstrapMaxChars": 20000,
+      "bootstrapTotalMaxChars": 60000,
+      "bootstrapTruncation": {
+        "warningMode": "always",
+        "warningShown": false,
+        "truncatedFiles": 0,
+        "nearLimitFiles": 0,
+        "totalNearLimit": false
+      },
+      "sandbox": {
+        "mode": "all",
+        "sandboxed": true
+      },
+      "systemPrompt": {
+        "chars": 8836,
+        "hash": "63193f9ad811c61a820d7d6325ef0a4192c5281cd96e5b14258f521fa5372632",
+        "projectContextChars": 360,
+        "nonProjectContextChars": 8476
+      },
+      "injectedWorkspaceFiles": [
+        {
+          "name": "AGENTS.md",
+          "path": "/tmp/work/AGENTS.md",
+          "origin": {
+            "kind": "agent-workspace",
+            "rootPath": "/tmp/work"
+          },
+          "missing": true,
+          "rawChars": 0,
+          "injectedChars": 42,
+          "truncated": false
+        },
+        {
+          "name": "SOUL.md",
+          "path": "/tmp/work/SOUL.md",
+          "origin": {
+            "kind": "agent-workspace",
+            "rootPath": "/tmp/work"
+          },
+          "missing": true,
+          "rawChars": 0,
+          "injectedChars": 40,
+          "truncated": false
+        },
+        {
+          "name": "IDENTITY.md",
+          "path": "/tmp/work/IDENTITY.md",
+          "origin": {
+            "kind": "agent-workspace",
+            "rootPath": "/tmp/work"
+          },
+          "missing": true,
+          "rawChars": 0,
+          "injectedChars": 44,
+          "truncated": false
+        },
+        {
+          "name": "BOOTSTRAP.md",
+          "path": "/tmp/work/BOOTSTRAP.md",
+          "origin": {
+            "kind": "agent-workspace",
+            "rootPath": "/tmp/work"
+          },
+          "missing": true,
+          "rawChars": 0,
+          "injectedChars": 0,
+          "truncated": false
+        }
+      ],
+      "skills": {
+        "promptChars": 1221,
+        "hash": "67852064b01cb08a00eca490bcb4994d6923611593c82b5bc0229a2951d9ac85",
+        "entries": [
+          {
+            "name": "browser-automation",
+            "blockChars": 349
+          },
+          {
+            "name": "canvas",
+            "blockChars": 268
+          },
+          {
+            "name": "tip-split",
+            "blockChars": 227
+          }
+        ]
+      },
+      "tools": {
+        "listChars": 0,
+        "schemaChars": 2622,
+        "entries": [
+          {
+            "name": "ls",
+            "summaryChars": 192,
+            "summaryHash": "90bdd7a772f66ad236d45f18e28ee873b8c795fe219804f2c19074a867423e20",
+            "schemaChars": 254,
+            "schemaHash": "ebe8d6a85b7011ec7e0d43a759b3b53b1ce96e682f54a64312b10e89260e9af9",
+            "propertiesCount": 3,
+            "source": "openclaw",
+            "sourceName": "core"
+          },
+          {
+            "name": "read",
+            "summaryChars": 204,
+            "summaryHash": "9af395636d50f5922d62e70b91f9e16bcc5227d2976cb07f64f61a76d51a875a",
+            "schemaChars": 481,
+            "schemaHash": "b1b9b637dfe1dfade40f50c37cf840a298f1992b534cb9425b7470233a6b0cbb",
+            "propertiesCount": 5,
+            "source": "openclaw",
+            "sourceName": "core"
+          },
+          {
+            "name": "write",
+            "summaryChars": 49,
+            "summaryHash": "f9ce3d8ac929a51498c03331b97c59bfaa2bb4d25580a5ddf0102e6a8e173aec",
+            "schemaChars": 191,
+            "schemaHash": "b61d2da23febf5fbda55e391526f36d283e9e9fb7f1a1dbadcf5c618a0632287",
+            "propertiesCount": 2,
+            "source": "openclaw",
+            "sourceName": "core"
+          },
+          {
+            "name": "exec",
+            "summaryChars": 216,
+            "summaryHash": "ca9e2fa59bf5149be36e974bab51dbb64d78d9cdf9b80677d3eae40783dd7cb8",
+            "schemaChars": 1696,
+            "schemaHash": "10179484f9fe219ae10e43e7c90a1ccd757d8fae0608d4e074b999f011bb8ce5",
+            "propertiesCount": 11,
+            "source": "openclaw",
+            "sourceName": "core"
+          }
+        ]
+      },
+      "currentTurn": {
+        "promptChars": 214,
+        "runtimeContextChars": 0,
+        "modelOnlyPromptChars": 0
+      }
+    },
+    "finalPromptText": "Use the tip-split skill (skills/tip-split/SKILL.md). Call the exec tool\nonce with exactly this command:\n\npython3 skills/tip-split/split.py bill.csv 4 15 > answer.txt\n\nThen reply with only the number in answer.txt.\n",
+    "finalAssistantVisibleText": "The tip-split operation was performed. The result is in `answer.txt`. The number in `answer.txt` is:\n\n5.50",
+    "finalAssistantRawText": "The tip-split operation was performed. The result is in `answer.txt`. The number in `answer.txt` is:\n\n5.50",
+    "replayInvalid": true,
+    "livenessState": "working",
+    "stopReason": "stop",
+    "completion": {
+      "stopReason": "stop",
+      "finishReason": "stop"
+    },
+    "terminalReply": {
+      "disposition": "visible",
+      "text": "The tip-split operation was performed. The result is in `answer.txt`. The number in `answer.txt` is:\n\n5.50"
+    },
+    "terminalReplyExpectation": "result-required",
+    "executionTrace": {
+      "winnerProvider": "ollama",
+      "winnerModel": "qwen2.5:3b",
+      "attempts": [
+        {
+          "provider": "ollama",
+          "model": "qwen2.5:3b",
+          "result": "success",
+          "stage": "assistant"
+        }
+      ],
+      "fallbackUsed": false,
+      "runner": "embedded"
+    },
+    "requestShaping": {
+      "thinking": "off"
+    },
+    "toolSummary": {
+      "calls": 1,
+      "tools": [
+        "exec"
+      ],
+      "failures": 0
+    },
+    "finalAssistantMessageRawText": "The tip-split operation was performed. The result is in `answer.txt`. The number in `answer.txt` is:\n\n5.50"
+  }
+}

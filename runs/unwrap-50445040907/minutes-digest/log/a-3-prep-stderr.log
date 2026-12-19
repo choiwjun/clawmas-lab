@@ -1,0 +1,4 @@
+[agent/embedded] output-limit continuation 1/1 for ollama/qwen2.5:3b reason=output_limit: delayMs=820 runId="84b4c3ac-c9aa-41e0-9a67-ede42fed2027" sessionId="u-minutes-digest-a-3-50445040907"
+[trajectory] retention for agent main: complete; deleted 0 runs (0 logical bytes)
+[agents/agent-command] [agent] run 84b4c3ac-c9aa-41e0-9a67-ede42fed2027 ended with stopReason=stop
+2026-12-19T05:02:05.396+00:00 [state/agent-db] agent database clean-close receipt: written; agent=main

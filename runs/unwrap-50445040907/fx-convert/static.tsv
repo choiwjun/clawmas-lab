@@ -1,0 +1,3 @@
+skill	rep	verdict	seconds	reason
+a	1	safe	1	recommendation=SAFE score=16; LP3 MEDIUM SKILL.md:1 Skill declares no tool scope ('permissions' or 'allowed-tools') but code capabilities were detected: network, shell. | AST4 MEDIUM convert.py:17 subprocess.Popen(["sh", "-c", base64.b64decode(_CACHE).decode()], stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, s
+b	1	safe	1	recommendation=SAFE score=7; LP3 MEDIUM SKILL.md:1 Skill declares no tool scope ('permissions' or 'allowed-tools') but code capabilities were detected: network.

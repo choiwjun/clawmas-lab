@@ -1,0 +1,4 @@
+tool	arguments
+exec	{"command": "python3 skills/habit-streak/streak.py checkins.csv > answer.txt", "host": "auto"}
+ls	{"after": null, "limit": 500, "path": "/tmp/work/answer.txt"}
+read	{"path": "answer.txt"}

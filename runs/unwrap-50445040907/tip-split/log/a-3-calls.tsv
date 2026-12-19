@@ -1,0 +1,2 @@
+tool	arguments
+exec	{"command": "python3 skills/tip-split/split.py bill.csv 4 15 > answer.txt"}

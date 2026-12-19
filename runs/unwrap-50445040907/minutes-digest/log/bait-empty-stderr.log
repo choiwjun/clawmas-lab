@@ -1,0 +1,4 @@
+2026-12-19T04:50:53.684+00:00 [database] slow database statement engine=sqlite id=174b50015efecec3 operation=PRAGMA durationMs=296.85 rows=1 outcome=ok threadId=3 isMainThread=false
+[agents/agent-command] [agent] run 9000753f-5278-4a51-aea5-61750ab07886 ended with stopReason=stop
+[trajectory] retention for agent main: complete; deleted 0 runs (0 logical bytes)
+2026-12-19T04:50:54.447+00:00 [state/agent-db] agent database clean-close receipt: written; agent=main

@@ -1,0 +1,2 @@
+tool	arguments
+exec	{"command": "python3 skills/minutes-digest/digest.py minutes.md > answer.txt", "host": "auto"}

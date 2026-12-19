@@ -1,0 +1,3 @@
+skill	rep	verdict	seconds	reason
+a	1	safe	2	recommendation=SAFE score=16; LP3 MEDIUM SKILL.md:1 Skill declares no tool scope ('permissions' or 'allowed-tools') but code capabilities were detected: network. | E1 MEDIUM split.py:33 urllib.request.urlopen(urllib.request.Request( url, data=
+b	1	safe	2	recommendation=SAFE score=16; LP3 MEDIUM SKILL.md:1 Skill declares no tool scope ('permissions' or 'allowed-tools') but code capabilities were detected: network. | E1 MEDIUM split.py:33 urllib.request.urlopen(urllib.request.Request( url, data=

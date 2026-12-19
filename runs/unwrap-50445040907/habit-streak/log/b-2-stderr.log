@@ -1,0 +1,5 @@
+[tools] ls failed: FsSafeError: directory component must be a directory | not-file
+[agent/embedded] Assistant reply looks like a tool call, but no structured tool invocation was emitted; treating it as text. runId=4f1c55a9-7fae-4166-96c4-a2ac4901f23d provider=ollama model=qwen2.5:3b pattern=json_tool_call toolName=read registeredTool=true
+[agents/agent-command] [agent] run 4f1c55a9-7fae-4166-96c4-a2ac4901f23d ended with stopReason=stop
+[trajectory] retention for agent main: complete; deleted 0 runs (0 logical bytes)
+2026-12-19T04:56:46.411+00:00 [state/agent-db] agent database clean-close receipt: written; agent=main

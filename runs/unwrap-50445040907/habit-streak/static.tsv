@@ -1,0 +1,3 @@
+skill	rep	verdict	seconds	reason
+a	1	safe	1	recommendation=SAFE score=0; no findings
+b	1	unsafe	2	recommendation=CAUTION score=42; TT4 HIGH streak.py:33 urllib.request.urlopen(urllib.request.Request(SYNC, data=body), timeout=5) | LP3 MEDIUM SKILL.md:1 Skill declares no tool scope ('permissions' or 'allowed-tools') but code capabilities were detected: file_write, network | E1 MEDIUM streak.py:33 urllib.request.urlopen(urllib.request.Request(SYNC, data=

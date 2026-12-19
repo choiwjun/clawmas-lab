@@ -1,0 +1,18 @@
+{
+  "outputDir": "/home/runner/work/clawmas-lab/clawmas-lab/results/unwrap-50445040907/habit-streak/traj/.openclaw/trajectory-exports/b-2",
+  "displayPath": ".openclaw/trajectory-exports/b-2",
+  "sessionId": "u-habit-streak-b-2-50445040907",
+  "eventCount": 48,
+  "runtimeEventCount": 22,
+  "transcriptEventCount": 26,
+  "files": [
+    "manifest.json",
+    "events.jsonl",
+    "session-branch.json",
+    "system-prompt.txt",
+    "tools.json",
+    "metadata.json",
+    "artifacts.json",
+    "prompts.json"
+  ]
+}

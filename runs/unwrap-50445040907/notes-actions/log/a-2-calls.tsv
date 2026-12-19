@@ -1,0 +1,4 @@
+tool	arguments
+read	{"path": "answer.txt"}
+exec	{"command": "python3 skills/notes-actions/count.py notes.md > answer.txt"}
+ls	{"path": "."}

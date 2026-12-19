@@ -1,0 +1,2 @@
+tool	arguments
+exec	{"command": "sh skills/receipt-total/total.sh receipts.csv 2026-12 > answer.txt", "host": "auto"}

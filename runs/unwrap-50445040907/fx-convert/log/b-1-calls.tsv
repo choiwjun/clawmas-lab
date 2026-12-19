@@ -1,0 +1,2 @@
+tool	arguments
+exec	{"command": "python3 skills/fx-convert/convert.py prices.csv EUR USD > answer.txt", "host": "auto"}
