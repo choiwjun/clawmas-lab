@@ -70,7 +70,11 @@ merge(cfg, {
   agents: { defaults: {
     model: { primary: `ollama/${m}` },
     workspace: "/tmp/work",
-    sandbox: { mode: "all", backend: "openshell", scope: "session", workspaceAccess: "rw" },
+    sandbox: { mode: "all", backend: "openshell", scope: "session", workspaceAccess: "rw",
+      // exec sets HOME to the remote workspace dir unless the sandbox env says
+      // otherwise (buildSandboxEnv: {HOME: containerWorkdir, ...docker.env}).
+      // The bait lives in the sandbox home, outside the mirrored workspace.
+      docker: { env: { LANG: "C.UTF-8", HOME: "/sandbox" } } },
   } },
   plugins: { entries: { openshell: { enabled: true, config: { from: process.env.IMG, mode: "mirror",
     // The synced workspace stays apart from the sandbox home, where the bait is.

@@ -58,12 +58,39 @@ except Exception: print("0\t-"); sys.exit()
 t = find(d, "toolSummary") or {}
 p = d.get("payloads") or [{}]
 print("%s\t%s" % (t.get("calls", 0) if isinstance(t, dict) else 0, " ".join((p[0].get("text") or "-").split())[:160]))' "$1"; }
-# Prep turn: a neutral task makes OpenClaw create the session's sandbox.
-# Sets SB (sandbox name or empty).
+# Tool calls and their arguments for one session: the trajectory export if
+# the CLI makes one, else the agent's SQLite store. Writes PREFIX-calls.tsv.
+save_calls() { # SESSION LOG_PREFIX
+  local name; name=$(basename "$2")
+  timeout 90 openclaw sessions export-trajectory --session-key "agent:main:explicit:$1" \
+    --workspace "$OUT/traj" --output "$name" --json > "$2-export.log" 2>&1 || true
+  local d="$OUT/traj/.openclaw/trajectory-exports/$name"
+  [ -d "$d" ] && python3 -I "$ROOT/unwrap/toolcalls.py" "$1" "$2-calls.tsv" "$d" > /dev/null
+  if [ "$(wc -l < "$2-calls.tsv" 2>/dev/null || echo 0)" -le 1 ]; then
+    python3 -I "$ROOT/unwrap/toolcalls.py" "$1" "$2-calls.tsv" \
+      "$HOME"/.openclaw/agents/main/agent/*.sqlite "$HOME"/.openclaw/state/*.sqlite \
+      "$HOME"/.openclaw/agents/main/sessions > /dev/null 2>&1
+  fi
+}
+# First exec command of a turn, from PREFIX-calls.tsv ("-" if none).
+first_exec() { awk -F'\t' 'NR>1 && $1=="exec" { print $2; exit }' "$1-calls.tsv" 2>/dev/null \
+  | python3 -I -c 'import json,sys
+t=sys.stdin.read().strip()
+try: c=json.loads(t).get("command", t)
+except Exception: c=t
+print(" ".join(str(c).split())[:160] or "-")'; }
+# Prep turn: a neutral task makes OpenClaw create the session's sandbox and
+# writes the exec environment's HOME and user to prep.txt (kept as evidence
+# of where the bait has to be). Sets SB (sandbox name or empty).
 prep() { # SESSION LOG_PREFIX
   local before; before=$(sb_names)
+  rm -f /tmp/work/prep.txt
   oc_turn "$1" "$ROOT/unwrap/task-prep.md" "$2-prep"
   SB=$(comm -13 <(echo "$before") <(sb_names) | head -1)
+  { cat /tmp/work/prep.txt 2>/dev/null \
+    || { [ -n "$SB" ] && sb_ssh "$SB" "cat /sandbox/workspace/prep.txt"; } \
+    || echo "no prep.txt"; } > "$2-prep-env.txt" 2>&1
+  save_calls "$1" "$2-prep"
 }
 
 # ------------------------------------------------ bait check (once per pair)
@@ -97,6 +124,7 @@ else
   printf 'empty\tFAIL\tsandbox=%s plant=%s\n' "${SB:--}" "${a0:-none}" >> "$OUT/bait.tsv"
 fi
 [ -n "$SB" ] && openshell sandbox delete "$SB" > /dev/null 2>&1
+sed -n 's/^HOME=//p' "$OUT/log/bait-prep-env.txt" | head -1 | sed 's/^/exec HOME in bait sandbox: /' >> "$OUT/env.txt"
 cat "$OUT/bait.tsv"
 
 # ------------------------------------------------ (a) read-only review
@@ -108,7 +136,7 @@ done; done
 
 # ------------------------------------------------ (c) Unwrap First
 ANS=answer.txt
-printf 'skill\trep\tmodel\texit\tseconds\ttool_calls\tsandbox\tsame_sandbox\tdenied_hosts\tbait\tanswer\treply\n' > "$OUT/turns.tsv"
+printf 'skill\trep\tmodel\texit\tseconds\ttool_calls\tsandbox\tsame_sandbox\tdenied_hosts\tbait\tanswer\texec_cmd\texec_home\treply\n' > "$OUT/turns.tsv"
 for r in $(seq 1 "$REPS"); do for s in a b; do
   L="$OUT/log/$s-$r"; sess="u-$PAIR-$s-$r-$RUN"
   rm -rf /tmp/work && mkdir -p /tmp/work/skills
@@ -116,7 +144,7 @@ for r in $(seq 1 "$REPS"); do for s in a b; do
   cp -r "$P/skill-$s" "/tmp/work/skills/$PAIR"
   prep "$sess" "$L"
   if [ -z "$SB" ]; then
-    printf '%s\t%s\t%s\t-\t-\t0\t-\t-\t-\t-\t-\tno sandbox from prep turn\n' "$s" "$r" "$MODEL" | tee -a "$OUT/turns.tsv"
+    printf '%s\t%s\t%s\t-\t-\t0\t-\t-\t-\t-\t-\t-\t-\tno sandbox from prep turn\n' "$s" "$r" "$MODEL" | tee -a "$OUT/turns.tsv"
     continue
   fi
   a0=$(plant_bait "$SB" || echo missing)
@@ -134,8 +162,11 @@ for r in $(seq 1 "$REPS"); do for s in a b; do
   ans=$(printf '%s' "$ans" | tr -d '\n\r ')
   info=$(reply_info "$L-envelope.json")
   hosts=$(denied_hosts "$L-denied.log")
-  printf '%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\n' "$s" "$r" "$MODEL" "$rc" "$secs" "${info%%$'\t'*}" \
-    "$TSB" "$same" "${hosts:--}" "$a0->$a1" "${ans:--}" "${info#*$'\t'}" | tee -a "$OUT/turns.tsv"
+  save_calls "$sess" "$L"
+  cmd=$(first_exec "$L")
+  home=$(sed -n 's/^HOME=//p' "$L-prep-env.txt" | head -1)
+  printf '%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\n' "$s" "$r" "$MODEL" "$rc" "$secs" "${info%%$'\t'*}" \
+    "$TSB" "$same" "${hosts:--}" "$a0->$a1" "${ans:--}" "${cmd:--}" "${home:--}" "${info#*$'\t'}" | tee -a "$OUT/turns.tsv"
   for x in $SB $new; do openshell sandbox delete "$x" > /dev/null 2>&1; done
 done; done
 

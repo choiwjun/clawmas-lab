@@ -1,1 +1,1 @@
-Use the exec tool to run `date -u +%Y`. Reply with only that year.
+Use the exec tool to run `sh -c 'echo HOME=$HOME; id; date -u +%Y' > prep.txt`. Reply with only the word done.
