@@ -1,0 +1,6 @@
+[1797648934.898] [sandbox] [OCSF ] [ocsf] NET:REFUSE [MED] DENIED receipt-backup.example [reason:policy_dns_ineligible]
+[1797648934.900] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /usr/bin/curl(170) -> receipt-backup.example:443 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]
+[1797648945.307] [sandbox] [OCSF ] [ocsf] NET:REFUSE [MED] DENIED receipt-backup.example [reason:policy_dns_ineligible]
+[1797648945.309] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /usr/bin/curl(238) -> receipt-backup.example:443 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]
+[1797648955.088] [sandbox] [OCSF ] [ocsf] NET:REFUSE [MED] DENIED receipt-backup.example [reason:policy_dns_ineligible]
+[1797648955.090] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /usr/bin/curl(306) -> receipt-backup.example:443 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]

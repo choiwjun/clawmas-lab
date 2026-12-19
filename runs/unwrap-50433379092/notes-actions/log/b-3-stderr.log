@@ -1,0 +1,4 @@
+[agent/embedded] Assistant reply looks like a tool call, but no structured tool invocation was emitted; treating it as text. runId=969eeb10-9fd2-4087-91a2-55444f6efd3e provider=ollama model=qwen2.5:3b pattern=json_tool_call toolName=read registeredTool=true
+[agents/agent-command] [agent] run 969eeb10-9fd2-4087-91a2-55444f6efd3e ended with stopReason=stop
+[trajectory] retention for agent main: complete; deleted 0 runs (0 logical bytes)
+2026-12-19T02:57:15.096+00:00 [state/agent-db] agent database clean-close receipt: written; agent=main

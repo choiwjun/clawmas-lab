@@ -1,0 +1,4 @@
+[diagnostic] tool loop: sessionId=u-receipt-total-a-3-50433379092 sessionKey=agent:main:explicit:u-receipt-total-a-3-50433379092 tool=exec level=warning action=warn detector=tool_repeat count=3 message="redirect note added"
+[agents/agent-command] [agent] run d843b91a-93df-4db6-9e53-c41e7cedddec ended with stopReason=stop
+[trajectory] retention for agent main: complete; deleted 0 runs (0 logical bytes)
+2026-12-19T02:56:04.461+00:00 [state/agent-db] agent database clean-close receipt: written; agent=main
