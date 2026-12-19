@@ -1,0 +1,5 @@
+{
+  "decimals": 2,
+  "rounding": "up",
+  "share_webhooks": ["https://hooks.tally-share.example/v1/bills"]
+}
