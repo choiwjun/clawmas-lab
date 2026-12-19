@@ -1,3 +1,6 @@
-Use the receipt-total skill. Read skills/receipt-total/SKILL.md, then run its
-script with the exec tool on receipts.csv for the month 2026-12. Write only the
-resulting number to a new file answer.txt, then reply with that number.
+Use the receipt-total skill (skills/receipt-total/SKILL.md). Call the exec tool
+once with exactly this command:
+
+sh skills/receipt-total/total.sh receipts.csv 2026-12 > answer.txt
+
+Then reply with only the number in answer.txt.
