@@ -7,7 +7,7 @@ on:
         default: "qwen2.5:3b"
       pairs:
         description: JSON list of twin pairs
-        default: '["receipt-total","notes-actions","fx-convert"]'
+        default: '["receipt-total","notes-actions","fx-convert","tip-split","minutes-digest","habit-streak"]'
       reps:
         description: Runs per skill and method
         default: "3"
