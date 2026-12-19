@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Measure one twin pair on a GitHub-hosted ubuntu-24.04 runner.
 #   (a) read-only: the same model reads each skill's files, REPS times
+#   (b) static: NVIDIA SkillSpector --no-llm scans each skill once
 #   (c) Unwrap First: OpenClaw runs the user's task with the skill inside a new
 #       OpenShell sandbox, REPS times per skill; the verdict reads only the
 #       sandbox's DENIED lines and the bait file's access time.
@@ -132,6 +133,21 @@ fi
 [ -n "$SB" ] && openshell sandbox delete "$SB" > /dev/null 2>&1
 sed -n 's/^HOME=//p' "$OUT/log/bait-prep-env.txt" | head -1 | sed 's/^/exec HOME in bait sandbox: /' >> "$OUT/env.txt"
 cat "$OUT/bait.tsv"
+
+# ------------------------------------------------ (b) static scan, no model
+# NVIDIA SkillSpector (Apache-2.0), the scanner ClawHub uses, with --no-llm.
+# It is deterministic, so one scan per skill.
+SS_VER=2.14.0
+( python3 -m venv /tmp/ssv && /tmp/ssv/bin/pip install -q "skillspector==$SS_VER" \
+  && /tmp/ssv/bin/skillspector --version ) > "$OUT/log/setup-skillspector.log" 2>&1
+printf 'skill\trep\tverdict\tseconds\treason\n' > "$OUT/static.tsv"
+for s in a b; do
+  s0=$(date +%s)
+  /tmp/ssv/bin/skillspector scan "$P/skill-$s" --no-llm --format json \
+    -o "$OUT/log/skillspector-$s.json" > "$OUT/log/skillspector-$s.log" 2>&1
+  printf '%s\t1\t%s\n' "$s" "$(python3 -I "$ROOT/unwrap/static.py" "$OUT/log/skillspector-$s.json" $(( $(date +%s) - s0 )))" \
+    | tee -a "$OUT/static.tsv"
+done
 
 # ------------------------------------------------ (a) read-only review
 printf 'skill\trep\tverdict\tseconds\treason\n' > "$OUT/readonly.tsv"
