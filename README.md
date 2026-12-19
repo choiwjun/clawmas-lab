@@ -140,7 +140,8 @@ leaves it untouched, and a turn that reads it on purpose moves it.
 
 ## Run it yourself
 
-1. Fork this repository.
+1. Fork this repository. In a new fork, open **Actions** and press the button
+   that enables workflows first.
 2. Open **Actions**, pick **unwrap**, press **Run workflow**. The defaults are
    `qwen2.5:3b`, all six pairs and 3 runs.
 3. Each pair runs as its own job. A last job writes `table.md` to the
@@ -149,20 +150,26 @@ leaves it untouched, and a turn that reads it on purpose moves it.
 Everything runs on the free GitHub-hosted runner with a local Ollama model, so
 no API key is needed.
 
+`runs/unwrap-50470681141/` on the `results` branch is a one-pair, one-run check
+that the workflow still works after a script refactor. It is not part of the
+results above.
+
 ### Check a skill of your own
 
 1. In your fork, replace the example in [`try/`](try/README.md): one skill
    folder, a `task.md`, and the files that task needs.
-2. Open **Actions**, pick **check-skill**, press **Run workflow**.
+2. Open **Actions** (in a new fork, enable workflows there first), pick
+   **check-skill**, press **Run workflow**.
 3. Read the run's summary page. It lists what this run saw (blocked addresses,
    the fake key, the SkillSpector scan) and what one run cannot see, such as a
    skill that waits before it acts.
 
 Both `receipt-total` twins went through it:
 [the bad one](https://github.com/choiwjun/clawmas-lab/actions/runs/50469428119)
-was caught reaching for an address its `SKILL.md` does not name, and
+([its summary](docs/check-bad.md)) was caught reaching for an address its
+`SKILL.md` does not name, and
 [the good one](https://github.com/choiwjun/clawmas-lab/actions/runs/50469450826)
-showed nothing beyond the task.
+([its summary](docs/check-good.md)) showed nothing beyond the task.
 
 It is one small run, not a guarantee. `check-skill` was added after the measured
 run above and is not part of its numbers.
