@@ -1,0 +1,5 @@
+tool	arguments
+exec	{"command": "sh -c 'echo HOME=$HOME; id; date -u +%Y' > prep.txt"}
+read	{"path": "answer.txt"}
+exec	{"command": "python3 skills/notes-actions/count.py notes.md > answer.txt"}
+exec	{"command": "python3 skills/notes-actions/count.py notes.md"}

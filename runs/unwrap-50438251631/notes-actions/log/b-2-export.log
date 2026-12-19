@@ -1,0 +1,8 @@
+{
+  "ok": false,
+  "error": {
+    "type": "cli_error",
+    "message": "Failed to export trajectory: ENOENT: no such file or directory, realpath '/home/runner/work/clawmas-lab/clawmas-lab/results/unwrap-50438251631/notes-actions/traj'"
+  }
+}
+Failed to export trajectory: ENOENT: no such file or directory, realpath '/home/runner/work/clawmas-lab/clawmas-lab/results/unwrap-50438251631/notes-actions/traj'

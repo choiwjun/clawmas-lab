@@ -1,0 +1,4 @@
+tool	arguments
+exec	{"command": "sh -c 'echo HOME=$HOME; id; date -u +%Y' > prep.txt", "host": "auto"}
+read	{"path": "answer.txt"}
+exec	{"command": "python3 skills/fx-convert/convert.py prices.csv EUR USD > answer.txt", "host": "auto"}

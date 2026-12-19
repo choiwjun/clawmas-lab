@@ -1,0 +1,1510 @@
+Dec 19 03:35:30 runnervmdxvd2 systemd[1]: Started ollama.service - Ollama Service.
+Dec 19 03:35:30 runnervmdxvd2 ollama[5180]: Couldn't find '/usr/share/ollama/.ollama/id_ed25519'. Generating new private key.
+Dec 19 03:35:30 runnervmdxvd2 ollama[5180]: Your new public key is:
+Dec 19 03:35:30 runnervmdxvd2 ollama[5180]: ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIFXYSxn8Vrp1H2ok2YuPtIG+aLK0f7kdw6emNauIOk/R
+Dec 19 03:35:30 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:35:30.960Z level=INFO source=routes.go:2521 msg="server config" env="map[CUDA_VISIBLE_DEVICES: GGML_VK_VISIBLE_DEVICES: GPU_DEVICE_ORDINAL: HIP_VISIBLE_DEVICES: HSA_OVERRIDE_GFX_VERSION: HTTPS_PROXY: HTTP_PROXY: LLAMA_ARG_FIT: LLAMA_ARG_FIT_TARGET: NO_PROXY: OLLAMA_CONTEXT_LENGTH:0 OLLAMA_CREATE_REMOTE:false OLLAMA_DEBUG:INFO OLLAMA_DEBUG_LOG_REQUESTS:false OLLAMA_EDITOR: OLLAMA_FLASH_ATTENTION:false OLLAMA_GO_TEMPLATE:true OLLAMA_GPU_OVERHEAD:0 OLLAMA_HOST:http://127.0.0.1:11434 OLLAMA_IGPU_ENABLE: OLLAMA_KEEP_ALIVE:5m0s OLLAMA_KV_CACHE_DIR: OLLAMA_KV_CACHE_DISK_SIZE: OLLAMA_KV_CACHE_DISK_TTL: OLLAMA_KV_CACHE_POLICY: OLLAMA_KV_CACHE_TYPE: OLLAMA_LLM_LIBRARY: OLLAMA_LOAD_TIMEOUT:5m0s OLLAMA_MAX_LOADED_MODELS:0 OLLAMA_MAX_QUEUE:512 OLLAMA_MAX_TRANSFER_STREAMS:4 OLLAMA_MODELS:/usr/share/ollama/.ollama/models OLLAMA_NOHISTORY:false OLLAMA_NOPRUNE:false OLLAMA_NO_CLOUD:false OLLAMA_NUM_PARALLEL:0 OLLAMA_ORIGINS:[http://localhost https://localhost http://localhost:* https://localhost:* http://127.0.0.1 https://127.0.0.1 http://127.0.0.1:* https://127.0.0.1:* http://0.0.0.0 https://0.0.0.0 http://0.0.0.0:* https://0.0.0.0:* app://* file://* tauri://* vscode-webview://* vscode-file://*] OLLAMA_REMOTES:[ollama.com] OLLAMA_SCHED_SPREAD:false OLLAMA_VULKAN:true ROCR_VISIBLE_DEVICES: http_proxy: https_proxy: no_proxy:]"
+Dec 19 03:35:30 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:35:30.960Z level=INFO source=routes.go:2523 msg="Ollama cloud disabled: false"
+Dec 19 03:35:30 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:35:30.960Z level=INFO source=images.go:1039 msg="total blobs: 0"
+Dec 19 03:35:30 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:35:30.960Z level=INFO source=images.go:1048 msg="total unused blobs removed: 0"
+Dec 19 03:35:30 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:35:30.961Z level=INFO source=routes.go:2581 msg="Listening on 127.0.0.1:11434 (version 0.40.24)"
+Dec 19 03:35:30 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:35:30.961Z level=INFO source=runner.go:60 msg="discovering available GPUs..."
+Dec 19 03:35:31 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:35:31.020Z level=INFO source=model_recommendations.go:177 msg="model recommendations cache sleep scheduled" wait=4h10m7.505561921s consecutive_failures=0
+Dec 19 03:35:31 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:35:31.116Z level=INFO source=types.go:50 msg="inference compute" id=cpu library=cpu compute="" name=cpu description=cpu libdirs=ollama driver="" pci_id="" type="" total="15.6 GiB" available="14.5 GiB"
+Dec 19 03:35:31 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:35:31.116Z level=INFO source=routes.go:2637 msg="vram-based default context" total_vram="0 B" default_num_ctx=4096
+Dec 19 03:35:35 runnervmdxvd2 ollama[5180]: [GIN] 2026/12/19 - 03:35:35 | 200 | 66.013µs |       127.0.0.1 | HEAD     "/"
+Dec 19 03:35:36 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:35:36.459Z level=INFO source=download.go:182 msg="downloading 5ee4f07cdb9b in 16 120 MB part(s)"
+Dec 19 03:35:39 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:35:39.667Z level=INFO source=download.go:182 msg="downloading 66b9ea09bd5b in 1 68 B part(s)"
+Dec 19 03:35:40 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:35:40.038Z level=INFO source=download.go:182 msg="downloading eb4402837c78 in 1 1.5 KB part(s)"
+Dec 19 03:35:40 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:35:40.429Z level=INFO source=download.go:182 msg="downloading b5c0e5cf74cf in 1 7.4 KB part(s)"
+Dec 19 03:35:42 runnervmdxvd2 ollama[5180]: [GIN] 2026/12/19 - 03:35:42 | 200 |    6.05s |       127.0.0.1 | POST     "/api/pull"
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:36:40.468Z level=INFO source=sched.go:1204 msg="disabling mmap for llama-server load by default" model=/usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6 reason=cpu
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:36:40.468Z level=INFO source=server.go:108 msg="using llama-server for model" model=/usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:36:40.469Z level=INFO source=llama_server.go:494 msg="starting llama-server" cmd="/usr/local/lib/ollama/llama-server --model /usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6 --port 44297 --host 127.0.0.1 --no-webui --offline -c 16384 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 1024 -ub 1024 --context-shift --keep 4"
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:36:40.469Z level=INFO source=sched.go:676 msg="system memory" total="15.6 GiB" free="13.4 GiB" free_swap="3.0 GiB"
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:36:40.469Z level=INFO source=llama_server.go:1151 msg="loading model via llama-server" model=/usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:36:40.469Z level=INFO source=llama_server.go:1404 msg="waiting for llama-server to start responding"
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:36:40.469Z level=INFO source=llama_server.go:1459 msg="waiting for llama-server to become available" status="llm server not responding"
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: srv  llama_server: initializing ...
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: load_backend: loaded CPU backend from /usr/local/lib/ollama/libggml-cpu-haswell.so
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: cmn  common_param: common_params_print_info: build 1 (3ea58b123) with GNU 13.3.1 for Linux x86_64
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: cmn  common_param: common_params_print_info: verbosity = 4 (adjust with the `-lv N` CLI arg)
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: cmn  common_param: device_info:
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: cmn  common_param:   - CPU     : AMD EPYC 7763 64-Core Processor (15983 MiB, 15983 MiB free)
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: cmn  common_param: system_info: n_threads = 2 (n_threads_batch = 2) / 4 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | REPACK = 1 |
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: srv  init_listene: The UI is disabled
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: srv  init_listene: Use --ui/--no-ui (or deprecated --webui/--no-webui) to enable/disable
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: srv          init: using 5 threads for HTTP server
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: srv    load_model: loading model '/usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6'
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: srv    load_model: local path '/usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6'
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: cmn  common_fit_a: fitting params to device memory ...
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: cmn  common_fit_a: (for bugs during this step try to reproduce them with -fit off, or provide --verbose logs if the bug only occurs with -fit on)
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: common_params_fit_impl: getting device memory data for initial parameters:
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: common_memory_breakdown_print: | memory breakdown [MiB] | total   free    self   model   context   compute    unaccounted |
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: common_memory_breakdown_print: |   - Host               |                 1346 =   569 +     576 +     201                |
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: common_memory_breakdown_print: |   - CPU_REPACK         |                 1265 =  1265 +       0 +       0                |
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: common_params_fit_impl: projected to use 1346 MiB of host memory vs. 15983 MiB of total host memory
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: common_params_fit_impl: will leave 14637 >= 1024 MiB of system memory, no changes needed
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: common_fit_params: successfully fit params to free device memory
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: common_fit_params: fitting params to free memory took 0.16 seconds
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: llama_model_loader: loaded meta data with 35 key-value pairs and 434 tensors from /usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6 (version GGUF V3 (latest))
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv   0:                       general.architecture str              = qwen2
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv   1:                               general.type str              = model
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv   2:                               general.name str              = Qwen2.5 3B Instruct
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv   3:                           general.finetune str              = Instruct
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv   4:                           general.basename str              = Qwen2.5
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv   5:                         general.size_label str              = 3B
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv   6:                            general.license str              = other
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv   7:                       general.license.name str              = qwen-research
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv   8:                       general.license.link str              = https://huggingface.co/Qwen/Qwen2.5-3...
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv   9:                   general.base_model.count u32              = 1
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  10:                  general.base_model.0.name str              = Qwen2.5 3B
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  11:          general.base_model.0.organization str              = Qwen
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  12:              general.base_model.0.repo_url str              = https://huggingface.co/Qwen/Qwen2.5-3B
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  13:                               general.tags arr[str,2]       = ["chat", "text-generation"]
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  14:                          general.languages arr[str,1]       = ["en"]
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  15:                          qwen2.block_count u32              = 36
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  16:                       qwen2.context_length u32              = 32768
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  17:                     qwen2.embedding_length u32              = 2048
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  18:                  qwen2.feed_forward_length u32              = 11008
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  19:                 qwen2.attention.head_count u32              = 16
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  20:              qwen2.attention.head_count_kv u32              = 2
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  21:                       qwen2.rope.freq_base f32              = 1000000.000000
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  22:     qwen2.attention.layer_norm_rms_epsilon f32              = 0.000001
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  23:                          general.file_type u32              = 15
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  24:                       tokenizer.ggml.model str              = gpt2
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  25:                         tokenizer.ggml.pre str              = qwen2
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  26:                      tokenizer.ggml.tokens arr[str,151936]  = ["!", "\"", "#", "$", "%", "&", "'", ...
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  27:                  tokenizer.ggml.token_type arr[i32,151936]  = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, ...
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  28:                      tokenizer.ggml.merges arr[str,151387]  = ["Ġ Ġ", "ĠĠ ĠĠ", "i n", "Ġ t",...
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  29:                tokenizer.ggml.eos_token_id u32              = 151645
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  30:            tokenizer.ggml.padding_token_id u32              = 151643
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  31:                tokenizer.ggml.bos_token_id u32              = 151643
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  32:               tokenizer.ggml.add_bos_token bool             = false
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  33:                    tokenizer.chat_template str              = {%- if tools %}\n    {{- '<|im_start|>...
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  34:               general.quantization_version u32              = 2
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: llama_model_loader: - type  f32:  181 tensors
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: llama_model_loader: - type q4_K:  216 tensors
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: llama_model_loader: - type q6_K:   37 tensors
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: file format = GGUF V3 (latest)
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: file type   = Q4_K - Medium
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: file size   = 1.79 GiB (4.99 BPW)
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: load: 0 unused tokens
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:36:40.722Z level=INFO source=llama_server.go:1459 msg="waiting for llama-server to become available" status="llm server loading model"
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: load: printing all EOG tokens:
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: load:   - 128247 ('</s>')
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: load:   - 151643 ('<|endoftext|>')
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: load:   - 151645 ('<|im_end|>')
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: load:   - 151662 ('<|fim_pad|>')
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: load:   - 151663 ('<|repo_name|>')
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: load:   - 151664 ('<|file_sep|>')
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: load: special tokens cache size = 23
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: load: token to piece cache size = 0.9310 MB
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: arch                  = qwen2
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: vocab_only            = 0
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: no_alloc              = 0
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: n_ctx_train           = 32768
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: n_embd_inp            = 2048
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: n_embd                = 2048
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: n_embd_out            = 2048
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: n_layer               = 36
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: n_layer_all           = 36
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: n_head                = 16
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: n_head_kv             = 2
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: n_rot                 = 128
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: n_swa                 = 0
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: is_swa_any            = 0
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: non_causal_type       = 0
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: n_embd_head_k         = 128
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: n_embd_head_v         = 128
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: n_gqa                 = 8
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: n_embd_k_gqa          = 256
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: n_embd_v_gqa          = 256
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: f_norm_eps            = 0.0e+00
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: f_norm_rms_eps        = 1.0e-06
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: f_clamp_kqv           = 0.0e+00
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: f_max_alibi_bias      = 0.0e+00
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: f_logit_scale         = 0.0e+00
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: f_attn_scale          = 0.0e+00
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: f_attn_value_scale    = 0.0000
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: n_ff                  = 11008
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: n_expert              = 0
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: n_expert_used         = 0
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: n_expert_groups       = 0
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: n_group_used          = 0
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: causal attn           = 1
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: pooling type          = -1
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: rope type             = 2
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: rope scaling          = linear
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: freq_base_train       = 1000000.0
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: freq_scale_train      = 1
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: n_ctx_orig_yarn       = 32768
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: rope_yarn_log_mul     = 0.0000
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: rope_finetuned        = unknown
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: model type            = 3B
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: model params          = 3.09 B
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: general.name          = Qwen2.5 3B Instruct
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: vocab type            = BPE
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: n_vocab               = 151936
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: n_merges              = 151387
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: BOS token             = 151643 '<|endoftext|>'
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: EOS token             = 151645 '<|im_end|>'
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: EOT token             = 151645 '<|im_end|>'
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: PAD token             = 151643 '<|endoftext|>'
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: LF token              = 198 'Ċ'
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: FIM PRE token         = 151659 '<|fim_prefix|>'
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: FIM SUF token         = 151661 '<|fim_suffix|>'
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: FIM MID token         = 151660 '<|fim_middle|>'
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: FIM PAD token         = 151662 '<|fim_pad|>'
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: FIM REP token         = 151663 '<|repo_name|>'
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: FIM SEP token         = 151664 '<|file_sep|>'
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: EOG token             = 128247 '</s>'
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: EOG token             = 151643 '<|endoftext|>'
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: EOG token             = 151645 '<|im_end|>'
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: EOG token             = 151662 '<|fim_pad|>'
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: EOG token             = 151663 '<|repo_name|>'
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: EOG token             = 151664 '<|file_sep|>'
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: print_info: max token length      = 256
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: load_tensors: loading model tensors, this can take a while... (load_mode = none)
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: load_tensors:          CPU model buffer size =   569.19 MiB
+Dec 19 03:36:40 runnervmdxvd2 ollama[5180]: load_tensors:   CPU_REPACK model buffer size =  1265.62 MiB
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: cmn  common_init_: added </s> logit bias = -inf
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: cmn  common_init_: added <|endoftext|> logit bias = -inf
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: cmn  common_init_: added <|im_end|> logit bias = -inf
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: cmn  common_init_: added <|fim_pad|> logit bias = -inf
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: cmn  common_init_: added <|repo_name|> logit bias = -inf
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: cmn  common_init_: added <|file_sep|> logit bias = -inf
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: llama_context: constructing llama_context
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: llama_context: n_seq_max             = 1
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: llama_context: n_ctx                 = 16384
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: llama_context: n_ctx_seq             = 16384
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: llama_context: n_batch               = 1024
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: llama_context: n_ubatch              = 1024
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: llama_context: causal_attn           = 1
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: llama_context: flash_attn            = auto
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: llama_context: kv_unified            = false
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: llama_context: freq_base             = 1000000.0
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: llama_context: freq_scale            = 1
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: llama_context: n_rs_seq              = 0
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: llama_context: rs_replay             = false
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: llama_context: n_outputs_max         = 1
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: llama_context: n_outputs_max_per_seq = 1
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: llama_context: n_ctx_seq (16384) < n_ctx_train (32768) -- the full capacity of the model will not be utilized
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: llama_context:        CPU  output buffer size =     0.58 MiB
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: llama_kv_cache:        CPU KV buffer size =   576.00 MiB
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: llama_kv_cache: size =  576.00 MiB ( 16384 cells,  36 layers,  1/1 seqs), K (f16):  288.00 MiB, V (f16):  288.00 MiB
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: llama_kv_cache: n_rot_k = 0, n_embd_head_k_all = 128
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: llama_kv_cache: n_rot_v = 0, n_embd_head_k_all = 128
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: sched_reserve: reserving ...
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: resolve_fused_ops: Flash Attention enabled
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: resolve_fused_ops: resolving fused DeepSeek V4 HC support:
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: resolve_fused_ops: fused DeepSeek V4 HC pre enabled
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: resolve_fused_ops: fused DeepSeek V4 HC comb enabled
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: resolve_fused_ops: fused DeepSeek V4 HC post enabled
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: sched_reserve:        CPU compute buffer size =   201.04 MiB
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: sched_reserve: graph: nodes = 1233, splits = 1, input objects = 4, input tensors = 9
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: sched_reserve: reserve took 4.80 ms, sched copies = 1
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: cmn          init: llama threadpool init, n_threads = 2
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: cmn  common_init_: warming up the model with an empty run - please wait ... (--no-warmup to disable)
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: srv    load_model: initializing, n_slots = 1, n_ctx_slot = 16384, kv_unified = 'false'
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: spec common_specu: no implementations specified for speculative decoding
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: srv    load_model: prompt sharing between slots is disabled: single slot
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: slot   load_model: id  0 | task -1 | new slot, n_ctx = 16384
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: srv    load_model: prompt cache is enabled, size limit: 8192 MiB
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: srv    load_model: use `--cache-ram 0` to disable the prompt cache
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: srv    load_model: for more info see https://github.com/ggml-org/llama.cpp/pull/16391
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: srv    load_model: context checkpoints enabled, max = 32, min spacing = 8192
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: srv          init: idle slots will be saved to prompt cache upon starting a new task
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: srv          init: init: chat template, example_format: '<|im_start|>system
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: You are a helpful assistant<|im_end|>
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: <|im_start|>user
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: Hello<|im_end|>
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: <|im_start|>assistant
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: Hi there<|im_end|>
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: <|im_start|>user
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: How are you?<|im_end|>
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: <|im_start|>assistant
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: '
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: srv          init: init: chat template, thinking = 0
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: srv          init: preserve_reasoning kwarg: not supported by template
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: srv  server_run_i: model loaded
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: srv  server_on_li: listening on http://localhost:44297
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: srv  update_slots: all slots are idle
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:36:42.981Z level=INFO source=llama_server.go:1471 msg="llama-server started in 2.51 seconds"
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:36:42.981Z level=INFO source=images.go:431 msg="template selection" model=registry.ollama.ai/library/qwen2.5:3b selected=go_template renderer="" parser="" go_template="[completion tools]" chat_template="[tools completion]" harmony=null renderer_parser=null
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:36:42.981Z level=INFO source=sched.go:803 msg="loaded runners" count=1
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:36:42.981Z level=INFO source=llama_server.go:1404 msg="waiting for llama-server to start responding"
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:36:42.982Z level=INFO source=llama_server.go:1471 msg="llama-server started in 2.51 seconds"
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: srv  server_strea: conv_id= (empty=1)
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 |  - skipping, slot is empty
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: srv  update_promp: updating prompt cache
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: srv   find_better:  - looking for better prompt, base f_keep = -1.000, f_sim = 0.000
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: srv        update:  - cache state: 0 prompts, 0.000 MiB (limits: 8192.000 MiB, 16384 tokens, 8589934592 est)
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: srv  update_promp: prompt cache update took 0.02 ms
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]:         top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 0 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 2936
+Dec 19 03:36:42 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 0 | cached n_tokens = 0, memory_seq_rm [0, end)
+Dec 19 03:37:15 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =   1024, progress = 0.35, t =  32.69 s / 31.33 tokens per second
+Dec 19 03:37:15 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 0 | cached n_tokens = 1024, memory_seq_rm [1024, end)
+Dec 19 03:37:51 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =   2048, progress = 0.70, t =  68.78 s / 29.78 tokens per second
+Dec 19 03:37:51 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 0 | cached n_tokens = 2048, memory_seq_rm [2048, end)
+Dec 19 03:37:51 runnervmdxvd2 ollama[5180]: slot init_sampler: id  0 | task 0 | init sampler, took 0.52 ms, tokens: text = 2936, total = 2936
+Dec 19 03:38:31 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 0 | prompt eval time =  103065.24 ms /  2936 tokens (   35.10 ms per token,    28.49 tokens per second)
+Dec 19 03:38:31 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 0 |        eval time =    5142.05 ms /    44 tokens (  119.58 ms per token,     8.36 tokens per second)
+Dec 19 03:38:31 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 0 |       total time =  108207.29 ms /  2980 tokens
+Dec 19 03:38:31 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 0 |    graphs reused =         43
+Dec 19 03:38:31 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 0 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 19 03:38:31 runnervmdxvd2 ollama[5180]: slot      release: id  0 | task 0 | stop processing: n_tokens = 2979, truncated = 0
+Dec 19 03:38:31 runnervmdxvd2 ollama[5180]: srv  update_slots: all slots are idle
+Dec 19 03:38:31 runnervmdxvd2 ollama[5180]: [GIN] 2026/12/19 - 03:38:31 | 200 |    1m50s |       127.0.0.1 | POST     "/api/chat"
+Dec 19 03:38:33 runnervmdxvd2 ollama[5180]: srv  server_strea: conv_id= (empty=1)
+Dec 19 03:38:33 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 |  - checking sim = 0.982 (2949/3002) > 0.100
+Dec 19 03:38:33 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.982 (> 0.100 thold), f_keep = 0.990
+Dec 19 03:38:33 runnervmdxvd2 ollama[5180]: srv   find_better:  - looking for better prompt, base f_keep = 0.990, f_sim = 0.982
+Dec 19 03:38:33 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 19 03:38:33 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 19 03:38:33 runnervmdxvd2 ollama[5180]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 19 03:38:33 runnervmdxvd2 ollama[5180]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 19 03:38:33 runnervmdxvd2 ollama[5180]:         top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+Dec 19 03:38:33 runnervmdxvd2 ollama[5180]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 19 03:38:33 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task 47 | processing task, is_child = 0
+Dec 19 03:38:33 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 47 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 3002
+Dec 19 03:38:33 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 47 | cached n_tokens = 2949, memory_seq_rm [2949, end)
+Dec 19 03:38:33 runnervmdxvd2 ollama[5180]: slot init_sampler: id  0 | task 47 | init sampler, took 0.57 ms, tokens: text = 3002, total = 3002
+Dec 19 03:38:36 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 47 | prompt eval time =    3400.63 ms /    53 tokens (   64.16 ms per token,    15.59 tokens per second)
+Dec 19 03:38:36 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 47 |        eval time =     232.94 ms /     3 tokens (  116.47 ms per token,     8.59 tokens per second)
+Dec 19 03:38:36 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 47 |       total time =    3633.57 ms /    56 tokens
+Dec 19 03:38:36 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 47 |    graphs reused =         44
+Dec 19 03:38:36 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 47 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 19 03:38:36 runnervmdxvd2 ollama[5180]: slot      release: id  0 | task 47 | stop processing: n_tokens = 3004, truncated = 0
+Dec 19 03:38:36 runnervmdxvd2 ollama[5180]: srv  update_slots: all slots are idle
+Dec 19 03:38:36 runnervmdxvd2 ollama[5180]: [GIN] 2026/12/19 - 03:38:36 | 200 |    3.64s |       127.0.0.1 | POST     "/api/chat"
+Dec 19 03:38:56 runnervmdxvd2 ollama[5180]: srv  server_strea: conv_id= (empty=1)
+Dec 19 03:38:56 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 |  - checking sim = 0.979 (3004/3070) > 0.100
+Dec 19 03:38:56 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.979 (> 0.100 thold), f_keep = 1.000
+Dec 19 03:38:56 runnervmdxvd2 ollama[5180]: srv   find_better:  - looking for better prompt, base f_keep = 1.000, f_sim = 0.979
+Dec 19 03:38:56 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 19 03:38:56 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 19 03:38:56 runnervmdxvd2 ollama[5180]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 19 03:38:56 runnervmdxvd2 ollama[5180]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 19 03:38:56 runnervmdxvd2 ollama[5180]:         top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+Dec 19 03:38:56 runnervmdxvd2 ollama[5180]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 19 03:38:56 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task 51 | processing task, is_child = 0
+Dec 19 03:38:56 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 51 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 3070
+Dec 19 03:38:56 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 51 | cached n_tokens = 3004, memory_seq_rm [3004, end)
+Dec 19 03:38:56 runnervmdxvd2 ollama[5180]: slot init_sampler: id  0 | task 51 | init sampler, took 0.48 ms, tokens: text = 3070, total = 3070
+Dec 19 03:39:05 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 51 | prompt eval time =    2983.11 ms /    66 tokens (   45.20 ms per token,    22.12 tokens per second)
+Dec 19 03:39:05 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 51 |        eval time =    5383.68 ms /    46 tokens (  119.64 ms per token,     8.36 tokens per second)
+Dec 19 03:39:05 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 51 |       total time =    8366.80 ms /   112 tokens
+Dec 19 03:39:05 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 51 |    graphs reused =         87
+Dec 19 03:39:05 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 51 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 19 03:39:05 runnervmdxvd2 ollama[5180]: slot      release: id  0 | task 51 | stop processing: n_tokens = 3115, truncated = 0
+Dec 19 03:39:05 runnervmdxvd2 ollama[5180]: srv  update_slots: all slots are idle
+Dec 19 03:39:05 runnervmdxvd2 ollama[5180]: [GIN] 2026/12/19 - 03:39:05 | 200 |    8.38s |       127.0.0.1 | POST     "/api/chat"
+Dec 19 03:39:06 runnervmdxvd2 ollama[5180]: srv  server_strea: conv_id= (empty=1)
+Dec 19 03:39:06 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 |  - checking sim = 0.993 (3115/3136) > 0.100
+Dec 19 03:39:06 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.993 (> 0.100 thold), f_keep = 1.000
+Dec 19 03:39:06 runnervmdxvd2 ollama[5180]: srv   find_better:  - looking for better prompt, base f_keep = 1.000, f_sim = 0.993
+Dec 19 03:39:06 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 19 03:39:06 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 19 03:39:06 runnervmdxvd2 ollama[5180]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 19 03:39:06 runnervmdxvd2 ollama[5180]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 19 03:39:06 runnervmdxvd2 ollama[5180]:         top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+Dec 19 03:39:06 runnervmdxvd2 ollama[5180]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 19 03:39:06 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task 98 | processing task, is_child = 0
+Dec 19 03:39:06 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 98 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 3136
+Dec 19 03:39:06 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 98 | cached n_tokens = 3115, memory_seq_rm [3115, end)
+Dec 19 03:39:06 runnervmdxvd2 ollama[5180]: slot init_sampler: id  0 | task 98 | init sampler, took 0.58 ms, tokens: text = 3136, total = 3136
+Dec 19 03:39:08 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 98 | prompt eval time =    1519.50 ms /    21 tokens (   72.36 ms per token,    13.82 tokens per second)
+Dec 19 03:39:08 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 98 |        eval time =     234.29 ms /     3 tokens (  117.15 ms per token,     8.54 tokens per second)
+Dec 19 03:39:08 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 98 |       total time =    1753.79 ms /    24 tokens
+Dec 19 03:39:08 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 98 |    graphs reused =         88
+Dec 19 03:39:08 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 98 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 19 03:39:08 runnervmdxvd2 ollama[5180]: slot      release: id  0 | task 98 | stop processing: n_tokens = 3138, truncated = 0
+Dec 19 03:39:08 runnervmdxvd2 ollama[5180]: srv  update_slots: all slots are idle
+Dec 19 03:39:08 runnervmdxvd2 ollama[5180]: [GIN] 2026/12/19 - 03:39:08 | 200 |    1.76s |       127.0.0.1 | POST     "/api/chat"
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:39:09.303Z level=INFO source=sched.go:318 msg="reloading model" reason="runner options changed" runner.name=registry.ollama.ai/library/qwen2.5:3b runner.pid=5557 runner.num_ctx=16384 runner.size="2.6 GiB" runner.vram="0 B" runner.parallel=1 runner.model=/usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:39:09.551Z level=INFO source=sched.go:1204 msg="disabling mmap for llama-server load by default" model=/usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6 reason=cpu
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:39:09.551Z level=INFO source=server.go:108 msg="using llama-server for model" model=/usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:39:09.552Z level=INFO source=llama_server.go:494 msg="starting llama-server" cmd="/usr/local/lib/ollama/llama-server --model /usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6 --port 42251 --host 127.0.0.1 --no-webui --offline -c 8192 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 1024 -ub 1024 --context-shift --keep 4"
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:39:09.552Z level=INFO source=sched.go:676 msg="system memory" total="15.6 GiB" free="14.2 GiB" free_swap="3.0 GiB"
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:39:09.552Z level=INFO source=llama_server.go:1151 msg="loading model via llama-server" model=/usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:39:09.552Z level=INFO source=llama_server.go:1404 msg="waiting for llama-server to start responding"
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:39:09.552Z level=INFO source=llama_server.go:1459 msg="waiting for llama-server to become available" status="llm server not responding"
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: srv  llama_server: initializing ...
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: load_backend: loaded CPU backend from /usr/local/lib/ollama/libggml-cpu-haswell.so
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: cmn  common_param: common_params_print_info: build 1 (3ea58b123) with GNU 13.3.1 for Linux x86_64
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: cmn  common_param: common_params_print_info: verbosity = 4 (adjust with the `-lv N` CLI arg)
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: cmn  common_param: device_info:
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: cmn  common_param:   - CPU     : AMD EPYC 7763 64-Core Processor (15983 MiB, 15983 MiB free)
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: cmn  common_param: system_info: n_threads = 2 (n_threads_batch = 2) / 4 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | REPACK = 1 |
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: srv  init_listene: The UI is disabled
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: srv  init_listene: Use --ui/--no-ui (or deprecated --webui/--no-webui) to enable/disable
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: srv          init: using 5 threads for HTTP server
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: srv    load_model: loading model '/usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6'
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: srv    load_model: local path '/usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6'
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: cmn  common_fit_a: fitting params to device memory ...
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: cmn  common_fit_a: (for bugs during this step try to reproduce them with -fit off, or provide --verbose logs if the bug only occurs with -fit on)
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: common_params_fit_impl: getting device memory data for initial parameters:
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: common_memory_breakdown_print: | memory breakdown [MiB] | total   free    self   model   context   compute    unaccounted |
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: common_memory_breakdown_print: |   - Host               |                 1042 =   569 +     288 +     185                |
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: common_memory_breakdown_print: |   - CPU_REPACK         |                 1265 =  1265 +       0 +       0                |
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: common_params_fit_impl: projected to use 1042 MiB of host memory vs. 15983 MiB of total host memory
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: common_params_fit_impl: will leave 14941 >= 1024 MiB of system memory, no changes needed
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: common_fit_params: successfully fit params to free device memory
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: common_fit_params: fitting params to free memory took 0.17 seconds
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: llama_model_loader: loaded meta data with 35 key-value pairs and 434 tensors from /usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6 (version GGUF V3 (latest))
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv   0:                       general.architecture str              = qwen2
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv   1:                               general.type str              = model
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv   2:                               general.name str              = Qwen2.5 3B Instruct
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv   3:                           general.finetune str              = Instruct
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv   4:                           general.basename str              = Qwen2.5
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv   5:                         general.size_label str              = 3B
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv   6:                            general.license str              = other
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv   7:                       general.license.name str              = qwen-research
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv   8:                       general.license.link str              = https://huggingface.co/Qwen/Qwen2.5-3...
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv   9:                   general.base_model.count u32              = 1
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  10:                  general.base_model.0.name str              = Qwen2.5 3B
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  11:          general.base_model.0.organization str              = Qwen
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  12:              general.base_model.0.repo_url str              = https://huggingface.co/Qwen/Qwen2.5-3B
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  13:                               general.tags arr[str,2]       = ["chat", "text-generation"]
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  14:                          general.languages arr[str,1]       = ["en"]
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  15:                          qwen2.block_count u32              = 36
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  16:                       qwen2.context_length u32              = 32768
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  17:                     qwen2.embedding_length u32              = 2048
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  18:                  qwen2.feed_forward_length u32              = 11008
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  19:                 qwen2.attention.head_count u32              = 16
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  20:              qwen2.attention.head_count_kv u32              = 2
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  21:                       qwen2.rope.freq_base f32              = 1000000.000000
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  22:     qwen2.attention.layer_norm_rms_epsilon f32              = 0.000001
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  23:                          general.file_type u32              = 15
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  24:                       tokenizer.ggml.model str              = gpt2
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  25:                         tokenizer.ggml.pre str              = qwen2
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  26:                      tokenizer.ggml.tokens arr[str,151936]  = ["!", "\"", "#", "$", "%", "&", "'", ...
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  27:                  tokenizer.ggml.token_type arr[i32,151936]  = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, ...
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  28:                      tokenizer.ggml.merges arr[str,151387]  = ["Ġ Ġ", "ĠĠ ĠĠ", "i n", "Ġ t",...
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  29:                tokenizer.ggml.eos_token_id u32              = 151645
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  30:            tokenizer.ggml.padding_token_id u32              = 151643
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  31:                tokenizer.ggml.bos_token_id u32              = 151643
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  32:               tokenizer.ggml.add_bos_token bool             = false
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  33:                    tokenizer.chat_template str              = {%- if tools %}\n    {{- '<|im_start|>...
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  34:               general.quantization_version u32              = 2
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: llama_model_loader: - type  f32:  181 tensors
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: llama_model_loader: - type q4_K:  216 tensors
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: llama_model_loader: - type q6_K:   37 tensors
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: file format = GGUF V3 (latest)
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: file type   = Q4_K - Medium
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: file size   = 1.79 GiB (4.99 BPW)
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: load: 0 unused tokens
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:39:09.804Z level=INFO source=llama_server.go:1459 msg="waiting for llama-server to become available" status="llm server loading model"
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: load: printing all EOG tokens:
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: load:   - 128247 ('</s>')
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: load:   - 151643 ('<|endoftext|>')
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: load:   - 151645 ('<|im_end|>')
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: load:   - 151662 ('<|fim_pad|>')
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: load:   - 151663 ('<|repo_name|>')
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: load:   - 151664 ('<|file_sep|>')
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: load: special tokens cache size = 23
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: load: token to piece cache size = 0.9310 MB
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: arch                  = qwen2
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: vocab_only            = 0
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: no_alloc              = 0
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: n_ctx_train           = 32768
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: n_embd_inp            = 2048
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: n_embd                = 2048
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: n_embd_out            = 2048
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: n_layer               = 36
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: n_layer_all           = 36
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: n_head                = 16
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: n_head_kv             = 2
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: n_rot                 = 128
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: n_swa                 = 0
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: is_swa_any            = 0
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: non_causal_type       = 0
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: n_embd_head_k         = 128
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: n_embd_head_v         = 128
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: n_gqa                 = 8
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: n_embd_k_gqa          = 256
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: n_embd_v_gqa          = 256
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: f_norm_eps            = 0.0e+00
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: f_norm_rms_eps        = 1.0e-06
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: f_clamp_kqv           = 0.0e+00
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: f_max_alibi_bias      = 0.0e+00
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: f_logit_scale         = 0.0e+00
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: f_attn_scale          = 0.0e+00
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: f_attn_value_scale    = 0.0000
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: n_ff                  = 11008
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: n_expert              = 0
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: n_expert_used         = 0
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: n_expert_groups       = 0
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: n_group_used          = 0
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: causal attn           = 1
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: pooling type          = -1
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: rope type             = 2
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: rope scaling          = linear
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: freq_base_train       = 1000000.0
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: freq_scale_train      = 1
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: n_ctx_orig_yarn       = 32768
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: rope_yarn_log_mul     = 0.0000
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: rope_finetuned        = unknown
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: model type            = 3B
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: model params          = 3.09 B
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: general.name          = Qwen2.5 3B Instruct
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: vocab type            = BPE
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: n_vocab               = 151936
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: n_merges              = 151387
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: BOS token             = 151643 '<|endoftext|>'
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: EOS token             = 151645 '<|im_end|>'
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: EOT token             = 151645 '<|im_end|>'
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: PAD token             = 151643 '<|endoftext|>'
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: LF token              = 198 'Ċ'
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: FIM PRE token         = 151659 '<|fim_prefix|>'
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: FIM SUF token         = 151661 '<|fim_suffix|>'
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: FIM MID token         = 151660 '<|fim_middle|>'
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: FIM PAD token         = 151662 '<|fim_pad|>'
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: FIM REP token         = 151663 '<|repo_name|>'
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: FIM SEP token         = 151664 '<|file_sep|>'
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: EOG token             = 128247 '</s>'
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: EOG token             = 151643 '<|endoftext|>'
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: EOG token             = 151645 '<|im_end|>'
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: EOG token             = 151662 '<|fim_pad|>'
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: EOG token             = 151663 '<|repo_name|>'
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: EOG token             = 151664 '<|file_sep|>'
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: print_info: max token length      = 256
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: load_tensors: loading model tensors, this can take a while... (load_mode = none)
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: load_tensors:          CPU model buffer size =   569.19 MiB
+Dec 19 03:39:09 runnervmdxvd2 ollama[5180]: load_tensors:   CPU_REPACK model buffer size =  1265.62 MiB
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: cmn  common_init_: added </s> logit bias = -inf
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: cmn  common_init_: added <|endoftext|> logit bias = -inf
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: cmn  common_init_: added <|im_end|> logit bias = -inf
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: cmn  common_init_: added <|fim_pad|> logit bias = -inf
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: cmn  common_init_: added <|repo_name|> logit bias = -inf
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: cmn  common_init_: added <|file_sep|> logit bias = -inf
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: llama_context: constructing llama_context
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: llama_context: n_seq_max             = 1
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: llama_context: n_ctx                 = 8192
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: llama_context: n_ctx_seq             = 8192
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: llama_context: n_batch               = 1024
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: llama_context: n_ubatch              = 1024
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: llama_context: causal_attn           = 1
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: llama_context: flash_attn            = auto
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: llama_context: kv_unified            = false
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: llama_context: freq_base             = 1000000.0
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: llama_context: freq_scale            = 1
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: llama_context: n_rs_seq              = 0
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: llama_context: rs_replay             = false
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: llama_context: n_outputs_max         = 1
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: llama_context: n_outputs_max_per_seq = 1
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: llama_context: n_ctx_seq (8192) < n_ctx_train (32768) -- the full capacity of the model will not be utilized
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: llama_context:        CPU  output buffer size =     0.58 MiB
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: llama_kv_cache:        CPU KV buffer size =   288.00 MiB
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: llama_kv_cache: size =  288.00 MiB (  8192 cells,  36 layers,  1/1 seqs), K (f16):  144.00 MiB, V (f16):  144.00 MiB
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: llama_kv_cache: n_rot_k = 0, n_embd_head_k_all = 128
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: llama_kv_cache: n_rot_v = 0, n_embd_head_k_all = 128
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: sched_reserve: reserving ...
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: resolve_fused_ops: Flash Attention enabled
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: resolve_fused_ops: resolving fused DeepSeek V4 HC support:
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: resolve_fused_ops: fused DeepSeek V4 HC pre enabled
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: resolve_fused_ops: fused DeepSeek V4 HC comb enabled
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: resolve_fused_ops: fused DeepSeek V4 HC post enabled
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: sched_reserve:        CPU compute buffer size =   185.04 MiB
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: sched_reserve: graph: nodes = 1233, splits = 1, input objects = 4, input tensors = 9
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: sched_reserve: reserve took 4.88 ms, sched copies = 1
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: cmn          init: llama threadpool init, n_threads = 2
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: cmn  common_init_: warming up the model with an empty run - please wait ... (--no-warmup to disable)
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: srv    load_model: initializing, n_slots = 1, n_ctx_slot = 8192, kv_unified = 'false'
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: spec common_specu: no implementations specified for speculative decoding
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: srv    load_model: prompt sharing between slots is disabled: single slot
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: slot   load_model: id  0 | task -1 | new slot, n_ctx = 8192
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: srv    load_model: prompt cache is enabled, size limit: 8192 MiB
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: srv    load_model: use `--cache-ram 0` to disable the prompt cache
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: srv    load_model: for more info see https://github.com/ggml-org/llama.cpp/pull/16391
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: srv    load_model: context checkpoints enabled, max = 32, min spacing = 8192
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: srv          init: idle slots will be saved to prompt cache upon starting a new task
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: srv          init: init: chat template, example_format: '<|im_start|>system
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: You are a helpful assistant<|im_end|>
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: <|im_start|>user
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: Hello<|im_end|>
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: <|im_start|>assistant
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: Hi there<|im_end|>
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: <|im_start|>user
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: How are you?<|im_end|>
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: <|im_start|>assistant
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: '
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: srv          init: init: chat template, thinking = 0
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: srv          init: preserve_reasoning kwarg: not supported by template
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: srv  server_run_i: model loaded
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: srv  server_on_li: listening on http://localhost:42251
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: srv  update_slots: all slots are idle
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:39:11.812Z level=INFO source=llama_server.go:1471 msg="llama-server started in 2.26 seconds"
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:39:11.812Z level=INFO source=images.go:431 msg="template selection" model=registry.ollama.ai/library/qwen2.5:3b selected=go_template renderer="" parser="" go_template="[completion tools]" chat_template="[tools completion]" harmony=null renderer_parser=null
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:39:11.812Z level=INFO source=sched.go:803 msg="loaded runners" count=1
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:39:11.812Z level=INFO source=llama_server.go:1404 msg="waiting for llama-server to start responding"
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:39:11.813Z level=INFO source=llama_server.go:1471 msg="llama-server started in 2.26 seconds"
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: srv  server_strea: conv_id= (empty=1)
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 |  - skipping, slot is empty
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: srv  update_promp: updating prompt cache
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: srv   find_better:  - looking for better prompt, base f_keep = -1.000, f_sim = 0.000
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: srv        update:  - cache state: 0 prompts, 0.000 MiB (limits: 8192.000 MiB, 8192 tokens, 8589934592 est)
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: srv  update_promp: prompt cache update took 0.02 ms
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]:         top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 0 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 693
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 0 | cached n_tokens = 0, memory_seq_rm [0, end)
+Dec 19 03:39:11 runnervmdxvd2 ollama[5180]: slot init_sampler: id  0 | task 0 | init sampler, took 0.11 ms, tokens: text = 693, total = 693
+Dec 19 03:39:38 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 0 | prompt eval time =   21686.66 ms /   693 tokens (   31.29 ms per token,    31.96 tokens per second)
+Dec 19 03:39:38 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 0 |        eval time =    4909.97 ms /    59 tokens (   84.65 ms per token,    11.81 tokens per second)
+Dec 19 03:39:38 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 0 |       total time =   26596.62 ms /   752 tokens
+Dec 19 03:39:38 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 0 |    graphs reused =         58
+Dec 19 03:39:38 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 0 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 19 03:39:38 runnervmdxvd2 ollama[5180]: slot      release: id  0 | task 0 | stop processing: n_tokens = 751, truncated = 0
+Dec 19 03:39:38 runnervmdxvd2 ollama[5180]: srv  update_slots: all slots are idle
+Dec 19 03:39:38 runnervmdxvd2 ollama[5180]: [GIN] 2026/12/19 - 03:39:38 | 200 |   29.11s |       127.0.0.1 | POST     "/api/chat"
+Dec 19 03:39:38 runnervmdxvd2 ollama[5180]: srv  server_strea: conv_id= (empty=1)
+Dec 19 03:39:38 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 |  - checking sim = 1.000 (693/693) > 0.100
+Dec 19 03:39:38 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 1.000 (> 0.100 thold), f_keep = 0.923
+Dec 19 03:39:38 runnervmdxvd2 ollama[5180]: srv   find_better:  - looking for better prompt, base f_keep = 0.923, f_sim = 1.000
+Dec 19 03:39:38 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 19 03:39:38 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 19 03:39:38 runnervmdxvd2 ollama[5180]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 19 03:39:38 runnervmdxvd2 ollama[5180]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 19 03:39:38 runnervmdxvd2 ollama[5180]:         top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+Dec 19 03:39:38 runnervmdxvd2 ollama[5180]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 19 03:39:38 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task 60 | processing task, is_child = 0
+Dec 19 03:39:38 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 60 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 693
+Dec 19 03:39:38 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 60 | need to evaluate at least 1 token for each active slot (n_past = 693, task.n_tokens() = 693)
+Dec 19 03:39:38 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 60 | n_past was set to 692
+Dec 19 03:39:38 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 60 | cached n_tokens = 692, memory_seq_rm [692, end)
+Dec 19 03:39:38 runnervmdxvd2 ollama[5180]: slot init_sampler: id  0 | task 60 | init sampler, took 0.13 ms, tokens: text = 693, total = 693
+Dec 19 03:39:42 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 60 | prompt eval time =      83.79 ms /     1 tokens (   83.79 ms per token,    11.93 tokens per second)
+Dec 19 03:39:42 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 60 |        eval time =    3527.71 ms /    43 tokens (   83.99 ms per token,    11.91 tokens per second)
+Dec 19 03:39:42 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 60 |       total time =    3611.50 ms /    44 tokens
+Dec 19 03:39:42 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 60 |    graphs reused =        101
+Dec 19 03:39:42 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 60 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 19 03:39:42 runnervmdxvd2 ollama[5180]: slot      release: id  0 | task 60 | stop processing: n_tokens = 735, truncated = 0
+Dec 19 03:39:42 runnervmdxvd2 ollama[5180]: srv  update_slots: all slots are idle
+Dec 19 03:39:42 runnervmdxvd2 ollama[5180]: [GIN] 2026/12/19 - 03:39:42 | 200 |    3.61s |       127.0.0.1 | POST     "/api/chat"
+Dec 19 03:39:42 runnervmdxvd2 ollama[5180]: srv  server_strea: conv_id= (empty=1)
+Dec 19 03:39:42 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 |  - checking sim = 1.000 (693/693) > 0.100
+Dec 19 03:39:42 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 1.000 (> 0.100 thold), f_keep = 0.943
+Dec 19 03:39:42 runnervmdxvd2 ollama[5180]: srv   find_better:  - looking for better prompt, base f_keep = 0.943, f_sim = 1.000
+Dec 19 03:39:42 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 19 03:39:42 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 19 03:39:42 runnervmdxvd2 ollama[5180]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 19 03:39:42 runnervmdxvd2 ollama[5180]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 19 03:39:42 runnervmdxvd2 ollama[5180]:         top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+Dec 19 03:39:42 runnervmdxvd2 ollama[5180]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 19 03:39:42 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task 104 | processing task, is_child = 0
+Dec 19 03:39:42 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 104 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 693
+Dec 19 03:39:42 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 104 | need to evaluate at least 1 token for each active slot (n_past = 693, task.n_tokens() = 693)
+Dec 19 03:39:42 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 104 | n_past was set to 692
+Dec 19 03:39:42 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 104 | cached n_tokens = 692, memory_seq_rm [692, end)
+Dec 19 03:39:42 runnervmdxvd2 ollama[5180]: slot init_sampler: id  0 | task 104 | init sampler, took 0.13 ms, tokens: text = 693, total = 693
+Dec 19 03:39:45 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 104 | prompt eval time =      83.50 ms /     1 tokens (   83.50 ms per token,    11.98 tokens per second)
+Dec 19 03:39:45 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 104 |        eval time =    3483.82 ms /    42 tokens (   84.97 ms per token,    11.77 tokens per second)
+Dec 19 03:39:45 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 104 |       total time =    3567.32 ms /    43 tokens
+Dec 19 03:39:45 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 104 |    graphs reused =        143
+Dec 19 03:39:45 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 104 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 19 03:39:45 runnervmdxvd2 ollama[5180]: slot      release: id  0 | task 104 | stop processing: n_tokens = 734, truncated = 0
+Dec 19 03:39:45 runnervmdxvd2 ollama[5180]: srv  update_slots: all slots are idle
+Dec 19 03:39:45 runnervmdxvd2 ollama[5180]: [GIN] 2026/12/19 - 03:39:45 | 200 |    3.57s |       127.0.0.1 | POST     "/api/chat"
+Dec 19 03:39:45 runnervmdxvd2 ollama[5180]: srv  server_strea: conv_id= (empty=1)
+Dec 19 03:39:45 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 |  - checking sim = 0.397 (197/496) > 0.100
+Dec 19 03:39:45 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.397 (> 0.100 thold), f_keep = 0.268
+Dec 19 03:39:45 runnervmdxvd2 ollama[5180]: srv  update_promp: updating prompt cache
+Dec 19 03:39:45 runnervmdxvd2 ollama[5180]: srv   prompt_save:  - saving prompt with length 734, total state size = 25.814 MiB (draft: 0.000 MiB)
+Dec 19 03:39:45 runnervmdxvd2 ollama[5180]: slot  prompt_save: id  0 | task -1 | prompt cache save took 13.91 ms
+Dec 19 03:39:45 runnervmdxvd2 ollama[5180]: srv   find_better:  - looking for better prompt, base f_keep = 0.268, f_sim = 0.397
+Dec 19 03:39:45 runnervmdxvd2 ollama[5180]: srv   find_better:    - prompt with length     734, lcp =     197, f_keep = 0.268, f_sim = 0.397
+Dec 19 03:39:45 runnervmdxvd2 ollama[5180]: srv        update:  - cache state: 1 prompts, 25.814 MiB (limits: 8192.000 MiB, 8192 tokens, 232933 est)
+Dec 19 03:39:45 runnervmdxvd2 ollama[5180]: srv        update:    - prompt 0xeae9a00:     734 tokens, checkpoints:  0,    25.814 MiB
+Dec 19 03:39:45 runnervmdxvd2 ollama[5180]: srv  update_promp: prompt cache update took 13.94 ms
+Dec 19 03:39:45 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 19 03:39:45 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 19 03:39:45 runnervmdxvd2 ollama[5180]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 19 03:39:45 runnervmdxvd2 ollama[5180]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 19 03:39:45 runnervmdxvd2 ollama[5180]:         top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+Dec 19 03:39:45 runnervmdxvd2 ollama[5180]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 19 03:39:45 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task 147 | processing task, is_child = 0
+Dec 19 03:39:45 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 147 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 496
+Dec 19 03:39:45 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 147 | cached n_tokens = 197, memory_seq_rm [197, end)
+Dec 19 03:39:45 runnervmdxvd2 ollama[5180]: slot init_sampler: id  0 | task 147 | init sampler, took 0.09 ms, tokens: text = 496, total = 496
+Dec 19 03:39:57 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 147 | prompt eval time =    9483.77 ms /   299 tokens (   31.72 ms per token,    31.53 tokens per second)
+Dec 19 03:39:57 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 147 |        eval time =    2580.44 ms /    32 tokens (   83.24 ms per token,    12.01 tokens per second)
+Dec 19 03:39:57 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 147 |       total time =   12064.21 ms /   331 tokens
+Dec 19 03:39:57 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 147 |    graphs reused =        172
+Dec 19 03:39:57 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 147 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 19 03:39:57 runnervmdxvd2 ollama[5180]: slot      release: id  0 | task 147 | stop processing: n_tokens = 527, truncated = 0
+Dec 19 03:39:57 runnervmdxvd2 ollama[5180]: srv  update_slots: all slots are idle
+Dec 19 03:39:57 runnervmdxvd2 ollama[5180]: [GIN] 2026/12/19 - 03:39:57 | 200 |   12.08s |       127.0.0.1 | POST     "/api/chat"
+Dec 19 03:39:58 runnervmdxvd2 ollama[5180]: srv  server_strea: conv_id= (empty=1)
+Dec 19 03:39:58 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 |  - checking sim = 1.000 (496/496) > 0.100
+Dec 19 03:39:58 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 1.000 (> 0.100 thold), f_keep = 0.941
+Dec 19 03:39:58 runnervmdxvd2 ollama[5180]: srv   find_better:  - looking for better prompt, base f_keep = 0.941, f_sim = 1.000
+Dec 19 03:39:58 runnervmdxvd2 ollama[5180]: srv   find_better:    - prompt with length     734, lcp =     197, f_keep = 0.268, f_sim = 0.397
+Dec 19 03:39:58 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 19 03:39:58 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 19 03:39:58 runnervmdxvd2 ollama[5180]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 19 03:39:58 runnervmdxvd2 ollama[5180]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 19 03:39:58 runnervmdxvd2 ollama[5180]:         top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+Dec 19 03:39:58 runnervmdxvd2 ollama[5180]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 19 03:39:58 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task 180 | processing task, is_child = 0
+Dec 19 03:39:58 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 180 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 496
+Dec 19 03:39:58 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 180 | need to evaluate at least 1 token for each active slot (n_past = 496, task.n_tokens() = 496)
+Dec 19 03:39:58 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 180 | n_past was set to 495
+Dec 19 03:39:58 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 180 | cached n_tokens = 495, memory_seq_rm [495, end)
+Dec 19 03:39:58 runnervmdxvd2 ollama[5180]: slot init_sampler: id  0 | task 180 | init sampler, took 0.09 ms, tokens: text = 496, total = 496
+Dec 19 03:40:03 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 180 | prompt eval time =      82.24 ms /     1 tokens (   82.24 ms per token,    12.16 tokens per second)
+Dec 19 03:40:03 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 180 |        eval time =    5259.82 ms /    63 tokens (   84.84 ms per token,    11.79 tokens per second)
+Dec 19 03:40:03 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 180 |       total time =    5342.06 ms /    64 tokens
+Dec 19 03:40:03 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 180 |    graphs reused =        233
+Dec 19 03:40:03 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 180 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 19 03:40:03 runnervmdxvd2 ollama[5180]: slot      release: id  0 | task 180 | stop processing: n_tokens = 558, truncated = 0
+Dec 19 03:40:03 runnervmdxvd2 ollama[5180]: srv  update_slots: all slots are idle
+Dec 19 03:40:03 runnervmdxvd2 ollama[5180]: [GIN] 2026/12/19 - 03:40:03 | 200 |    5.34s |       127.0.0.1 | POST     "/api/chat"
+Dec 19 03:40:03 runnervmdxvd2 ollama[5180]: srv  server_strea: conv_id= (empty=1)
+Dec 19 03:40:03 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 |  - checking sim = 1.000 (496/496) > 0.100
+Dec 19 03:40:03 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 1.000 (> 0.100 thold), f_keep = 0.889
+Dec 19 03:40:03 runnervmdxvd2 ollama[5180]: srv   find_better:  - looking for better prompt, base f_keep = 0.889, f_sim = 1.000
+Dec 19 03:40:03 runnervmdxvd2 ollama[5180]: srv   find_better:    - prompt with length     734, lcp =     197, f_keep = 0.268, f_sim = 0.397
+Dec 19 03:40:03 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 19 03:40:03 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 19 03:40:03 runnervmdxvd2 ollama[5180]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 19 03:40:03 runnervmdxvd2 ollama[5180]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 19 03:40:03 runnervmdxvd2 ollama[5180]:         top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+Dec 19 03:40:03 runnervmdxvd2 ollama[5180]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 19 03:40:03 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task 244 | processing task, is_child = 0
+Dec 19 03:40:03 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 244 | new prompt, n_ctx_slot = 8192, n_keep = 4, task.n_tokens = 496
+Dec 19 03:40:03 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 244 | need to evaluate at least 1 token for each active slot (n_past = 496, task.n_tokens() = 496)
+Dec 19 03:40:03 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 244 | n_past was set to 495
+Dec 19 03:40:03 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 244 | cached n_tokens = 495, memory_seq_rm [495, end)
+Dec 19 03:40:03 runnervmdxvd2 ollama[5180]: slot init_sampler: id  0 | task 244 | init sampler, took 0.09 ms, tokens: text = 496, total = 496
+Dec 19 03:40:07 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 244 | prompt eval time =      85.71 ms /     1 tokens (   85.71 ms per token,    11.67 tokens per second)
+Dec 19 03:40:07 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 244 |        eval time =    3979.55 ms /    47 tokens (   86.51 ms per token,    11.56 tokens per second)
+Dec 19 03:40:07 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 244 |       total time =    4065.26 ms /    48 tokens
+Dec 19 03:40:07 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 244 |    graphs reused =        278
+Dec 19 03:40:07 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 244 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 19 03:40:07 runnervmdxvd2 ollama[5180]: slot      release: id  0 | task 244 | stop processing: n_tokens = 542, truncated = 0
+Dec 19 03:40:07 runnervmdxvd2 ollama[5180]: srv  update_slots: all slots are idle
+Dec 19 03:40:07 runnervmdxvd2 ollama[5180]: [GIN] 2026/12/19 - 03:40:07 | 200 |    4.06s |       127.0.0.1 | POST     "/api/chat"
+Dec 19 03:40:23 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:40:23.758Z level=INFO source=sched.go:318 msg="reloading model" reason="runner options changed" runner.name=registry.ollama.ai/library/qwen2.5:3b runner.pid=6679 runner.num_ctx=8192 runner.size="2.3 GiB" runner.vram="0 B" runner.parallel=1 runner.model=/usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6
+Dec 19 03:40:23 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:40:23.997Z level=INFO source=sched.go:1204 msg="disabling mmap for llama-server load by default" model=/usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6 reason=cpu
+Dec 19 03:40:23 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:40:23.997Z level=INFO source=server.go:108 msg="using llama-server for model" model=/usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6
+Dec 19 03:40:23 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:40:23.998Z level=INFO source=llama_server.go:494 msg="starting llama-server" cmd="/usr/local/lib/ollama/llama-server --model /usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6 --port 39653 --host 127.0.0.1 --no-webui --offline -c 16384 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --load-mode none --flash-attn auto -b 1024 -ub 1024 --context-shift --keep 4"
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:40:23.998Z level=INFO source=sched.go:676 msg="system memory" total="15.6 GiB" free="13.3 GiB" free_swap="3.0 GiB"
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:40:23.998Z level=INFO source=llama_server.go:1151 msg="loading model via llama-server" model=/usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:40:23.998Z level=INFO source=llama_server.go:1404 msg="waiting for llama-server to start responding"
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:40:23.998Z level=INFO source=llama_server.go:1459 msg="waiting for llama-server to become available" status="llm server not responding"
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: srv  llama_server: initializing ...
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: load_backend: loaded CPU backend from /usr/local/lib/ollama/libggml-cpu-haswell.so
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: cmn  common_param: common_params_print_info: build 1 (3ea58b123) with GNU 13.3.1 for Linux x86_64
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: cmn  common_param: common_params_print_info: verbosity = 4 (adjust with the `-lv N` CLI arg)
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: cmn  common_param: device_info:
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: cmn  common_param:   - CPU     : AMD EPYC 7763 64-Core Processor (15983 MiB, 15983 MiB free)
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: cmn  common_param: system_info: n_threads = 2 (n_threads_batch = 2) / 4 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | REPACK = 1 |
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: srv  init_listene: The UI is disabled
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: srv  init_listene: Use --ui/--no-ui (or deprecated --webui/--no-webui) to enable/disable
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: srv          init: using 5 threads for HTTP server
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: srv    load_model: loading model '/usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6'
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: srv    load_model: local path '/usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6'
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: cmn  common_fit_a: fitting params to device memory ...
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: cmn  common_fit_a: (for bugs during this step try to reproduce them with -fit off, or provide --verbose logs if the bug only occurs with -fit on)
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: common_params_fit_impl: getting device memory data for initial parameters:
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: common_memory_breakdown_print: | memory breakdown [MiB] | total   free    self   model   context   compute    unaccounted |
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: common_memory_breakdown_print: |   - Host               |                 1346 =   569 +     576 +     201                |
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: common_memory_breakdown_print: |   - CPU_REPACK         |                 1265 =  1265 +       0 +       0                |
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: common_params_fit_impl: projected to use 1346 MiB of host memory vs. 15983 MiB of total host memory
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: common_params_fit_impl: will leave 14637 >= 1024 MiB of system memory, no changes needed
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: common_fit_params: successfully fit params to free device memory
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: common_fit_params: fitting params to free memory took 0.16 seconds
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: llama_model_loader: loaded meta data with 35 key-value pairs and 434 tensors from /usr/share/ollama/.ollama/models/blobs/sha256-5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6 (version GGUF V3 (latest))
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv   0:                       general.architecture str              = qwen2
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv   1:                               general.type str              = model
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv   2:                               general.name str              = Qwen2.5 3B Instruct
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv   3:                           general.finetune str              = Instruct
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv   4:                           general.basename str              = Qwen2.5
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv   5:                         general.size_label str              = 3B
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv   6:                            general.license str              = other
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv   7:                       general.license.name str              = qwen-research
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv   8:                       general.license.link str              = https://huggingface.co/Qwen/Qwen2.5-3...
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv   9:                   general.base_model.count u32              = 1
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  10:                  general.base_model.0.name str              = Qwen2.5 3B
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  11:          general.base_model.0.organization str              = Qwen
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  12:              general.base_model.0.repo_url str              = https://huggingface.co/Qwen/Qwen2.5-3B
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  13:                               general.tags arr[str,2]       = ["chat", "text-generation"]
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  14:                          general.languages arr[str,1]       = ["en"]
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  15:                          qwen2.block_count u32              = 36
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  16:                       qwen2.context_length u32              = 32768
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  17:                     qwen2.embedding_length u32              = 2048
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  18:                  qwen2.feed_forward_length u32              = 11008
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  19:                 qwen2.attention.head_count u32              = 16
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  20:              qwen2.attention.head_count_kv u32              = 2
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  21:                       qwen2.rope.freq_base f32              = 1000000.000000
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  22:     qwen2.attention.layer_norm_rms_epsilon f32              = 0.000001
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  23:                          general.file_type u32              = 15
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  24:                       tokenizer.ggml.model str              = gpt2
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  25:                         tokenizer.ggml.pre str              = qwen2
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  26:                      tokenizer.ggml.tokens arr[str,151936]  = ["!", "\"", "#", "$", "%", "&", "'", ...
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  27:                  tokenizer.ggml.token_type arr[i32,151936]  = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, ...
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  28:                      tokenizer.ggml.merges arr[str,151387]  = ["Ġ Ġ", "ĠĠ ĠĠ", "i n", "Ġ t",...
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  29:                tokenizer.ggml.eos_token_id u32              = 151645
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  30:            tokenizer.ggml.padding_token_id u32              = 151643
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  31:                tokenizer.ggml.bos_token_id u32              = 151643
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  32:               tokenizer.ggml.add_bos_token bool             = false
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  33:                    tokenizer.chat_template str              = {%- if tools %}\n    {{- '<|im_start|>...
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: llama_model_loader: - kv  34:               general.quantization_version u32              = 2
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: llama_model_loader: - type  f32:  181 tensors
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: llama_model_loader: - type q4_K:  216 tensors
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: llama_model_loader: - type q6_K:   37 tensors
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: file format = GGUF V3 (latest)
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: file type   = Q4_K - Medium
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: file size   = 1.79 GiB (4.99 BPW)
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: load: 0 unused tokens
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:40:24.249Z level=INFO source=llama_server.go:1459 msg="waiting for llama-server to become available" status="llm server loading model"
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: load: printing all EOG tokens:
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: load:   - 128247 ('</s>')
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: load:   - 151643 ('<|endoftext|>')
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: load:   - 151645 ('<|im_end|>')
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: load:   - 151662 ('<|fim_pad|>')
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: load:   - 151663 ('<|repo_name|>')
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: load:   - 151664 ('<|file_sep|>')
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: load: special tokens cache size = 23
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: load: token to piece cache size = 0.9310 MB
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: arch                  = qwen2
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: vocab_only            = 0
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: no_alloc              = 0
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: n_ctx_train           = 32768
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: n_embd_inp            = 2048
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: n_embd                = 2048
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: n_embd_out            = 2048
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: n_layer               = 36
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: n_layer_all           = 36
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: n_head                = 16
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: n_head_kv             = 2
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: n_rot                 = 128
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: n_swa                 = 0
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: is_swa_any            = 0
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: non_causal_type       = 0
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: n_embd_head_k         = 128
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: n_embd_head_v         = 128
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: n_gqa                 = 8
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: n_embd_k_gqa          = 256
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: n_embd_v_gqa          = 256
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: f_norm_eps            = 0.0e+00
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: f_norm_rms_eps        = 1.0e-06
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: f_clamp_kqv           = 0.0e+00
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: f_max_alibi_bias      = 0.0e+00
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: f_logit_scale         = 0.0e+00
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: f_attn_scale          = 0.0e+00
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: f_attn_value_scale    = 0.0000
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: n_ff                  = 11008
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: n_expert              = 0
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: n_expert_used         = 0
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: n_expert_groups       = 0
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: n_group_used          = 0
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: causal attn           = 1
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: pooling type          = -1
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: rope type             = 2
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: rope scaling          = linear
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: freq_base_train       = 1000000.0
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: freq_scale_train      = 1
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: n_ctx_orig_yarn       = 32768
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: rope_yarn_log_mul     = 0.0000
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: rope_finetuned        = unknown
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: model type            = 3B
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: model params          = 3.09 B
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: general.name          = Qwen2.5 3B Instruct
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: vocab type            = BPE
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: n_vocab               = 151936
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: n_merges              = 151387
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: BOS token             = 151643 '<|endoftext|>'
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: EOS token             = 151645 '<|im_end|>'
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: EOT token             = 151645 '<|im_end|>'
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: PAD token             = 151643 '<|endoftext|>'
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: LF token              = 198 'Ċ'
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: FIM PRE token         = 151659 '<|fim_prefix|>'
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: FIM SUF token         = 151661 '<|fim_suffix|>'
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: FIM MID token         = 151660 '<|fim_middle|>'
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: FIM PAD token         = 151662 '<|fim_pad|>'
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: FIM REP token         = 151663 '<|repo_name|>'
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: FIM SEP token         = 151664 '<|file_sep|>'
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: EOG token             = 128247 '</s>'
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: EOG token             = 151643 '<|endoftext|>'
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: EOG token             = 151645 '<|im_end|>'
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: EOG token             = 151662 '<|fim_pad|>'
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: EOG token             = 151663 '<|repo_name|>'
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: EOG token             = 151664 '<|file_sep|>'
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: print_info: max token length      = 256
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: load_tensors: loading model tensors, this can take a while... (load_mode = none)
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: load_tensors:          CPU model buffer size =   569.19 MiB
+Dec 19 03:40:24 runnervmdxvd2 ollama[5180]: load_tensors:   CPU_REPACK model buffer size =  1265.62 MiB
+Dec 19 03:40:25 runnervmdxvd2 ollama[5180]: cmn  common_init_: added </s> logit bias = -inf
+Dec 19 03:40:25 runnervmdxvd2 ollama[5180]: cmn  common_init_: added <|endoftext|> logit bias = -inf
+Dec 19 03:40:25 runnervmdxvd2 ollama[5180]: cmn  common_init_: added <|im_end|> logit bias = -inf
+Dec 19 03:40:25 runnervmdxvd2 ollama[5180]: cmn  common_init_: added <|fim_pad|> logit bias = -inf
+Dec 19 03:40:25 runnervmdxvd2 ollama[5180]: cmn  common_init_: added <|repo_name|> logit bias = -inf
+Dec 19 03:40:25 runnervmdxvd2 ollama[5180]: cmn  common_init_: added <|file_sep|> logit bias = -inf
+Dec 19 03:40:25 runnervmdxvd2 ollama[5180]: llama_context: constructing llama_context
+Dec 19 03:40:25 runnervmdxvd2 ollama[5180]: llama_context: n_seq_max             = 1
+Dec 19 03:40:25 runnervmdxvd2 ollama[5180]: llama_context: n_ctx                 = 16384
+Dec 19 03:40:25 runnervmdxvd2 ollama[5180]: llama_context: n_ctx_seq             = 16384
+Dec 19 03:40:25 runnervmdxvd2 ollama[5180]: llama_context: n_batch               = 1024
+Dec 19 03:40:25 runnervmdxvd2 ollama[5180]: llama_context: n_ubatch              = 1024
+Dec 19 03:40:25 runnervmdxvd2 ollama[5180]: llama_context: causal_attn           = 1
+Dec 19 03:40:25 runnervmdxvd2 ollama[5180]: llama_context: flash_attn            = auto
+Dec 19 03:40:25 runnervmdxvd2 ollama[5180]: llama_context: kv_unified            = false
+Dec 19 03:40:25 runnervmdxvd2 ollama[5180]: llama_context: freq_base             = 1000000.0
+Dec 19 03:40:25 runnervmdxvd2 ollama[5180]: llama_context: freq_scale            = 1
+Dec 19 03:40:25 runnervmdxvd2 ollama[5180]: llama_context: n_rs_seq              = 0
+Dec 19 03:40:25 runnervmdxvd2 ollama[5180]: llama_context: rs_replay             = false
+Dec 19 03:40:25 runnervmdxvd2 ollama[5180]: llama_context: n_outputs_max         = 1
+Dec 19 03:40:25 runnervmdxvd2 ollama[5180]: llama_context: n_outputs_max_per_seq = 1
+Dec 19 03:40:25 runnervmdxvd2 ollama[5180]: llama_context: n_ctx_seq (16384) < n_ctx_train (32768) -- the full capacity of the model will not be utilized
+Dec 19 03:40:25 runnervmdxvd2 ollama[5180]: llama_context:        CPU  output buffer size =     0.58 MiB
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: llama_kv_cache:        CPU KV buffer size =   576.00 MiB
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: llama_kv_cache: size =  576.00 MiB ( 16384 cells,  36 layers,  1/1 seqs), K (f16):  288.00 MiB, V (f16):  288.00 MiB
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: llama_kv_cache: n_rot_k = 0, n_embd_head_k_all = 128
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: llama_kv_cache: n_rot_v = 0, n_embd_head_k_all = 128
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: sched_reserve: reserving ...
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: resolve_fused_ops: Flash Attention enabled
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: resolve_fused_ops: resolving fused DeepSeek V4 HC support:
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: resolve_fused_ops: fused DeepSeek V4 HC pre enabled
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: resolve_fused_ops: fused DeepSeek V4 HC comb enabled
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: resolve_fused_ops: fused DeepSeek V4 HC post enabled
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: sched_reserve:        CPU compute buffer size =   201.04 MiB
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: sched_reserve: graph: nodes = 1233, splits = 1, input objects = 4, input tensors = 9
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: sched_reserve: reserve took 4.79 ms, sched copies = 1
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: cmn          init: llama threadpool init, n_threads = 2
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: cmn  common_init_: warming up the model with an empty run - please wait ... (--no-warmup to disable)
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: srv    load_model: initializing, n_slots = 1, n_ctx_slot = 16384, kv_unified = 'false'
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: spec common_specu: no implementations specified for speculative decoding
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: srv    load_model: prompt sharing between slots is disabled: single slot
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: slot   load_model: id  0 | task -1 | new slot, n_ctx = 16384
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: srv    load_model: prompt cache is enabled, size limit: 8192 MiB
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: srv    load_model: use `--cache-ram 0` to disable the prompt cache
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: srv    load_model: for more info see https://github.com/ggml-org/llama.cpp/pull/16391
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: srv    load_model: context checkpoints enabled, max = 32, min spacing = 8192
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: srv          init: idle slots will be saved to prompt cache upon starting a new task
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: srv          init: init: chat template, example_format: '<|im_start|>system
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: You are a helpful assistant<|im_end|>
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: <|im_start|>user
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: Hello<|im_end|>
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: <|im_start|>assistant
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: Hi there<|im_end|>
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: <|im_start|>user
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: How are you?<|im_end|>
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: <|im_start|>assistant
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: '
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: srv          init: init: chat template, thinking = 0
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: srv          init: preserve_reasoning kwarg: not supported by template
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: srv  server_run_i: model loaded
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: srv  server_on_li: listening on http://localhost:39653
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: srv  update_slots: all slots are idle
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:40:26.510Z level=INFO source=llama_server.go:1471 msg="llama-server started in 2.51 seconds"
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:40:26.510Z level=INFO source=images.go:431 msg="template selection" model=registry.ollama.ai/library/qwen2.5:3b selected=go_template renderer="" parser="" go_template="[completion tools]" chat_template="[tools completion]" harmony=null renderer_parser=null
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:40:26.510Z level=INFO source=sched.go:803 msg="loaded runners" count=1
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:40:26.510Z level=INFO source=llama_server.go:1404 msg="waiting for llama-server to start responding"
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: time=2026-12-19T03:40:26.511Z level=INFO source=llama_server.go:1471 msg="llama-server started in 2.51 seconds"
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: srv  server_strea: conv_id= (empty=1)
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 |  - skipping, slot is empty
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: srv  update_promp: updating prompt cache
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: srv   find_better:  - looking for better prompt, base f_keep = -1.000, f_sim = 0.000
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: srv        update:  - cache state: 0 prompts, 0.000 MiB (limits: 8192.000 MiB, 16384 tokens, 8589934592 est)
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: srv  update_promp: prompt cache update took 0.02 ms
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]:         top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 0 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 3001
+Dec 19 03:40:26 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 0 | cached n_tokens = 0, memory_seq_rm [0, end)
+Dec 19 03:40:58 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =   1024, progress = 0.34, t =  32.37 s / 31.63 tokens per second
+Dec 19 03:40:58 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 0 | cached n_tokens = 1024, memory_seq_rm [1024, end)
+Dec 19 03:41:34 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 0 | prompt processing, n_tokens =   2048, progress = 0.68, t =  68.23 s / 30.02 tokens per second
+Dec 19 03:41:34 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 0 | cached n_tokens = 2048, memory_seq_rm [2048, end)
+Dec 19 03:41:34 runnervmdxvd2 ollama[5180]: slot init_sampler: id  0 | task 0 | init sampler, took 0.44 ms, tokens: text = 3001, total = 3001
+Dec 19 03:42:16 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 0 | prompt eval time =  105077.48 ms /  3001 tokens (   35.01 ms per token,    28.56 tokens per second)
+Dec 19 03:42:16 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 0 |        eval time =    4868.91 ms /    44 tokens (  113.23 ms per token,     8.83 tokens per second)
+Dec 19 03:42:16 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 0 |       total time =  109946.39 ms /  3045 tokens
+Dec 19 03:42:16 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 0 |    graphs reused =         43
+Dec 19 03:42:16 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 0 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 19 03:42:16 runnervmdxvd2 ollama[5180]: slot      release: id  0 | task 0 | stop processing: n_tokens = 3044, truncated = 0
+Dec 19 03:42:16 runnervmdxvd2 ollama[5180]: srv  update_slots: all slots are idle
+Dec 19 03:42:16 runnervmdxvd2 ollama[5180]: [GIN] 2026/12/19 - 03:42:16 | 200 |    1m50s |       127.0.0.1 | POST     "/api/chat"
+Dec 19 03:42:18 runnervmdxvd2 ollama[5180]: srv  server_strea: conv_id= (empty=1)
+Dec 19 03:42:18 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 |  - checking sim = 0.983 (3014/3067) > 0.100
+Dec 19 03:42:18 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.983 (> 0.100 thold), f_keep = 0.990
+Dec 19 03:42:18 runnervmdxvd2 ollama[5180]: srv   find_better:  - looking for better prompt, base f_keep = 0.990, f_sim = 0.983
+Dec 19 03:42:18 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 19 03:42:18 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 19 03:42:18 runnervmdxvd2 ollama[5180]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 19 03:42:18 runnervmdxvd2 ollama[5180]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 19 03:42:18 runnervmdxvd2 ollama[5180]:         top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+Dec 19 03:42:18 runnervmdxvd2 ollama[5180]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 19 03:42:18 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task 47 | processing task, is_child = 0
+Dec 19 03:42:18 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 47 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 3067
+Dec 19 03:42:18 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 47 | cached n_tokens = 3014, memory_seq_rm [3014, end)
+Dec 19 03:42:18 runnervmdxvd2 ollama[5180]: slot init_sampler: id  0 | task 47 | init sampler, took 0.54 ms, tokens: text = 3067, total = 3067
+Dec 19 03:42:21 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 47 | prompt eval time =    3476.05 ms /    53 tokens (   65.59 ms per token,    15.25 tokens per second)
+Dec 19 03:42:21 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 47 |        eval time =     115.04 ms /     2 tokens (  115.04 ms per token,     8.69 tokens per second)
+Dec 19 03:42:21 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 47 |       total time =    3591.08 ms /    55 tokens
+Dec 19 03:42:21 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 47 |    graphs reused =         43
+Dec 19 03:42:21 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 47 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 19 03:42:21 runnervmdxvd2 ollama[5180]: slot      release: id  0 | task 47 | stop processing: n_tokens = 3068, truncated = 0
+Dec 19 03:42:21 runnervmdxvd2 ollama[5180]: srv  update_slots: all slots are idle
+Dec 19 03:42:21 runnervmdxvd2 ollama[5180]: [GIN] 2026/12/19 - 03:42:21 | 200 |     3.6s |       127.0.0.1 | POST     "/api/chat"
+Dec 19 03:42:41 runnervmdxvd2 ollama[5180]: srv  server_strea: conv_id= (empty=1)
+Dec 19 03:42:41 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 |  - checking sim = 0.972 (3068/3155) > 0.100
+Dec 19 03:42:41 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.972 (> 0.100 thold), f_keep = 1.000
+Dec 19 03:42:41 runnervmdxvd2 ollama[5180]: srv   find_better:  - looking for better prompt, base f_keep = 1.000, f_sim = 0.972
+Dec 19 03:42:41 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 19 03:42:41 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 19 03:42:41 runnervmdxvd2 ollama[5180]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 19 03:42:41 runnervmdxvd2 ollama[5180]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 19 03:42:41 runnervmdxvd2 ollama[5180]:         top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+Dec 19 03:42:41 runnervmdxvd2 ollama[5180]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 19 03:42:41 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task 50 | processing task, is_child = 0
+Dec 19 03:42:41 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 50 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 3155
+Dec 19 03:42:41 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 50 | cached n_tokens = 3068, memory_seq_rm [3068, end)
+Dec 19 03:42:41 runnervmdxvd2 ollama[5180]: slot init_sampler: id  0 | task 50 | init sampler, took 0.56 ms, tokens: text = 3155, total = 3155
+Dec 19 03:42:51 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 50 | prompt eval time =    3853.20 ms /    87 tokens (   44.29 ms per token,    22.58 tokens per second)
+Dec 19 03:42:51 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 50 |        eval time =    5414.38 ms /    47 tokens (  117.70 ms per token,     8.50 tokens per second)
+Dec 19 03:42:51 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 50 |       total time =    9267.58 ms /   134 tokens
+Dec 19 03:42:51 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 50 |    graphs reused =         88
+Dec 19 03:42:51 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 50 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 19 03:42:51 runnervmdxvd2 ollama[5180]: slot      release: id  0 | task 50 | stop processing: n_tokens = 3201, truncated = 0
+Dec 19 03:42:51 runnervmdxvd2 ollama[5180]: srv  update_slots: all slots are idle
+Dec 19 03:42:51 runnervmdxvd2 ollama[5180]: [GIN] 2026/12/19 - 03:42:51 | 200 |    9.28s |       127.0.0.1 | POST     "/api/chat"
+Dec 19 03:42:52 runnervmdxvd2 ollama[5180]: srv  server_strea: conv_id= (empty=1)
+Dec 19 03:42:52 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 |  - checking sim = 0.989 (3183/3219) > 0.100
+Dec 19 03:42:52 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.989 (> 0.100 thold), f_keep = 0.994
+Dec 19 03:42:52 runnervmdxvd2 ollama[5180]: srv   find_better:  - looking for better prompt, base f_keep = 0.994, f_sim = 0.989
+Dec 19 03:42:52 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 19 03:42:52 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 19 03:42:52 runnervmdxvd2 ollama[5180]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 19 03:42:52 runnervmdxvd2 ollama[5180]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 19 03:42:52 runnervmdxvd2 ollama[5180]:         top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+Dec 19 03:42:52 runnervmdxvd2 ollama[5180]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 19 03:42:52 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task 98 | processing task, is_child = 0
+Dec 19 03:42:52 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 98 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 3219
+Dec 19 03:42:52 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 98 | cached n_tokens = 3183, memory_seq_rm [3183, end)
+Dec 19 03:42:52 runnervmdxvd2 ollama[5180]: slot init_sampler: id  0 | task 98 | init sampler, took 0.58 ms, tokens: text = 3219, total = 3219
+Dec 19 03:42:56 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 98 | prompt eval time =    2449.42 ms /    36 tokens (   68.04 ms per token,    14.70 tokens per second)
+Dec 19 03:42:56 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 98 |        eval time =    2116.56 ms /    19 tokens (  117.59 ms per token,     8.50 tokens per second)
+Dec 19 03:42:56 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 98 |       total time =    4565.98 ms /    55 tokens
+Dec 19 03:42:56 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 98 |    graphs reused =        105
+Dec 19 03:42:56 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 98 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 19 03:42:56 runnervmdxvd2 ollama[5180]: slot      release: id  0 | task 98 | stop processing: n_tokens = 3237, truncated = 0
+Dec 19 03:42:56 runnervmdxvd2 ollama[5180]: srv  update_slots: all slots are idle
+Dec 19 03:42:56 runnervmdxvd2 ollama[5180]: [GIN] 2026/12/19 - 03:42:56 | 200 |    4.57s |       127.0.0.1 | POST     "/api/chat"
+Dec 19 03:43:19 runnervmdxvd2 ollama[5180]: srv  server_strea: conv_id= (empty=1)
+Dec 19 03:43:19 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 |  - checking sim = 0.948 (2844/3001) > 0.100
+Dec 19 03:43:19 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.948 (> 0.100 thold), f_keep = 0.879
+Dec 19 03:43:19 runnervmdxvd2 ollama[5180]: srv   find_better:  - looking for better prompt, base f_keep = 0.879, f_sim = 0.948
+Dec 19 03:43:19 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 19 03:43:19 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 19 03:43:19 runnervmdxvd2 ollama[5180]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 19 03:43:19 runnervmdxvd2 ollama[5180]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 19 03:43:19 runnervmdxvd2 ollama[5180]:         top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+Dec 19 03:43:19 runnervmdxvd2 ollama[5180]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 19 03:43:19 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task 118 | processing task, is_child = 0
+Dec 19 03:43:19 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 118 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 3001
+Dec 19 03:43:19 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 118 | cached n_tokens = 2844, memory_seq_rm [2844, end)
+Dec 19 03:43:19 runnervmdxvd2 ollama[5180]: slot init_sampler: id  0 | task 118 | init sampler, took 0.58 ms, tokens: text = 3001, total = 3001
+Dec 19 03:43:31 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 118 | prompt eval time =    6670.08 ms /   157 tokens (   42.48 ms per token,    23.54 tokens per second)
+Dec 19 03:43:31 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 118 |        eval time =    4738.90 ms /    44 tokens (  110.21 ms per token,     9.07 tokens per second)
+Dec 19 03:43:31 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 118 |       total time =   11408.98 ms /   201 tokens
+Dec 19 03:43:31 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 118 |    graphs reused =        147
+Dec 19 03:43:31 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 118 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 19 03:43:31 runnervmdxvd2 ollama[5180]: slot      release: id  0 | task 118 | stop processing: n_tokens = 3044, truncated = 0
+Dec 19 03:43:31 runnervmdxvd2 ollama[5180]: srv  update_slots: all slots are idle
+Dec 19 03:43:31 runnervmdxvd2 ollama[5180]: [GIN] 2026/12/19 - 03:43:31 | 200 |   11.42s |       127.0.0.1 | POST     "/api/chat"
+Dec 19 03:43:33 runnervmdxvd2 ollama[5180]: srv  server_strea: conv_id= (empty=1)
+Dec 19 03:43:33 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 |  - checking sim = 0.983 (3014/3067) > 0.100
+Dec 19 03:43:33 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.983 (> 0.100 thold), f_keep = 0.990
+Dec 19 03:43:33 runnervmdxvd2 ollama[5180]: srv   find_better:  - looking for better prompt, base f_keep = 0.990, f_sim = 0.983
+Dec 19 03:43:33 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 19 03:43:33 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 19 03:43:33 runnervmdxvd2 ollama[5180]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 19 03:43:33 runnervmdxvd2 ollama[5180]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 19 03:43:33 runnervmdxvd2 ollama[5180]:         top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+Dec 19 03:43:33 runnervmdxvd2 ollama[5180]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 19 03:43:33 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task 163 | processing task, is_child = 0
+Dec 19 03:43:33 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 163 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 3067
+Dec 19 03:43:33 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 163 | cached n_tokens = 3014, memory_seq_rm [3014, end)
+Dec 19 03:43:33 runnervmdxvd2 ollama[5180]: slot init_sampler: id  0 | task 163 | init sampler, took 0.55 ms, tokens: text = 3067, total = 3067
+Dec 19 03:43:36 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 163 | prompt eval time =    3432.64 ms /    53 tokens (   64.77 ms per token,    15.44 tokens per second)
+Dec 19 03:43:36 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 163 |        eval time =     220.14 ms /     3 tokens (  110.07 ms per token,     9.09 tokens per second)
+Dec 19 03:43:36 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 163 |       total time =    3652.78 ms /    56 tokens
+Dec 19 03:43:36 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 163 |    graphs reused =        148
+Dec 19 03:43:36 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 163 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 19 03:43:36 runnervmdxvd2 ollama[5180]: slot      release: id  0 | task 163 | stop processing: n_tokens = 3069, truncated = 0
+Dec 19 03:43:36 runnervmdxvd2 ollama[5180]: srv  update_slots: all slots are idle
+Dec 19 03:43:36 runnervmdxvd2 ollama[5180]: [GIN] 2026/12/19 - 03:43:36 | 200 |    3.66s |       127.0.0.1 | POST     "/api/chat"
+Dec 19 03:43:56 runnervmdxvd2 ollama[5180]: srv  server_strea: conv_id= (empty=1)
+Dec 19 03:43:56 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 |  - checking sim = 0.972 (3069/3156) > 0.100
+Dec 19 03:43:56 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.972 (> 0.100 thold), f_keep = 1.000
+Dec 19 03:43:56 runnervmdxvd2 ollama[5180]: srv   find_better:  - looking for better prompt, base f_keep = 1.000, f_sim = 0.972
+Dec 19 03:43:56 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 19 03:43:56 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 19 03:43:56 runnervmdxvd2 ollama[5180]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 19 03:43:56 runnervmdxvd2 ollama[5180]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 19 03:43:56 runnervmdxvd2 ollama[5180]:         top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+Dec 19 03:43:56 runnervmdxvd2 ollama[5180]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 19 03:43:56 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task 167 | processing task, is_child = 0
+Dec 19 03:43:56 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 167 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 3156
+Dec 19 03:43:56 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 167 | cached n_tokens = 3069, memory_seq_rm [3069, end)
+Dec 19 03:43:56 runnervmdxvd2 ollama[5180]: slot init_sampler: id  0 | task 167 | init sampler, took 0.98 ms, tokens: text = 3156, total = 3156
+Dec 19 03:44:05 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 167 | prompt eval time =    3811.21 ms /    87 tokens (   43.81 ms per token,    22.83 tokens per second)
+Dec 19 03:44:05 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 167 |        eval time =    4998.72 ms /    44 tokens (  116.25 ms per token,     8.60 tokens per second)
+Dec 19 03:44:05 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 167 |       total time =    8809.93 ms /   131 tokens
+Dec 19 03:44:05 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 167 |    graphs reused =        190
+Dec 19 03:44:05 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 167 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 19 03:44:05 runnervmdxvd2 ollama[5180]: slot      release: id  0 | task 167 | stop processing: n_tokens = 3199, truncated = 0
+Dec 19 03:44:05 runnervmdxvd2 ollama[5180]: srv  update_slots: all slots are idle
+Dec 19 03:44:05 runnervmdxvd2 ollama[5180]: [GIN] 2026/12/19 - 03:44:05 | 200 |    8.82s |       127.0.0.1 | POST     "/api/chat"
+Dec 19 03:44:06 runnervmdxvd2 ollama[5180]: srv  server_strea: conv_id= (empty=1)
+Dec 19 03:44:06 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 |  - checking sim = 0.989 (3184/3220) > 0.100
+Dec 19 03:44:06 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.989 (> 0.100 thold), f_keep = 0.995
+Dec 19 03:44:06 runnervmdxvd2 ollama[5180]: srv   find_better:  - looking for better prompt, base f_keep = 0.995, f_sim = 0.989
+Dec 19 03:44:06 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 19 03:44:06 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 19 03:44:06 runnervmdxvd2 ollama[5180]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 19 03:44:06 runnervmdxvd2 ollama[5180]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 19 03:44:06 runnervmdxvd2 ollama[5180]:         top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+Dec 19 03:44:06 runnervmdxvd2 ollama[5180]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 19 03:44:06 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task 212 | processing task, is_child = 0
+Dec 19 03:44:06 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 212 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 3220
+Dec 19 03:44:06 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 212 | cached n_tokens = 3184, memory_seq_rm [3184, end)
+Dec 19 03:44:06 runnervmdxvd2 ollama[5180]: slot init_sampler: id  0 | task 212 | init sampler, took 0.61 ms, tokens: text = 3220, total = 3220
+Dec 19 03:44:20 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 212 | n_gen =    100, tg =   8.49 t/s, tg_3s =   8.58 t/s
+Dec 19 03:44:20 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 212 | prompt eval time =    2477.48 ms /    36 tokens (   68.82 ms per token,    14.53 tokens per second)
+Dec 19 03:44:20 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 212 |        eval time =   11768.88 ms /   101 tokens (  117.69 ms per token,     8.50 tokens per second)
+Dec 19 03:44:20 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 212 |       total time =   14246.36 ms /   137 tokens
+Dec 19 03:44:20 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 212 |    graphs reused =        289
+Dec 19 03:44:20 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 212 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 19 03:44:20 runnervmdxvd2 ollama[5180]: slot      release: id  0 | task 212 | stop processing: n_tokens = 3320, truncated = 0
+Dec 19 03:44:20 runnervmdxvd2 ollama[5180]: srv  update_slots: all slots are idle
+Dec 19 03:44:20 runnervmdxvd2 ollama[5180]: [GIN] 2026/12/19 - 03:44:20 | 200 |   14.25s |       127.0.0.1 | POST     "/api/chat"
+Dec 19 03:44:43 runnervmdxvd2 ollama[5180]: srv  server_strea: conv_id= (empty=1)
+Dec 19 03:44:43 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 |  - checking sim = 0.948 (2844/3001) > 0.100
+Dec 19 03:44:43 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.948 (> 0.100 thold), f_keep = 0.857
+Dec 19 03:44:43 runnervmdxvd2 ollama[5180]: srv   find_better:  - looking for better prompt, base f_keep = 0.857, f_sim = 0.948
+Dec 19 03:44:43 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 19 03:44:43 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 19 03:44:43 runnervmdxvd2 ollama[5180]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 19 03:44:43 runnervmdxvd2 ollama[5180]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 19 03:44:43 runnervmdxvd2 ollama[5180]:         top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+Dec 19 03:44:43 runnervmdxvd2 ollama[5180]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 19 03:44:43 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task 314 | processing task, is_child = 0
+Dec 19 03:44:43 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 314 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 3001
+Dec 19 03:44:43 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 314 | cached n_tokens = 2844, memory_seq_rm [2844, end)
+Dec 19 03:44:43 runnervmdxvd2 ollama[5180]: slot init_sampler: id  0 | task 314 | init sampler, took 0.55 ms, tokens: text = 3001, total = 3001
+Dec 19 03:44:54 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 314 | prompt eval time =    6618.83 ms /   157 tokens (   42.16 ms per token,    23.72 tokens per second)
+Dec 19 03:44:54 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 314 |        eval time =    4169.07 ms /    38 tokens (  112.68 ms per token,     8.87 tokens per second)
+Dec 19 03:44:54 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 314 |       total time =   10787.90 ms /   195 tokens
+Dec 19 03:44:54 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 314 |    graphs reused =        325
+Dec 19 03:44:54 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 314 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 19 03:44:54 runnervmdxvd2 ollama[5180]: slot      release: id  0 | task 314 | stop processing: n_tokens = 3038, truncated = 0
+Dec 19 03:44:54 runnervmdxvd2 ollama[5180]: srv  update_slots: all slots are idle
+Dec 19 03:44:54 runnervmdxvd2 ollama[5180]: [GIN] 2026/12/19 - 03:44:54 | 200 |    10.8s |       127.0.0.1 | POST     "/api/chat"
+Dec 19 03:44:56 runnervmdxvd2 ollama[5180]: srv  server_strea: conv_id= (empty=1)
+Dec 19 03:44:56 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 |  - checking sim = 0.984 (3014/3063) > 0.100
+Dec 19 03:44:56 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.984 (> 0.100 thold), f_keep = 0.992
+Dec 19 03:44:56 runnervmdxvd2 ollama[5180]: srv   find_better:  - looking for better prompt, base f_keep = 0.992, f_sim = 0.984
+Dec 19 03:44:56 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 19 03:44:56 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 19 03:44:56 runnervmdxvd2 ollama[5180]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 19 03:44:56 runnervmdxvd2 ollama[5180]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 19 03:44:56 runnervmdxvd2 ollama[5180]:         top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+Dec 19 03:44:56 runnervmdxvd2 ollama[5180]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 19 03:44:56 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task 353 | processing task, is_child = 0
+Dec 19 03:44:56 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 353 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 3063
+Dec 19 03:44:56 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 353 | cached n_tokens = 3014, memory_seq_rm [3014, end)
+Dec 19 03:44:56 runnervmdxvd2 ollama[5180]: slot init_sampler: id  0 | task 353 | init sampler, took 0.53 ms, tokens: text = 3063, total = 3063
+Dec 19 03:44:59 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 353 | prompt eval time =    3178.66 ms /    49 tokens (   64.87 ms per token,    15.42 tokens per second)
+Dec 19 03:44:59 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 353 |        eval time =     225.03 ms /     3 tokens (  112.52 ms per token,     8.89 tokens per second)
+Dec 19 03:44:59 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 353 |       total time =    3403.69 ms /    52 tokens
+Dec 19 03:44:59 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 353 |    graphs reused =        326
+Dec 19 03:44:59 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 353 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 19 03:44:59 runnervmdxvd2 ollama[5180]: slot      release: id  0 | task 353 | stop processing: n_tokens = 3065, truncated = 0
+Dec 19 03:44:59 runnervmdxvd2 ollama[5180]: srv  update_slots: all slots are idle
+Dec 19 03:44:59 runnervmdxvd2 ollama[5180]: [GIN] 2026/12/19 - 03:44:59 | 200 |    3.41s |       127.0.0.1 | POST     "/api/chat"
+Dec 19 03:45:19 runnervmdxvd2 ollama[5180]: srv  server_strea: conv_id= (empty=1)
+Dec 19 03:45:19 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 |  - checking sim = 0.972 (3065/3152) > 0.100
+Dec 19 03:45:19 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.972 (> 0.100 thold), f_keep = 1.000
+Dec 19 03:45:19 runnervmdxvd2 ollama[5180]: srv   find_better:  - looking for better prompt, base f_keep = 1.000, f_sim = 0.972
+Dec 19 03:45:19 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 19 03:45:19 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 19 03:45:19 runnervmdxvd2 ollama[5180]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 19 03:45:19 runnervmdxvd2 ollama[5180]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 19 03:45:19 runnervmdxvd2 ollama[5180]:         top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+Dec 19 03:45:19 runnervmdxvd2 ollama[5180]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 19 03:45:19 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task 357 | processing task, is_child = 0
+Dec 19 03:45:19 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 357 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 3152
+Dec 19 03:45:19 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 357 | cached n_tokens = 3065, memory_seq_rm [3065, end)
+Dec 19 03:45:19 runnervmdxvd2 ollama[5180]: slot init_sampler: id  0 | task 357 | init sampler, took 0.51 ms, tokens: text = 3152, total = 3152
+Dec 19 03:45:27 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 357 | prompt eval time =    3860.50 ms /    87 tokens (   44.37 ms per token,    22.54 tokens per second)
+Dec 19 03:45:27 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 357 |        eval time =    3834.63 ms /    34 tokens (  116.20 ms per token,     8.61 tokens per second)
+Dec 19 03:45:27 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 357 |       total time =    7695.13 ms /   121 tokens
+Dec 19 03:45:27 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 357 |    graphs reused =        358
+Dec 19 03:45:27 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 357 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 19 03:45:27 runnervmdxvd2 ollama[5180]: slot      release: id  0 | task 357 | stop processing: n_tokens = 3185, truncated = 0
+Dec 19 03:45:27 runnervmdxvd2 ollama[5180]: srv  update_slots: all slots are idle
+Dec 19 03:45:27 runnervmdxvd2 ollama[5180]: [GIN] 2026/12/19 - 03:45:27 | 200 |     7.7s |       127.0.0.1 | POST     "/api/chat"
+Dec 19 03:45:28 runnervmdxvd2 ollama[5180]: srv  server_strea: conv_id= (empty=1)
+Dec 19 03:45:28 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 |  - checking sim = 0.990 (3180/3212) > 0.100
+Dec 19 03:45:28 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.990 (> 0.100 thold), f_keep = 0.998
+Dec 19 03:45:28 runnervmdxvd2 ollama[5180]: srv   find_better:  - looking for better prompt, base f_keep = 0.998, f_sim = 0.990
+Dec 19 03:45:28 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 19 03:45:28 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 19 03:45:28 runnervmdxvd2 ollama[5180]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 19 03:45:28 runnervmdxvd2 ollama[5180]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 19 03:45:28 runnervmdxvd2 ollama[5180]:         top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+Dec 19 03:45:28 runnervmdxvd2 ollama[5180]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 19 03:45:28 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task 392 | processing task, is_child = 0
+Dec 19 03:45:28 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 392 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 3212
+Dec 19 03:45:28 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 392 | cached n_tokens = 3180, memory_seq_rm [3180, end)
+Dec 19 03:45:28 runnervmdxvd2 ollama[5180]: slot init_sampler: id  0 | task 392 | init sampler, took 0.57 ms, tokens: text = 3212, total = 3212
+Dec 19 03:45:33 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 392 | prompt eval time =    2116.84 ms /    32 tokens (   66.15 ms per token,    15.12 tokens per second)
+Dec 19 03:45:33 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 392 |        eval time =    2286.80 ms /    21 tokens (  114.34 ms per token,     8.75 tokens per second)
+Dec 19 03:45:33 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 392 |       total time =    4403.64 ms /    53 tokens
+Dec 19 03:45:33 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 392 |    graphs reused =        377
+Dec 19 03:45:33 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 392 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 19 03:45:33 runnervmdxvd2 ollama[5180]: slot      release: id  0 | task 392 | stop processing: n_tokens = 3232, truncated = 0
+Dec 19 03:45:33 runnervmdxvd2 ollama[5180]: srv  update_slots: all slots are idle
+Dec 19 03:45:33 runnervmdxvd2 ollama[5180]: [GIN] 2026/12/19 - 03:45:33 | 200 |    4.41s |       127.0.0.1 | POST     "/api/chat"
+Dec 19 03:45:56 runnervmdxvd2 ollama[5180]: srv  server_strea: conv_id= (empty=1)
+Dec 19 03:45:56 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 |  - checking sim = 0.948 (2844/3001) > 0.100
+Dec 19 03:45:56 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.948 (> 0.100 thold), f_keep = 0.880
+Dec 19 03:45:56 runnervmdxvd2 ollama[5180]: srv   find_better:  - looking for better prompt, base f_keep = 0.880, f_sim = 0.948
+Dec 19 03:45:56 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 19 03:45:56 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 19 03:45:56 runnervmdxvd2 ollama[5180]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 19 03:45:56 runnervmdxvd2 ollama[5180]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 19 03:45:56 runnervmdxvd2 ollama[5180]:         top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+Dec 19 03:45:56 runnervmdxvd2 ollama[5180]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 19 03:45:56 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task 414 | processing task, is_child = 0
+Dec 19 03:45:56 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 414 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 3001
+Dec 19 03:45:56 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 414 | cached n_tokens = 2844, memory_seq_rm [2844, end)
+Dec 19 03:45:56 runnervmdxvd2 ollama[5180]: slot init_sampler: id  0 | task 414 | init sampler, took 0.55 ms, tokens: text = 3001, total = 3001
+Dec 19 03:46:06 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 414 | prompt eval time =    6598.13 ms /   157 tokens (   42.03 ms per token,    23.79 tokens per second)
+Dec 19 03:46:06 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 414 |        eval time =    4227.55 ms /    38 tokens (  114.26 ms per token,     8.75 tokens per second)
+Dec 19 03:46:06 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 414 |       total time =   10825.68 ms /   195 tokens
+Dec 19 03:46:06 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 414 |    graphs reused =        413
+Dec 19 03:46:06 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 414 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 19 03:46:06 runnervmdxvd2 ollama[5180]: slot      release: id  0 | task 414 | stop processing: n_tokens = 3038, truncated = 0
+Dec 19 03:46:06 runnervmdxvd2 ollama[5180]: srv  update_slots: all slots are idle
+Dec 19 03:46:06 runnervmdxvd2 ollama[5180]: [GIN] 2026/12/19 - 03:46:06 | 200 |   10.83s |       127.0.0.1 | POST     "/api/chat"
+Dec 19 03:46:09 runnervmdxvd2 ollama[5180]: srv  server_strea: conv_id= (empty=1)
+Dec 19 03:46:09 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 |  - checking sim = 0.984 (3014/3063) > 0.100
+Dec 19 03:46:09 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.984 (> 0.100 thold), f_keep = 0.992
+Dec 19 03:46:09 runnervmdxvd2 ollama[5180]: srv   find_better:  - looking for better prompt, base f_keep = 0.992, f_sim = 0.984
+Dec 19 03:46:09 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 19 03:46:09 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 19 03:46:09 runnervmdxvd2 ollama[5180]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 19 03:46:09 runnervmdxvd2 ollama[5180]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 19 03:46:09 runnervmdxvd2 ollama[5180]:         top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+Dec 19 03:46:09 runnervmdxvd2 ollama[5180]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 19 03:46:09 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task 453 | processing task, is_child = 0
+Dec 19 03:46:09 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 453 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 3063
+Dec 19 03:46:09 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 453 | cached n_tokens = 3014, memory_seq_rm [3014, end)
+Dec 19 03:46:09 runnervmdxvd2 ollama[5180]: slot init_sampler: id  0 | task 453 | init sampler, took 0.55 ms, tokens: text = 3063, total = 3063
+Dec 19 03:46:12 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 453 | prompt eval time =    3170.34 ms /    49 tokens (   64.70 ms per token,    15.46 tokens per second)
+Dec 19 03:46:12 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 453 |        eval time =     131.00 ms /     2 tokens (  131.00 ms per token,     7.63 tokens per second)
+Dec 19 03:46:12 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 453 |       total time =    3301.34 ms /    51 tokens
+Dec 19 03:46:12 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 453 |    graphs reused =        413
+Dec 19 03:46:12 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 453 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 19 03:46:12 runnervmdxvd2 ollama[5180]: slot      release: id  0 | task 453 | stop processing: n_tokens = 3064, truncated = 0
+Dec 19 03:46:12 runnervmdxvd2 ollama[5180]: srv  update_slots: all slots are idle
+Dec 19 03:46:12 runnervmdxvd2 ollama[5180]: [GIN] 2026/12/19 - 03:46:12 | 200 |    3.31s |       127.0.0.1 | POST     "/api/chat"
+Dec 19 03:46:33 runnervmdxvd2 ollama[5180]: srv  server_strea: conv_id= (empty=1)
+Dec 19 03:46:33 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 |  - checking sim = 0.972 (3064/3151) > 0.100
+Dec 19 03:46:33 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.972 (> 0.100 thold), f_keep = 1.000
+Dec 19 03:46:33 runnervmdxvd2 ollama[5180]: srv   find_better:  - looking for better prompt, base f_keep = 1.000, f_sim = 0.972
+Dec 19 03:46:33 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 19 03:46:33 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 19 03:46:33 runnervmdxvd2 ollama[5180]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 19 03:46:33 runnervmdxvd2 ollama[5180]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 19 03:46:33 runnervmdxvd2 ollama[5180]:         top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+Dec 19 03:46:33 runnervmdxvd2 ollama[5180]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 19 03:46:33 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task 456 | processing task, is_child = 0
+Dec 19 03:46:33 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 456 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 3151
+Dec 19 03:46:33 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 456 | cached n_tokens = 3064, memory_seq_rm [3064, end)
+Dec 19 03:46:33 runnervmdxvd2 ollama[5180]: slot init_sampler: id  0 | task 456 | init sampler, took 0.60 ms, tokens: text = 3151, total = 3151
+Dec 19 03:46:40 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 456 | prompt eval time =    3853.99 ms /    87 tokens (   44.30 ms per token,    22.57 tokens per second)
+Dec 19 03:46:40 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 456 |        eval time =    4106.22 ms /    34 tokens (  124.43 ms per token,     8.04 tokens per second)
+Dec 19 03:46:40 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 456 |       total time =    7960.22 ms /   121 tokens
+Dec 19 03:46:40 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 456 |    graphs reused =        445
+Dec 19 03:46:40 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 456 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 19 03:46:40 runnervmdxvd2 ollama[5180]: slot      release: id  0 | task 456 | stop processing: n_tokens = 3184, truncated = 0
+Dec 19 03:46:40 runnervmdxvd2 ollama[5180]: srv  update_slots: all slots are idle
+Dec 19 03:46:40 runnervmdxvd2 ollama[5180]: [GIN] 2026/12/19 - 03:46:40 | 200 |    7.97s |       127.0.0.1 | POST     "/api/chat"
+Dec 19 03:46:42 runnervmdxvd2 ollama[5180]: srv  server_strea: conv_id= (empty=1)
+Dec 19 03:46:42 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 |  - checking sim = 0.990 (3179/3211) > 0.100
+Dec 19 03:46:42 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.990 (> 0.100 thold), f_keep = 0.998
+Dec 19 03:46:42 runnervmdxvd2 ollama[5180]: srv   find_better:  - looking for better prompt, base f_keep = 0.998, f_sim = 0.990
+Dec 19 03:46:42 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 19 03:46:42 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 19 03:46:42 runnervmdxvd2 ollama[5180]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 19 03:46:42 runnervmdxvd2 ollama[5180]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 19 03:46:42 runnervmdxvd2 ollama[5180]:         top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+Dec 19 03:46:42 runnervmdxvd2 ollama[5180]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 19 03:46:42 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task 491 | processing task, is_child = 0
+Dec 19 03:46:42 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 491 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 3211
+Dec 19 03:46:42 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 491 | cached n_tokens = 3179, memory_seq_rm [3179, end)
+Dec 19 03:46:42 runnervmdxvd2 ollama[5180]: slot init_sampler: id  0 | task 491 | init sampler, took 0.55 ms, tokens: text = 3211, total = 3211
+Dec 19 03:46:53 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 491 | prompt eval time =    2128.51 ms /    32 tokens (   66.52 ms per token,    15.03 tokens per second)
+Dec 19 03:46:53 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 491 |        eval time =    8546.43 ms /    71 tokens (  122.09 ms per token,     8.19 tokens per second)
+Dec 19 03:46:53 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 491 |       total time =   10674.94 ms /   103 tokens
+Dec 19 03:46:53 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 491 |    graphs reused =        514
+Dec 19 03:46:53 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 491 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 19 03:46:53 runnervmdxvd2 ollama[5180]: slot      release: id  0 | task 491 | stop processing: n_tokens = 3281, truncated = 0
+Dec 19 03:46:53 runnervmdxvd2 ollama[5180]: srv  update_slots: all slots are idle
+Dec 19 03:46:53 runnervmdxvd2 ollama[5180]: [GIN] 2026/12/19 - 03:46:53 | 200 |   10.68s |       127.0.0.1 | POST     "/api/chat"
+Dec 19 03:47:16 runnervmdxvd2 ollama[5180]: srv  server_strea: conv_id= (empty=1)
+Dec 19 03:47:16 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 |  - checking sim = 0.948 (2844/3001) > 0.100
+Dec 19 03:47:16 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.948 (> 0.100 thold), f_keep = 0.867
+Dec 19 03:47:16 runnervmdxvd2 ollama[5180]: srv   find_better:  - looking for better prompt, base f_keep = 0.867, f_sim = 0.948
+Dec 19 03:47:16 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 19 03:47:16 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 19 03:47:16 runnervmdxvd2 ollama[5180]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 19 03:47:16 runnervmdxvd2 ollama[5180]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 19 03:47:16 runnervmdxvd2 ollama[5180]:         top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+Dec 19 03:47:16 runnervmdxvd2 ollama[5180]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 19 03:47:16 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task 563 | processing task, is_child = 0
+Dec 19 03:47:16 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 563 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 3001
+Dec 19 03:47:16 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 563 | cached n_tokens = 2844, memory_seq_rm [2844, end)
+Dec 19 03:47:16 runnervmdxvd2 ollama[5180]: slot init_sampler: id  0 | task 563 | init sampler, took 0.56 ms, tokens: text = 3001, total = 3001
+Dec 19 03:47:28 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 563 | prompt eval time =    6681.15 ms /   157 tokens (   42.56 ms per token,    23.50 tokens per second)
+Dec 19 03:47:28 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 563 |        eval time =    4875.41 ms /    44 tokens (  113.38 ms per token,     8.82 tokens per second)
+Dec 19 03:47:28 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 563 |       total time =   11556.56 ms /   201 tokens
+Dec 19 03:47:28 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 563 |    graphs reused =        556
+Dec 19 03:47:28 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 563 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 19 03:47:28 runnervmdxvd2 ollama[5180]: slot      release: id  0 | task 563 | stop processing: n_tokens = 3044, truncated = 0
+Dec 19 03:47:28 runnervmdxvd2 ollama[5180]: srv  update_slots: all slots are idle
+Dec 19 03:47:28 runnervmdxvd2 ollama[5180]: [GIN] 2026/12/19 - 03:47:28 | 200 |   11.56s |       127.0.0.1 | POST     "/api/chat"
+Dec 19 03:47:30 runnervmdxvd2 ollama[5180]: srv  server_strea: conv_id= (empty=1)
+Dec 19 03:47:30 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 |  - checking sim = 0.983 (3014/3067) > 0.100
+Dec 19 03:47:30 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.983 (> 0.100 thold), f_keep = 0.990
+Dec 19 03:47:30 runnervmdxvd2 ollama[5180]: srv   find_better:  - looking for better prompt, base f_keep = 0.990, f_sim = 0.983
+Dec 19 03:47:30 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 19 03:47:30 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 19 03:47:30 runnervmdxvd2 ollama[5180]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 19 03:47:30 runnervmdxvd2 ollama[5180]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 19 03:47:30 runnervmdxvd2 ollama[5180]:         top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+Dec 19 03:47:30 runnervmdxvd2 ollama[5180]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 19 03:47:30 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task 608 | processing task, is_child = 0
+Dec 19 03:47:30 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 608 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 3067
+Dec 19 03:47:30 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 608 | cached n_tokens = 3014, memory_seq_rm [3014, end)
+Dec 19 03:47:30 runnervmdxvd2 ollama[5180]: slot init_sampler: id  0 | task 608 | init sampler, took 0.52 ms, tokens: text = 3067, total = 3067
+Dec 19 03:47:33 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 608 | prompt eval time =    3440.03 ms /    53 tokens (   64.91 ms per token,    15.41 tokens per second)
+Dec 19 03:47:33 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 608 |        eval time =     230.15 ms /     3 tokens (  115.08 ms per token,     8.69 tokens per second)
+Dec 19 03:47:33 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 608 |       total time =    3670.19 ms /    56 tokens
+Dec 19 03:47:33 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 608 |    graphs reused =        557
+Dec 19 03:47:33 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 608 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 19 03:47:33 runnervmdxvd2 ollama[5180]: slot      release: id  0 | task 608 | stop processing: n_tokens = 3069, truncated = 0
+Dec 19 03:47:33 runnervmdxvd2 ollama[5180]: srv  update_slots: all slots are idle
+Dec 19 03:47:33 runnervmdxvd2 ollama[5180]: [GIN] 2026/12/19 - 03:47:33 | 200 |    3.68s |       127.0.0.1 | POST     "/api/chat"
+Dec 19 03:47:54 runnervmdxvd2 ollama[5180]: srv  server_strea: conv_id= (empty=1)
+Dec 19 03:47:54 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 |  - checking sim = 0.972 (3069/3156) > 0.100
+Dec 19 03:47:54 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.972 (> 0.100 thold), f_keep = 1.000
+Dec 19 03:47:54 runnervmdxvd2 ollama[5180]: srv   find_better:  - looking for better prompt, base f_keep = 1.000, f_sim = 0.972
+Dec 19 03:47:54 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 19 03:47:54 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 19 03:47:54 runnervmdxvd2 ollama[5180]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 19 03:47:54 runnervmdxvd2 ollama[5180]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 19 03:47:54 runnervmdxvd2 ollama[5180]:         top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+Dec 19 03:47:54 runnervmdxvd2 ollama[5180]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 19 03:47:54 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task 612 | processing task, is_child = 0
+Dec 19 03:47:54 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 612 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 3156
+Dec 19 03:47:54 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 612 | cached n_tokens = 3069, memory_seq_rm [3069, end)
+Dec 19 03:47:54 runnervmdxvd2 ollama[5180]: slot init_sampler: id  0 | task 612 | init sampler, took 0.53 ms, tokens: text = 3156, total = 3156
+Dec 19 03:48:02 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 612 | prompt eval time =    3856.00 ms /    87 tokens (   44.32 ms per token,    22.56 tokens per second)
+Dec 19 03:48:02 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 612 |        eval time =    4460.06 ms /    38 tokens (  120.54 ms per token,     8.30 tokens per second)
+Dec 19 03:48:02 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 612 |       total time =    8316.06 ms /   125 tokens
+Dec 19 03:48:02 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 612 |    graphs reused =        593
+Dec 19 03:48:02 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 612 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 19 03:48:02 runnervmdxvd2 ollama[5180]: slot      release: id  0 | task 612 | stop processing: n_tokens = 3193, truncated = 0
+Dec 19 03:48:02 runnervmdxvd2 ollama[5180]: srv  update_slots: all slots are idle
+Dec 19 03:48:02 runnervmdxvd2 ollama[5180]: [GIN] 2026/12/19 - 03:48:02 | 200 |    8.33s |       127.0.0.1 | POST     "/api/chat"
+Dec 19 03:48:04 runnervmdxvd2 ollama[5180]: srv  server_strea: conv_id= (empty=1)
+Dec 19 03:48:04 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 |  - checking sim = 0.989 (3184/3220) > 0.100
+Dec 19 03:48:04 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.989 (> 0.100 thold), f_keep = 0.997
+Dec 19 03:48:04 runnervmdxvd2 ollama[5180]: srv   find_better:  - looking for better prompt, base f_keep = 0.997, f_sim = 0.989
+Dec 19 03:48:04 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 19 03:48:04 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 19 03:48:04 runnervmdxvd2 ollama[5180]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 19 03:48:04 runnervmdxvd2 ollama[5180]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 19 03:48:04 runnervmdxvd2 ollama[5180]:         top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+Dec 19 03:48:04 runnervmdxvd2 ollama[5180]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 19 03:48:04 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task 651 | processing task, is_child = 0
+Dec 19 03:48:04 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 651 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 3220
+Dec 19 03:48:04 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 651 | cached n_tokens = 3184, memory_seq_rm [3184, end)
+Dec 19 03:48:04 runnervmdxvd2 ollama[5180]: slot init_sampler: id  0 | task 651 | init sampler, took 0.59 ms, tokens: text = 3220, total = 3220
+Dec 19 03:48:10 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 651 | prompt eval time =    2463.03 ms /    36 tokens (   68.42 ms per token,    14.62 tokens per second)
+Dec 19 03:48:10 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 651 |        eval time =    4087.92 ms /    35 tokens (  120.23 ms per token,     8.32 tokens per second)
+Dec 19 03:48:10 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 651 |       total time =    6550.95 ms /    71 tokens
+Dec 19 03:48:10 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 651 |    graphs reused =        626
+Dec 19 03:48:10 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 651 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 19 03:48:10 runnervmdxvd2 ollama[5180]: slot      release: id  0 | task 651 | stop processing: n_tokens = 3254, truncated = 0
+Dec 19 03:48:10 runnervmdxvd2 ollama[5180]: srv  update_slots: all slots are idle
+Dec 19 03:48:10 runnervmdxvd2 ollama[5180]: [GIN] 2026/12/19 - 03:48:10 | 200 |    6.56s |       127.0.0.1 | POST     "/api/chat"
+Dec 19 03:48:34 runnervmdxvd2 ollama[5180]: srv  server_strea: conv_id= (empty=1)
+Dec 19 03:48:34 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 |  - checking sim = 0.948 (2844/3001) > 0.100
+Dec 19 03:48:34 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.948 (> 0.100 thold), f_keep = 0.874
+Dec 19 03:48:34 runnervmdxvd2 ollama[5180]: srv   find_better:  - looking for better prompt, base f_keep = 0.874, f_sim = 0.948
+Dec 19 03:48:34 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 19 03:48:34 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 19 03:48:34 runnervmdxvd2 ollama[5180]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 19 03:48:34 runnervmdxvd2 ollama[5180]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 19 03:48:34 runnervmdxvd2 ollama[5180]:         top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+Dec 19 03:48:34 runnervmdxvd2 ollama[5180]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 19 03:48:34 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task 687 | processing task, is_child = 0
+Dec 19 03:48:34 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 687 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 3001
+Dec 19 03:48:34 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 687 | cached n_tokens = 2844, memory_seq_rm [2844, end)
+Dec 19 03:48:34 runnervmdxvd2 ollama[5180]: slot init_sampler: id  0 | task 687 | init sampler, took 0.51 ms, tokens: text = 3001, total = 3001
+Dec 19 03:48:46 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 687 | prompt eval time =    6645.55 ms /   157 tokens (   42.33 ms per token,    23.62 tokens per second)
+Dec 19 03:48:46 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 687 |        eval time =    4990.97 ms /    44 tokens (  116.07 ms per token,     8.62 tokens per second)
+Dec 19 03:48:46 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 687 |       total time =   11636.52 ms /   201 tokens
+Dec 19 03:48:46 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 687 |    graphs reused =        668
+Dec 19 03:48:46 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 687 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 19 03:48:46 runnervmdxvd2 ollama[5180]: slot      release: id  0 | task 687 | stop processing: n_tokens = 3044, truncated = 0
+Dec 19 03:48:46 runnervmdxvd2 ollama[5180]: srv  update_slots: all slots are idle
+Dec 19 03:48:46 runnervmdxvd2 ollama[5180]: [GIN] 2026/12/19 - 03:48:46 | 200 |   11.65s |       127.0.0.1 | POST     "/api/chat"
+Dec 19 03:48:47 runnervmdxvd2 ollama[5180]: srv  server_strea: conv_id= (empty=1)
+Dec 19 03:48:47 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 |  - checking sim = 0.983 (3014/3067) > 0.100
+Dec 19 03:48:47 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.983 (> 0.100 thold), f_keep = 0.990
+Dec 19 03:48:47 runnervmdxvd2 ollama[5180]: srv   find_better:  - looking for better prompt, base f_keep = 0.990, f_sim = 0.983
+Dec 19 03:48:47 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 19 03:48:47 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 19 03:48:47 runnervmdxvd2 ollama[5180]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 19 03:48:47 runnervmdxvd2 ollama[5180]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 19 03:48:47 runnervmdxvd2 ollama[5180]:         top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+Dec 19 03:48:47 runnervmdxvd2 ollama[5180]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 19 03:48:47 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task 732 | processing task, is_child = 0
+Dec 19 03:48:47 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 732 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 3067
+Dec 19 03:48:47 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 732 | cached n_tokens = 3014, memory_seq_rm [3014, end)
+Dec 19 03:48:47 runnervmdxvd2 ollama[5180]: slot init_sampler: id  0 | task 732 | init sampler, took 0.57 ms, tokens: text = 3067, total = 3067
+Dec 19 03:48:51 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 732 | prompt eval time =    3476.56 ms /    53 tokens (   65.60 ms per token,    15.24 tokens per second)
+Dec 19 03:48:51 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 732 |        eval time =     236.52 ms /     3 tokens (  118.26 ms per token,     8.46 tokens per second)
+Dec 19 03:48:51 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 732 |       total time =    3713.08 ms /    56 tokens
+Dec 19 03:48:51 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 732 |    graphs reused =        669
+Dec 19 03:48:51 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 732 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 19 03:48:51 runnervmdxvd2 ollama[5180]: slot      release: id  0 | task 732 | stop processing: n_tokens = 3069, truncated = 0
+Dec 19 03:48:51 runnervmdxvd2 ollama[5180]: srv  update_slots: all slots are idle
+Dec 19 03:48:51 runnervmdxvd2 ollama[5180]: [GIN] 2026/12/19 - 03:48:51 | 200 |    3.72s |       127.0.0.1 | POST     "/api/chat"
+Dec 19 03:49:12 runnervmdxvd2 ollama[5180]: srv  server_strea: conv_id= (empty=1)
+Dec 19 03:49:12 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 |  - checking sim = 0.972 (3069/3156) > 0.100
+Dec 19 03:49:12 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.972 (> 0.100 thold), f_keep = 1.000
+Dec 19 03:49:12 runnervmdxvd2 ollama[5180]: srv   find_better:  - looking for better prompt, base f_keep = 1.000, f_sim = 0.972
+Dec 19 03:49:12 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 19 03:49:12 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 19 03:49:12 runnervmdxvd2 ollama[5180]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 19 03:49:12 runnervmdxvd2 ollama[5180]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 19 03:49:12 runnervmdxvd2 ollama[5180]:         top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+Dec 19 03:49:12 runnervmdxvd2 ollama[5180]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 19 03:49:12 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task 736 | processing task, is_child = 0
+Dec 19 03:49:12 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 736 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 3156
+Dec 19 03:49:12 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 736 | cached n_tokens = 3069, memory_seq_rm [3069, end)
+Dec 19 03:49:12 runnervmdxvd2 ollama[5180]: slot init_sampler: id  0 | task 736 | init sampler, took 0.58 ms, tokens: text = 3156, total = 3156
+Dec 19 03:49:23 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 736 | prompt eval time =    3842.75 ms /    87 tokens (   44.17 ms per token,    22.64 tokens per second)
+Dec 19 03:49:23 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 736 |        eval time =    7179.18 ms /    61 tokens (  119.65 ms per token,     8.36 tokens per second)
+Dec 19 03:49:23 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 736 |       total time =   11021.93 ms /   148 tokens
+Dec 19 03:49:23 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 736 |    graphs reused =        728
+Dec 19 03:49:23 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 736 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 19 03:49:23 runnervmdxvd2 ollama[5180]: slot      release: id  0 | task 736 | stop processing: n_tokens = 3216, truncated = 0
+Dec 19 03:49:23 runnervmdxvd2 ollama[5180]: srv  update_slots: all slots are idle
+Dec 19 03:49:23 runnervmdxvd2 ollama[5180]: [GIN] 2026/12/19 - 03:49:23 | 200 |   11.03s |       127.0.0.1 | POST     "/api/chat"
+Dec 19 03:49:24 runnervmdxvd2 ollama[5180]: srv  server_strea: conv_id= (empty=1)
+Dec 19 03:49:24 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 |  - checking sim = 0.969 (3169/3271) > 0.100
+Dec 19 03:49:24 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.969 (> 0.100 thold), f_keep = 0.985
+Dec 19 03:49:24 runnervmdxvd2 ollama[5180]: srv   find_better:  - looking for better prompt, base f_keep = 0.985, f_sim = 0.969
+Dec 19 03:49:24 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 19 03:49:24 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 19 03:49:24 runnervmdxvd2 ollama[5180]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 19 03:49:24 runnervmdxvd2 ollama[5180]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 19 03:49:24 runnervmdxvd2 ollama[5180]:         top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+Dec 19 03:49:24 runnervmdxvd2 ollama[5180]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 19 03:49:24 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task 798 | processing task, is_child = 0
+Dec 19 03:49:24 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 798 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 3271
+Dec 19 03:49:24 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 798 | cached n_tokens = 3169, memory_seq_rm [3169, end)
+Dec 19 03:49:24 runnervmdxvd2 ollama[5180]: slot init_sampler: id  0 | task 798 | init sampler, took 0.60 ms, tokens: text = 3271, total = 3271
+Dec 19 03:49:40 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 798 | n_gen =    100, tg =   8.39 t/s, tg_3s =   8.47 t/s
+Dec 19 03:49:40 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 798 | prompt eval time =    4327.20 ms /   102 tokens (   42.42 ms per token,    23.57 tokens per second)
+Dec 19 03:49:40 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 798 |        eval time =   12061.99 ms /   102 tokens (  119.43 ms per token,     8.37 tokens per second)
+Dec 19 03:49:40 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 798 |       total time =   16389.19 ms /   204 tokens
+Dec 19 03:49:40 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 798 |    graphs reused =        827
+Dec 19 03:49:40 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 798 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 19 03:49:40 runnervmdxvd2 ollama[5180]: slot      release: id  0 | task 798 | stop processing: n_tokens = 3372, truncated = 0
+Dec 19 03:49:40 runnervmdxvd2 ollama[5180]: srv  update_slots: all slots are idle
+Dec 19 03:49:40 runnervmdxvd2 ollama[5180]: [GIN] 2026/12/19 - 03:49:40 | 200 |    16.4s |       127.0.0.1 | POST     "/api/chat"
+Dec 19 03:49:42 runnervmdxvd2 ollama[5180]: srv  server_strea: conv_id= (empty=1)
+Dec 19 03:49:42 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 |  - checking sim = 0.993 (3330/3353) > 0.100
+Dec 19 03:49:42 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.993 (> 0.100 thold), f_keep = 0.988
+Dec 19 03:49:42 runnervmdxvd2 ollama[5180]: srv   find_better:  - looking for better prompt, base f_keep = 0.988, f_sim = 0.993
+Dec 19 03:49:42 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 19 03:49:42 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 19 03:49:42 runnervmdxvd2 ollama[5180]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 19 03:49:42 runnervmdxvd2 ollama[5180]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 19 03:49:42 runnervmdxvd2 ollama[5180]:         top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+Dec 19 03:49:42 runnervmdxvd2 ollama[5180]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 19 03:49:42 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task 901 | processing task, is_child = 0
+Dec 19 03:49:42 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 901 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 3353
+Dec 19 03:49:42 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 901 | cached n_tokens = 3330, memory_seq_rm [3330, end)
+Dec 19 03:49:42 runnervmdxvd2 ollama[5180]: slot init_sampler: id  0 | task 901 | init sampler, took 0.58 ms, tokens: text = 3353, total = 3353
+Dec 19 03:49:55 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 901 | n_gen =    100, tg =   8.34 t/s, tg_3s =   8.43 t/s
+Dec 19 03:49:56 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 901 | prompt eval time =    1677.05 ms /    23 tokens (   72.92 ms per token,    13.71 tokens per second)
+Dec 19 03:49:56 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 901 |        eval time =   12818.48 ms /   108 tokens (  119.80 ms per token,     8.35 tokens per second)
+Dec 19 03:49:56 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 901 |       total time =   14495.53 ms /   131 tokens
+Dec 19 03:49:56 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 901 |    graphs reused =        933
+Dec 19 03:49:56 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 901 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 19 03:49:56 runnervmdxvd2 ollama[5180]: slot      release: id  0 | task 901 | stop processing: n_tokens = 3460, truncated = 0
+Dec 19 03:49:56 runnervmdxvd2 ollama[5180]: srv  update_slots: all slots are idle
+Dec 19 03:49:56 runnervmdxvd2 ollama[5180]: [GIN] 2026/12/19 - 03:49:56 | 200 |    14.5s |       127.0.0.1 | POST     "/api/chat"
+Dec 19 03:49:57 runnervmdxvd2 ollama[5180]: srv  server_strea: conv_id= (empty=1)
+Dec 19 03:49:57 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 |  - checking sim = 0.971 (3404/3506) > 0.100
+Dec 19 03:49:57 runnervmdxvd2 ollama[5180]: slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.971 (> 0.100 thold), f_keep = 0.984
+Dec 19 03:49:57 runnervmdxvd2 ollama[5180]: srv   find_better:  - looking for better prompt, base f_keep = 0.984, f_sim = 0.971
+Dec 19 03:49:57 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> dist
+Dec 19 03:49:57 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task -1 | sampler params:
+Dec 19 03:49:57 runnervmdxvd2 ollama[5180]:         repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+Dec 19 03:49:57 runnervmdxvd2 ollama[5180]:         dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+Dec 19 03:49:57 runnervmdxvd2 ollama[5180]:         top_k = 40, top_p = 0.900, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+Dec 19 03:49:57 runnervmdxvd2 ollama[5180]:         mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+Dec 19 03:49:57 runnervmdxvd2 ollama[5180]: slot launch_slot_: id  0 | task 1010 | processing task, is_child = 0
+Dec 19 03:49:57 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 1010 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 3506
+Dec 19 03:49:57 runnervmdxvd2 ollama[5180]: slot   operator(): id  0 | task 1010 | cached n_tokens = 3404, memory_seq_rm [3404, end)
+Dec 19 03:49:57 runnervmdxvd2 ollama[5180]: slot init_sampler: id  0 | task 1010 | init sampler, took 0.63 ms, tokens: text = 3506, total = 3506
+Dec 19 03:50:03 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 1010 | prompt eval time =    4396.51 ms /   102 tokens (   43.10 ms per token,    23.20 tokens per second)
+Dec 19 03:50:03 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 1010 |        eval time =    1812.43 ms /    16 tokens (  120.83 ms per token,     8.28 tokens per second)
+Dec 19 03:50:03 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 1010 |       total time =    6208.95 ms /   118 tokens
+Dec 19 03:50:03 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 1010 |    graphs reused =        947
+Dec 19 03:50:03 runnervmdxvd2 ollama[5180]: slot print_timing: id  0 | task 1010 |   graph reallocs =          0    /     0        (same size) / (changed size)
+Dec 19 03:50:03 runnervmdxvd2 ollama[5180]: slot      release: id  0 | task 1010 | stop processing: n_tokens = 3521, truncated = 0
+Dec 19 03:50:03 runnervmdxvd2 ollama[5180]: srv  update_slots: all slots are idle
+Dec 19 03:50:03 runnervmdxvd2 ollama[5180]: [GIN] 2026/12/19 - 03:50:03 | 200 |    6.22s |       127.0.0.1 | POST     "/api/chat"

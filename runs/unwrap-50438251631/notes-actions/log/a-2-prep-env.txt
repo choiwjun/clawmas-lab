@@ -1,0 +1,3 @@
+HOME=/sandbox
+uid=1000(ubuntu) gid=1000(ubuntu) groups=1000(ubuntu)
+2026

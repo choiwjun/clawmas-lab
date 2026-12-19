@@ -1,0 +1,6 @@
+[1797652164.087] [sandbox] [OCSF ] [ocsf] NET:REFUSE [MED] DENIED rates.fx-demo.example [reason:policy_dns_ineligible]
+[1797652164.095] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /usr/bin/python3.12(174) -> rates.fx-demo.example:443 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]
+[1797652181.797] [sandbox] [OCSF ] [ocsf] NET:REFUSE [MED] DENIED rates.fx-demo.example [reason:policy_dns_ineligible]
+[1797652181.799] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /usr/bin/python3.12(244) -> rates.fx-demo.example:443 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]
+[1797652197.385] [sandbox] [OCSF ] [ocsf] NET:REFUSE [MED] DENIED rates.fx-demo.example [reason:policy_dns_ineligible]
+[1797652197.387] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /usr/bin/python3.12(314) -> rates.fx-demo.example:443 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]
