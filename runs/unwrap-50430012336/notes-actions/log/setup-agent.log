@@ -1,0 +1,257 @@
+>>> Installing ollama to /usr/local
+>>> Downloading ollama-linux-amd64.tar.zst
+#=#=#                                                                          ##O#-#                                                                                                                                                    1.3%##                                                                         3.2%###                                                                        5.1%#####                                                                      7.7%######                                                                     9.1%#######                                                                   10.4%########                                                                  12.1%##########                                                                14.0%###########                                                               16.3%#############                                                             18.1%#############                                                             18.3%##############                                                            19.9%##############                                                            20.7%################                                                          22.6%#################                                                         24.6%##################                                                        25.3%###################                                                       27.0%####################                                                      28.4%#####################                                                     29.6%######################                                                    30.7%######################                                                    31.8%#######################                                                   32.8%########################                                                  34.5%#########################                                                 35.3%##########################                                                36.4%##########################                                                36.4%##########################                                                36.5%###########################                                               38.3%############################                                              39.7%##############################                                            41.9%###############################                                           43.2%################################                                          45.0%#################################                                         47.1%###################################                                       48.8%####################################                                      50.8%#####################################                                     52.6%#######################################                                   54.7%########################################                                  56.5%#########################################                                 58.2%#########################################                                 58.3%##########################################                                58.4%##########################################                                59.7%############################################                              61.5%#############################################                             63.6%###############################################                           65.3%################################################                          67.0%#################################################                         68.8%##################################################                        69.8%##################################################                        69.8%##################################################                        69.9%###################################################                       71.2%####################################################                      73.1%#####################################################                     74.7%######################################################                    75.4%######################################################                    75.9%#######################################################                   77.1%#######################################################                   77.7%#########################################################                 79.4%##########################################################                81.4%###########################################################               82.7%############################################################              84.4%#############################################################             85.6%##############################################################            86.3%###############################################################           88.2%################################################################          90.1%##################################################################        91.7%###################################################################       93.8%####################################################################      95.5%#####################################################################     96.8%#######################################################################   98.8%######################################################################## 100.0%
+>>> Creating ollama user...
+>>> Adding ollama user to render group...
+>>> Adding ollama user to video group...
+>>> Adding current user to ollama group...
+>>> Creating ollama systemd service...
+>>> Enabling and starting ollama service...
+Created symlink /etc/systemd/system/default.target.wants/ollama.service → /etc/systemd/system/ollama.service.
+>>> The Ollama API is now available at 127.0.0.1:11434.
+>>> Install complete. Run "ollama" from the command line.
+WARNING: No NVIDIA/AMD GPU detected. Ollama will run in CPU-only mode.
+[?2026h[?25l[1Gpulling manifest ⠋ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠙ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠹ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠸ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠼ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠴ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠦ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠧ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠇ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠏ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:   2% ▕                  ▏  44 MB/1.9 GB                  [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  10% ▕█                 ▏ 197 MB/1.9 GB                  [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  15% ▕██                ▏ 285 MB/1.9 GB                  [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  23% ▕████              ▏ 446 MB/1.9 GB                  [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  32% ▕█████             ▏ 626 MB/1.9 GB                  [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  37% ▕██████            ▏ 706 MB/1.9 GB                  [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  45% ▕████████          ▏ 875 MB/1.9 GB                  [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  54% ▕█████████         ▏ 1.0 GB/1.9 GB                  [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  58% ▕██████████        ▏ 1.1 GB/1.9 GB                  [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  67% ▕████████████      ▏ 1.3 GB/1.9 GB                  [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  75% ▕█████████████     ▏ 1.4 GB/1.9 GB  1.4 GB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  78% ▕█████████████     ▏ 1.5 GB/1.9 GB  1.4 GB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  83% ▕██████████████    ▏ 1.6 GB/1.9 GB  1.4 GB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  87% ▕███████████████   ▏ 1.7 GB/1.9 GB  1.4 GB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  90% ▕████████████████  ▏ 1.7 GB/1.9 GB  1.4 GB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  92% ▕████████████████  ▏ 1.8 GB/1.9 GB  1.4 GB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  94% ▕████████████████  ▏ 1.8 GB/1.9 GB  1.4 GB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  95% ▕█████████████████ ▏ 1.8 GB/1.9 GB  1.4 GB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  96% ▕█████████████████ ▏ 1.9 GB/1.9 GB  1.4 GB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  98% ▕█████████████████ ▏ 1.9 GB/1.9 GB  1.4 GB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  98% ▕█████████████████ ▏ 1.9 GB/1.9 GB  1.4 GB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  99% ▕█████████████████ ▏ 1.9 GB/1.9 GB  926 MB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  99% ▕█████████████████ ▏ 1.9 GB/1.9 GB  926 MB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b:  99% ▕█████████████████ ▏ 1.9 GB/1.9 GB  926 MB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕█████████████████ ▏ 1.9 GB/1.9 GB  926 MB/s      0s[K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K[?25h[?2026l[?2026h[?25l[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K[?25h[?2026l[?2026h[?25l[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K[?25h[?2026l[?2026h[?25l[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K[?25h[?2026l[?2026h[?25l[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K[?25h[?2026l[?2026h[?25l[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K[?25h[?2026l[?2026h[?25l[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K[?25h[?2026l[?2026h[?25l[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K[?25h[?2026l[?2026h[?25l[A[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K[?25h[?2026l[?2026h[?25l[A[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K[?25h[?2026l[?2026h[?25l[A[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K[?25h[?2026l[?2026h[?25l[A[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K[?25h[?2026l[?2026h[?25l[A[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K[?25h[?2026l[?2026h[?25l[A[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K
+pulling b5c0e5cf74cf: 100% ▕██████████████████▏ 7.4 KB                         [K[?25h[?2026l[?2026h[?25l[A[A[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K
+pulling b5c0e5cf74cf: 100% ▕██████████████████▏ 7.4 KB                         [K
+pulling 161ddde4c9cd: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠋ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K
+pulling b5c0e5cf74cf: 100% ▕██████████████████▏ 7.4 KB                         [K
+pulling 161ddde4c9cd: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠙ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K
+pulling b5c0e5cf74cf: 100% ▕██████████████████▏ 7.4 KB                         [K
+pulling 161ddde4c9cd: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠹ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K
+pulling b5c0e5cf74cf: 100% ▕██████████████████▏ 7.4 KB                         [K
+pulling 161ddde4c9cd: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠸ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K
+pulling b5c0e5cf74cf: 100% ▕██████████████████▏ 7.4 KB                         [K
+pulling 161ddde4c9cd: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠼ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K
+pulling b5c0e5cf74cf: 100% ▕██████████████████▏ 7.4 KB                         [K
+pulling 161ddde4c9cd: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠴ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K
+pulling b5c0e5cf74cf: 100% ▕██████████████████▏ 7.4 KB                         [K
+pulling 161ddde4c9cd: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠦ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K
+pulling b5c0e5cf74cf: 100% ▕██████████████████▏ 7.4 KB                         [K
+pulling 161ddde4c9cd: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠧ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K
+pulling b5c0e5cf74cf: 100% ▕██████████████████▏ 7.4 KB                         [K
+pulling 161ddde4c9cd: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠇ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K
+pulling b5c0e5cf74cf: 100% ▕██████████████████▏ 7.4 KB                         [K
+pulling 161ddde4c9cd: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠏ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K
+pulling b5c0e5cf74cf: 100% ▕██████████████████▏ 7.4 KB                         [K
+pulling 161ddde4c9cd: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠋ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K
+pulling b5c0e5cf74cf: 100% ▕██████████████████▏ 7.4 KB                         [K
+pulling 161ddde4c9cd: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠙ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K
+pulling b5c0e5cf74cf: 100% ▕██████████████████▏ 7.4 KB                         [K
+pulling 161ddde4c9cd: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠹ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K
+pulling b5c0e5cf74cf: 100% ▕██████████████████▏ 7.4 KB                         [K
+pulling 161ddde4c9cd: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠸ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K
+pulling b5c0e5cf74cf: 100% ▕██████████████████▏ 7.4 KB                         [K
+pulling 161ddde4c9cd: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠼ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K
+pulling b5c0e5cf74cf: 100% ▕██████████████████▏ 7.4 KB                         [K
+pulling 161ddde4c9cd: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠴ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K
+pulling b5c0e5cf74cf: 100% ▕██████████████████▏ 7.4 KB                         [K
+pulling 161ddde4c9cd: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠦ [K[?25h[?2026l[?2026h[?25l[A[A[A[A[A[A[1Gpulling manifest [K
+pulling 5ee4f07cdb9b: 100% ▕██████████████████▏ 1.9 GB                         [K
+pulling 66b9ea09bd5b: 100% ▕██████████████████▏   68 B                         [K
+pulling eb4402837c78: 100% ▕██████████████████▏ 1.5 KB                         [K
+pulling b5c0e5cf74cf: 100% ▕██████████████████▏ 7.4 KB                         [K
+pulling 161ddde4c9cd: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest [K
+writing manifest [K
+success [K[?25h[?2026l
+npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+
+added 335 packages in 22s
+
+113 packages are looking for funding
+  run `npm fund` for details
+npm warn install-scripts 3 packages have install scripts not yet covered by allowScripts:
+npm warn install-scripts   @google/genai@2.32.0 (preinstall: echo 'preinstall: no-op')
+npm warn install-scripts   esbuild@0.28.2 (postinstall: node install.js)
+npm warn install-scripts   protobufjs@7.6.6 (postinstall: node scripts/postinstall)
+npm warn install-scripts
+npm warn install-scripts Run `npm install -g --allow-scripts=@google/genai,esbuild,protobufjs` to allow these scripts once, or `npm config set allow-scripts=@google/genai,esbuild,protobufjs --location=user` to allow them for all global installs.
+OpenClaw 2026.12.15 (5a832c2)
+Resolving clawhub:@openclaw/openshell-sandbox@2026.12.15…
+  Package   @openclaw/openshell-sandbox@2026.12.15
+  Type      plugin
+  Requires  pluginApi >=2026.12.15 · minGateway >=2026.5.12-beta.1
+  ClawHub   https://clawhub.ai/plugins/@openclaw/openshell-sandbox
+Downloading plugin @openclaw/openshell-sandbox@2026.12.15 from ClawHub…
+Extracting /tmp/openclaw/openclaw-clawhub-clawpack-3pi2C0/openclaw-openshell-sandbox-2026.12.15.tgz…
+Plugin manifest id "openshell" differs from npm package name "@openclaw/openshell-sandbox"; using manifest id as the config key.
+Installing to /home/runner/.openclaw/extensions/openshell…
+Installing plugin dependencies…
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/file-lock-sync-admission.js:18:9 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/file-lock-sync-admission.js:25:9 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/file-lock-sync-root-held.js:52:9 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/file-lock-sync-root-held.js:119:5 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/file-lock-sync-root-held.js:216:9 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/file-lock-sync-root-registration.js:18:9 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/file-lock-sync-root-registration.js:28:9 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/file-lock-sync-root-registration.js:31:5 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/file-lock-sync-root-registration.js:48:9 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/file-lock-sync-root-registration.js:49:9 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/file-lock-sync-root-registration.js:50:9 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/file-lock-sync-root-registration.js:51:9 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/file-lock-sync-root-registration.js:76:9 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/file-lock-sync-root-registration.js:77:9 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/file-lock-sync-root-registration.js:78:9 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/file-lock-sync-root-registration.js:80:13 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/file-lock-sync-root-registration.js:84:13 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/file-lock-sync-root-registration.js:87:9 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/sidecar-lock-admission-context.js:6:12 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/sidecar-lock-registration.js:11:9 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/sidecar-lock-registration.js:13:13 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/sidecar-lock-registration.js:14:9 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/sidecar-lock-registration.js:16:5 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/sidecar-lock-registration.js:36:17 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/sidecar-lock-registration.js:39:17 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/sidecar-lock-registration.js:45:13 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [host-patch] @openclaw/fs-safe@0.28.2 dist/sidecar-lock.js:23:9 (globalThis.*): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [runtime-code-generation] zod@4.6.7 src/v4/core/compile.ts:274:21 (Function): Generates code at runtime; prefer emitted JavaScript or a parser. Compiled hosts may interpret or disallow generated code.
+Plugin runtime compatibility: [host-patch] zod@4.6.7 src/v4/core/core.ts:228:18 (globalThis.__zod_globalConfig): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [runtime-code-generation] zod@4.6.7 src/v4/core/doc.ts:46:21 (Function): Generates code at runtime; prefer emitted JavaScript or a parser. Compiled hosts may interpret or disallow generated code.
+Plugin runtime compatibility: [runtime-code-generation] zod@4.6.7 src/v4/core/util.ts:530:5 (Function): Generates code at runtime; prefer emitted JavaScript or a parser. Compiled hosts may interpret or disallow generated code.
+Plugin runtime compatibility: [runtime-code-generation] zod@4.6.7 v4/core/compile.cjs:215:25 (Function): Generates code at runtime; prefer emitted JavaScript or a parser. Compiled hosts may interpret or disallow generated code.
+Plugin runtime compatibility: [runtime-code-generation] zod@4.6.7 v4/core/compile.js:184:25 (Function): Generates code at runtime; prefer emitted JavaScript or a parser. Compiled hosts may interpret or disallow generated code.
+Plugin runtime compatibility: [host-patch] zod@4.6.7 v4/core/core.js:139:9 (globalThis.__zod_globalConfig): Changes process-wide behavior; use api.logger, local wrappers, or documented provider and diagnostic hooks. Compiled-host support depends on the host's retained writers.
+Plugin runtime compatibility: [runtime-code-generation] zod@4.6.7 v4/core/doc.cjs:38:25 (Function): Generates code at runtime; prefer emitted JavaScript or a parser. Compiled hosts may interpret or disallow generated code.
+Plugin runtime compatibility: [runtime-code-generation] zod@4.6.7 v4/core/doc.js:35:25 (Function): Generates code at runtime; prefer emitted JavaScript or a parser. Compiled hosts may interpret or disallow generated code.
+Plugin runtime compatibility: [runtime-code-generation] zod@4.6.7 v4/core/util.cjs:299:9 (Function): Generates code at runtime; prefer emitted JavaScript or a parser. Compiled hosts may interpret or disallow generated code.
+Plugin runtime compatibility: [runtime-code-generation] zod@4.6.7 v4/core/util.js:229:9 (Function): Generates code at runtime; prefer emitted JavaScript or a parser. Compiled hosts may interpret or disallow generated code.
+Plugin runtime compatibility: [runtime-code-generation] jszip@3.10.2 dist/jszip.js:11413:20 (Function): Generates code at runtime; prefer emitted JavaScript or a parser. Compiled hosts may interpret or disallow generated code.
+Plugin runtime compatibility: [runtime-code-generation] jszip@3.10.2 dist/jszip.min.js:13:96649 (Function): Generates code at runtime; prefer emitted JavaScript or a parser. Compiled hosts may interpret or disallow generated code.
+Plugin runtime compatibility: [builtin-patch] lie@3.3.0 polyfill.js:3:3 (Promise): Changes a built-in member; use an owned wrapper or subclass. Compiled hosts can reject this write.
+Plugin runtime compatibility: [runtime-code-generation] setimmediate@1.0.5 setImmediate.js:17:20 (Function): Generates code at runtime; prefer emitted JavaScript or a parser. Compiled hosts may interpret or disallow generated code.
+Linked peerDependency "openclaw" -> /opt/hostedtoolcache/node/24.22.3/x64/lib/node_modules/openclaw
+Installed plugin: openshell
+Saved for the next Gateway start.
+setup exit=0

@@ -1,0 +1,4 @@
+[tools] exec failed: Error: exec node="main" conflicts with host="auto"; omit node to run on the configured host, or omit host or use host="node" to run on this node.
+[agents/agent-command] [agent] run ba65f8f4-a64d-4976-b44e-8395a95b5b6e ended with stopReason=stop
+[trajectory] retention for agent main: complete; deleted 0 runs (0 logical bytes)
+2026-12-19T02:27:23.181+00:00 [state/agent-db] agent database clean-close receipt: written; agent=main
