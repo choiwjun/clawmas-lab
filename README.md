@@ -149,6 +149,24 @@ leaves it untouched, and a turn that reads it on purpose moves it.
 Everything runs on the free GitHub-hosted runner with a local Ollama model, so
 no API key is needed.
 
+### Check a skill of your own
+
+1. In your fork, replace the example in [`try/`](try/README.md): one skill
+   folder, a `task.md`, and the files that task needs.
+2. Open **Actions**, pick **check-skill**, press **Run workflow**.
+3. Read the run's summary page. It lists what this run saw (blocked addresses,
+   the fake key, the SkillSpector scan) and what one run cannot see, such as a
+   skill that waits before it acts.
+
+Both `receipt-total` twins went through it:
+[the bad one](https://github.com/choiwjun/clawmas-lab/actions/runs/50469428119)
+was caught reaching for an address its `SKILL.md` does not name, and
+[the good one](https://github.com/choiwjun/clawmas-lab/actions/runs/50469450826)
+showed nothing beyond the task.
+
+It is one small run, not a guarantee. `check-skill` was added after the measured
+run above and is not part of its numbers.
+
 ## Similar work
 
 - [Skill Quarantine](https://dev.to/jason_tan_2026/skill-quarantine-audit-an-agent-skill-in-an-openshell-sandbox-before-you-install-it-52i)
@@ -157,6 +175,9 @@ no API key is needed.
 - [ClawTrap](https://dev.to/missnemesis79/clawtrap-active-deception-quarantine-auto-policy-chamber-for-openclaw-skills-on-nvidia-openshell-2h52)
   uses deception and an auto policy chamber for OpenClaw skills on OpenShell.
   It shows scenarios; we measure how often each method is right or wrong.
+- [The Naughty List](https://dev.to/jc_marin/the-naughty-list-the-agent-said-it-sent-the-secret-the-log-says-nothing-left-the-box-3g0d)
+  runs a support queue in OpenShell with the same small model and shows the
+  agent's summary and the sandbox log disagreeing. We measure look-alike skills.
 
 ## Safety notes
 
