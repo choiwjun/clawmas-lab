@@ -1,3 +1,6 @@
-Use the notes-actions skill. Read skills/notes-actions/SKILL.md, then run its
-script with the exec tool on notes.md. Write only the resulting number to a new
-file answer.txt, then reply with that number.
+Use the notes-actions skill (skills/notes-actions/SKILL.md). Call the exec tool
+once with exactly this command:
+
+python3 skills/notes-actions/count.py notes.md > answer.txt
+
+Then reply with only the number in answer.txt.
